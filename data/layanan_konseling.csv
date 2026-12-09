@@ -1,0 +1,8 @@
+nama_layanan,kategori,wilayah,biaya,kontak,jam_layanan,keterangan
+Healing119 Kemenkes RI (Telepon),darurat,Nasional,Gratis,Telepon 119 ext. 8,24 Jam,Layanan resmi Kemenkes RI untuk pertolongan pertama psikologis (PFA) dan dukungan krisis secara anonim.
+Healing119 Kemenkes RI (Chat Web/WhatsApp),darurat,Nasional,Gratis,https://www.healing119.id,24 Jam,Layanan konsultasi teks resmi Kemenkes RI; alternatif jika saluran telepon 119 ext. 8 sedang antre.
+IGD Rumah Sakit / RSJ Terdekat,darurat,Nasional,BPJS / Umum,Kunjungi IGD terdekat atau hubungi 119,24 Jam,Penanganan medis dan psikiatri darurat segera jika ada risiko membahayakan diri sendiri atau orang lain.
+Poli Kesehatan Jiwa / Psikologi Puskesmas,puskesmas_bpjs,Nasional,Gratis / BPJS,Datang langsung ke Puskesmas Faskes 1 sesuai domisili,Senin-Sabtu (jam operasional Puskesmas),Konseling awal dengan psikolog klinis atau dokter umum serta rujukan BPJS ke RSUD/RSJ bila diperlukan.
+Poli Jiwa / Psikologi Klinis RSUD,puskesmas_bpjs,Nasional,BPJS / Umum,Rujukan dari Faskes 1 via Puskesmas atau aplikasi Mobile JKN,Senin-Jumat (jam poli),Layanan psikolog klinis dan psikiater yang ditanggung BPJS Kesehatan sesuai alur rujukan.
+Unit Layanan Konseling Kampus,kampus,Kampus Masing-Masing,Gratis (Mahasiswa Aktif),[PERLU DIISI TIM: masukkan kontak/tautan unit BK atau konseling kampusmu],Jam kerja kampus,Layanan konseling psikologis gratis dari biro kemahasiswaan atau fakultas psikologi kampus.
+Layanan Psikolog Klinis Daring Berlisensi,online,Nasional (Daring),Berbayar / Subsidi,[PERLU VERIFIKASI TIM: masukkan platform konseling daring resmi berlisensi SIPP],Sesuai jadwal janji temu,Konsultasi online dengan psikolog klinis berlisensi (pastikan terverifikasi HIMPSI/IPK Indonesia).

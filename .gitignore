@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.streamlit/secrets.toml
+data/.storage_secret
+data/chat_history.db*
+.nicegui/
+
+# Proprietary brief (jangan di-commit ke repo publik)
+project.md
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
