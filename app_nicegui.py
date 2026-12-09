@@ -39,19 +39,25 @@ load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BASE_DIR / "assets"
-OG_IMAGE_PATH = ASSETS_DIR / "og-preview.png"
+OG_IMAGE_FILENAME = "og-preview-v2.jpg"
+OG_IMAGE_PATH = ASSETS_DIR / OG_IMAGE_FILENAME
 SECRETS_TOML_PATH = BASE_DIR / ".streamlit" / "secrets.toml"
 STORAGE_SECRET_PATH = BASE_DIR / "data" / ".storage_secret"
 _HISTORY_STORE = ChatHistoryStore()
 _AGENT_LOCK = threading.Lock()
 _AGENT_CACHE: dict[tuple[str, str], object] = {}
 
-@app.api_route("/assets/og-preview.png", methods=["GET", "HEAD"])
+
+@app.api_route(f"/assets/{OG_IMAGE_FILENAME}", methods=["GET", "HEAD"])
 def serve_og_preview():
-    """Serve Open Graph preview image for both GET and HEAD (required by WhatsApp crawler)."""
+    """Serve Open Graph preview banner for both GET and HEAD (required by WhatsApp crawler)."""
     if not OG_IMAGE_PATH.exists():
         return Response(status_code=404)
-    return FileResponse(OG_IMAGE_PATH, media_type="image/png", headers={"Cache-Control": "public, max-age=3600"})
+    return FileResponse(
+        OG_IMAGE_PATH,
+        media_type="image/jpeg",
+        headers={"Cache-Control": "public, max-age=3600"},
+    )
 
 
 if ASSETS_DIR.exists():
@@ -844,34 +850,32 @@ def extract_public_base_url(request: Request) -> str:
 
 
 def build_og_head_html(base_url: str) -> str:
-    """Build Open Graph & Twitter Card meta tags so WhatsApp/social link previews show the logo."""
+    """Build Open Graph & Twitter Card meta tags for large full-width WhatsApp/social link previews."""
     clean_base = (base_url or "").strip().rstrip("/")
     safe_url = html.escape(f"{clean_base}/" if clean_base else "/", quote=True)
-    image_url = f"{clean_base}/assets/og-preview.png" if clean_base else "/assets/og-preview.png"
+    image_path = f"/assets/{OG_IMAGE_FILENAME}"
+    image_url = f"{clean_base}{image_path}" if clean_base else image_path
     safe_img = html.escape(image_url, quote=True)
-    title = "TenangKampus: Asisten Manajemen Stres Mahasiswa"
-    desc = (
-        "Ruang cerita tenang, kartu saran praktis, skrining awal WHO SRQ-20, "
-        "dan direktori konseling untuk mahasiswa."
-    )
+    title = "TenangKampus - Asisten Manajemen Stres Mahasiswa"
+    desc = "Teman cerita, saran praktis, dan skrining WHO SRQ-20"
     secure_tag = (
-        f'\n<meta property="og:image:secure_url" content="{safe_img}">'
+        f'\n<meta property="og:image:secure_url" itemprop="image" content="{safe_img}">'
         if clean_base.startswith("https://")
         else ""
     )
     return (
+        f'<meta name="twitter:card" content="summary_large_image">\n'
         f'<meta name="description" content="{desc}">\n'
         f'<meta property="og:type" content="website">\n'
         f'<meta property="og:site_name" content="TenangKampus">\n'
         f'<meta property="og:url" content="{safe_url}">\n'
         f'<meta property="og:title" content="{title}">\n'
         f'<meta property="og:description" content="{desc}">\n'
-        f'<meta property="og:image" content="{safe_img}">{secure_tag}\n'
-        f'<meta property="og:image:type" content="image/png">\n'
+        f'<meta property="og:image" itemprop="image" content="{safe_img}">{secure_tag}\n'
+        f'<meta property="og:image:type" content="image/jpeg">\n'
         f'<meta property="og:image:width" content="1200">\n'
         f'<meta property="og:image:height" content="630">\n'
-        f'<meta property="og:image:alt" content="Logo TenangKampus">\n'
-        f'<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta property="og:image:alt" content="TenangKampus">\n'
         f'<meta name="twitter:title" content="{title}">\n'
         f'<meta name="twitter:description" content="{desc}">\n'
         f'<meta name="twitter:image" content="{safe_img}">'
