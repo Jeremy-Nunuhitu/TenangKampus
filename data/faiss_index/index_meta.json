@@ -1,0 +1,9 @@
+{
+  "provider": "fastembed",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimension": 384,
+  "num_chunks": 2064,
+  "chunks_file": "data/kb_chunks.jsonl",
+  "chunks_sha256": "e502eac7e2a9eb1519c93655cced0db10df60d52132c11ab23634c0233daaeb0",
+  "metric": "cosine_ip_l2"
+}

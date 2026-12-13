@@ -1,810 +1,558 @@
-EDITOR: 
+EDITOR:
 
+Dr. Suzanna, S.Kep., Ns., M.Kep Rahmawati, S.Kep., Ns., M.Kes
 
+ >]j
 
-<!-- Start of picture text -->
-Z<br><!-- End of picture text -->
+~>
 
-Dr. Suzanna, S.Kep., Ns., M.Kep Rahmawati, S.Kep., Ns., M.Kes 
+fawatan 4
 
+Buku Keperawatan Jiwa Dasar yang berada di tangan pembaca ini terdiri dari:
 
+Bab 1 Konsep Dasar Keperawatan Kesehatan Jiwa Bab 2 Teori dan Model Keperawatan Jiwa Bab 3 Pengkajian Keperawatan Jiwa Bab 4 Komunikasi Terapeutik dalam Keperawatan Jiwa Bab 5 Asuhan Keperawatan pada Pasien dengan Gangguan Konsep Diri Bab 6 Asuhan Keperawatan pada Pasien dengan Kehilangan Bab 7 Asuhan Keperawatan pada Pasien dengan Depresi Bab 8 Asuhan Keperawatan pada Pasien dengan Perilaku Kekerasan Bab 9 Asuhan Keperawatan pada Klien dengan Masalah Kecemasan Bab 10 Asuhan Keperawatan pada Pasien dengan Gangguan Kognitif Bab 11 Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar Bab 12 Asuhan Keperawatan pada Pasien dengan Penyalahgunaan Zat (NAPZA) Bab 13 Terapi Modalitas dalam Keperawatan Jiwa Bab 14 Manajemen Krisis dalam Keperawatan Jiwa
 
-<!-- Start of picture text -->
-/<br>‘<br>£<br>\4 wer<br>¥<br>oR - |<br>le * ZS & q © /<br>4 oy ‘if 2 ae yl f a<br>”ose S '<br>Ade Sucipto | Hanim Nur Faizah | Mimi Yati | Sulaiman<br>Ira Ocktavia Siagian | Rista Islamarida | Nadia Sintia Wardany<br>Hikmawati | Merry Pongdatu | Andrias Horhoruw | Endah Sarwendah<br>Adek Setiyani | Nathaya Enggar N | Dhia Diana Fitriani<br><!-- End of picture text -->
+ISBN 976-34-221-496+5 ca, | Certmatanspynsn0858 5343 1992 (0A oa 9 J BanjaranRT20aw 9 786342 214985 Bojongsari -Purbalingga 53362
 
-\ >]j 
+##### KEPERAWATAN JIWA DASAR
 
-~> 
+**Ns. Ade Sucipto, M.Tr.Kep Hanim Nur Faizah, S.Kep., Ns., M.Kep**
 
-fawatan 4 
+**Mimi Yati, S.Kep., Ns., M.Kes Sulaiman, S.Ag., S.ST., M.A Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J Rista Islamarida, S.Kep., Ns., M.Kep Ns. Nadia Sintia Wardany, M.Kep Hikmawati, S.Kep., Ns., M.Kes Merry Pongdatu, S.Kep., Ns., M.Kep**
 
-Buku Keperawatan Jiwa Dasar yang berada di tangan pembaca ini terdiri dari: 
+**Andrias Horhoruw, S.Kep, Ners., M.Kes Ns. Endah Sarwendah, S.Kep., M.Kep Ns. Adek Setiyani, M.Kep., SpKepJ Nathaya Enggar N, STr.Kep., Ns., M.Kep Ns. Dhia Diana Fitriani,**
 
-Bab 1 Konsep Dasar Keperawatan Kesehatan Jiwa Bab 2 Teori dan Model Keperawatan Jiwa Bab 3 Pengkajian Keperawatan Jiwa Bab 4 Komunikasi Terapeutik dalam Keperawatan Jiwa Bab 5 Asuhan Keperawatan pada Pasien dengan Gangguan Konsep Diri Bab 6 Asuhan Keperawatan pada Pasien dengan Kehilangan Bab 7 Asuhan Keperawatan pada Pasien dengan Depresi Bab 8 Asuhan Keperawatan pada Pasien dengan Perilaku Kekerasan Bab 9 Asuhan Keperawatan pada Klien dengan Masalah Kecemasan Bab 10 Asuhan Keperawatan pada Pasien dengan Gangguan Kognitif Bab 11 Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar Bab 12 Asuhan Keperawatan pada Pasien dengan Penyalahgunaan Zat (NAPZA) Bab 13 Terapi Modalitas dalam Keperawatan Jiwa Bab 14 Manajemen Krisis dalam Keperawatan Jiwa 
+**S.Kep., M.Kep**
 
-ISBN 976-34-221-496+5 ca, | Certmatanspynsn0858 5343 1992 (0A oa 9 J BanjaranRT20aw 9 786342 214985 Bojongsari -Purbalingga 53362 
+**PENERBIT CV. EUREKA MEDIA AKSARA**
 
-##### **KEPERAWATAN JIWA DASAR** 
+###### KEPERAWATAN JIWA DASAR
 
-**Ns. Ade Sucipto, M.Tr.Kep Hanim Nur Faizah, S.Kep., Ns., M.Kep** 
+**Penulis** : Ns. Ade Sucipto, M.Tr.Kep | Hanim Nur Faizah, S.Kep., Ns., M.Kep | Mimi Yati, S.Kep., Ns., M.Kes | Sulaiman, S.Ag., S.ST., M.A | Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J | Rista Islamarida, S.Kep., Ns., M.Kep | Ns. Nadia Sintia Wardany, M.Kep | Hikmawati, S.Kep., Ns., M.Kes | Merry Pongdatu, S.Kep., Ns., M.Kep | Andrias Horhoruw, S.Kep, Ners., M.Kes | Ns. Endah Sarwendah, S.Kep., M.Kep | Ns. Adek Setiyani, M.Kep., SpKepJ | Nathaya Enggar N, STr.Kep., Ns., M.Kep | Ns. Dhia Diana Fitriani, S.Kep., M.Kep **Editor** : Dr. Suzanna, S.Kep., Ns., M.Kep Rahmawati, S.Kep., Ns., M.Kes **Desain Sampul** : Eri Setiawan **Tata Letak** : Nur Aisah **ISBN** : 978-634-221-498-5
 
-**Mimi Yati, S.Kep., Ns., M.Kes Sulaiman, S.Ag., S.ST., M.A Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J Rista Islamarida, S.Kep., Ns., M.Kep Ns. Nadia Sintia Wardany, M.Kep Hikmawati, S.Kep., Ns., M.Kes Merry Pongdatu, S.Kep., Ns., M.Kep** 
+Diterbitkan oleh : **EUREKA MEDIA AKSARA, MARET 2025 ANGGOTA IKAPI JAWA TENGAH NO. 225/JTE/2021**
 
-**Andrias Horhoruw, S.Kep, Ners., M.Kes Ns. Endah Sarwendah, S.Kep., M.Kep Ns. Adek Setiyani, M.Kep., SpKepJ Nathaya Enggar N, STr.Kep., Ns., M.Kep Ns. Dhia Diana Fitriani,** 
+###### Redaksi:
 
-**S.Kep., M.Kep** 
+Jalan Banjaran, Desa Banjaran RT 20 RW 10 Kecamatan Bojongsari Kabupaten Purbalingga Telp. 0858-5343-1992 Surel : eurekamediaaksara@gmail.com Cetakan Pertama : 2025
 
-i 
+###### All right reserved
 
+Hak Cipta dilindungi undang-undang Dilarang memperbanyak atau memindahkan sebagian atau seluruh isi buku ini dalam bentuk apapun dan dengan cara apapun, termasuk memfotokopi, merekam, atau dengan teknik perekaman lainnya tanpa seizin tertulis dari penerbit.
 
+###### KATA PENGANTAR
 
-**PENERBIT CV. EUREKA MEDIA AKSARA** 
+Puji syukur kami ucapkan kehadirat ALLAH SWT, berkat rahmat dan hidayah-Nya sehingga penulis dapat menyelesaikan penyusunan buku ini. Penulis mengucapkan banyak terima kasih pada semua pihak yang telah membantu penyusunan buku sehingga buku ini bisa hadir di hadapan pembaca.
 
-ii 
+Buku Keperawatan Jiwa Dasar yang berada di tangan pembaca ini terdiri dari :
 
-###### **KEPERAWATAN JIWA DASAR** 
+- Bab 1 Konsep Dasar Keperawatan Kesehatan
 
-**Penulis** : Ns. Ade Sucipto, M.Tr.Kep | Hanim Nur Faizah, S.Kep., Ns., M.Kep | Mimi Yati, S.Kep., Ns., M.Kes | Sulaiman, S.Ag., S.ST., M.A | Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J | Rista Islamarida, S.Kep., Ns., M.Kep | Ns. Nadia Sintia Wardany, M.Kep | Hikmawati, S.Kep., Ns., M.Kes | Merry Pongdatu, S.Kep., Ns., M.Kep | Andrias Horhoruw, S.Kep, Ners., M.Kes | Ns. Endah Sarwendah, S.Kep., M.Kep | Ns. Adek Setiyani, M.Kep., SpKepJ | Nathaya Enggar N, STr.Kep., Ns., M.Kep | Ns. Dhia Diana Fitriani, S.Kep., M.Kep **Editor** : Dr. Suzanna, S.Kep., Ns., M.Kep Rahmawati, S.Kep., Ns., M.Kes **Desain Sampul** : Eri Setiawan **Tata Letak** : Nur Aisah **ISBN** : 978-634-221-498-5 
+Jiwa Bab 2Teori dan Model Keperawatan Jiwa
 
-Diterbitkan oleh : **EUREKA MEDIA AKSARA, MARET 2025 ANGGOTA IKAPI JAWA TENGAH NO. 225/JTE/2021** 
+- Bab 3 Pengkajian Keperawatan Jiwa
 
-###### **Redaksi:** 
+- Bab 4 Komunikasi Terapeutik dalam Keperawatan Jiwa
 
-Jalan Banjaran, Desa Banjaran RT 20 RW 10 Kecamatan Bojongsari Kabupaten Purbalingga Telp. 0858-5343-1992 Surel : eurekamediaaksara@gmail.com Cetakan Pertama : 2025 
+- Bab 5 Asuhan Keperawatan pada Pasien dengan Gangguan Konsep Diri
 
-###### **All right reserved** 
+- Bab 6 Asuhan Keperawatan pada Pasien dengan Kehilangan Bab 7 Asuhan Keperawatan pada Pasien dengan Depresi
 
-iii 
+- Bab 8 Asuhan Keperawatan pada Pasien dengan Perilaku Kekerasan
 
-Hak Cipta dilindungi undang-undang Dilarang memperbanyak atau memindahkan sebagian atau seluruh isi buku ini dalam bentuk apapun dan dengan cara apapun, termasuk memfotokopi, merekam, atau dengan teknik perekaman lainnya tanpa seizin tertulis dari penerbit. 
+- Bab 9 Asuhan Keperawatan pada Klien dengan Masalah Kecemasan
 
-iv 
+- Bab 10 Asuhan Keperawatan pada Pasien dengan Gangguan Kognitif
 
-###### **KATA PENGANTAR** 
+- Bab 11 Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar
 
-Puji syukur kami ucapkan kehadirat ALLAH SWT, berkat rahmat dan hidayah-Nya sehingga penulis dapat menyelesaikan penyusunan buku ini. Penulis mengucapkan banyak terima kasih pada semua pihak yang telah membantu penyusunan buku sehingga buku ini bisa hadir di hadapan pembaca. 
+- Bab 12 Asuhan Keperawatan pada Pasien dengan Penyalahgunaan Zat (NAPZA)
 
-Buku Keperawatan Jiwa Dasar yang berada di tangan pembaca ini terdiri dari : 
+- Bab 13 Terapi Modalitas dalam Keperawatan
 
-- Bab 1 Konsep Dasar Keperawatan Kesehatan 
+- Jiwa Bab 14 Manajemen Krisis dalam
 
-Jiwa Bab 2Teori dan Model Keperawatan Jiwa 
+- Keperawatan Jiwa
 
-- Bab 3 Pengkajian Keperawatan Jiwa 
+Saran dan masukan yang membangun penulis
 
-- Bab 4 Komunikasi Terapeutik dalam Keperawatan Jiwa 
+harapkan untuk kesempurnaan buku ini. Akhir kata penulis mengucapkan terima kasih, mudah-mudahan buku ini bermanfaat bagi para pembaca.
 
-- Bab 5 Asuhan Keperawatan pada Pasien dengan Gangguan Konsep Diri 
+###### DAFTAR ISI
 
-- Bab 6 Asuhan Keperawatan pada Pasien dengan Kehilangan Bab 7 Asuhan Keperawatan pada Pasien dengan Depresi 
-
-- Bab 8 Asuhan Keperawatan pada Pasien dengan Perilaku Kekerasan 
-
-- Bab 9 Asuhan Keperawatan pada Klien dengan Masalah Kecemasan 
-
-- Bab 10 Asuhan Keperawatan pada Pasien dengan Gangguan Kognitif 
-
-- Bab 11 Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar 
-
-- Bab 12 Asuhan Keperawatan pada Pasien dengan Penyalahgunaan Zat (NAPZA) 
-
-- Bab 13 Terapi Modalitas dalam Keperawatan 
-
-- Jiwa Bab 14 Manajemen Krisis dalam 
-
-- Keperawatan Jiwa 
-
-Saran dan masukan yang membangun penulis 
-
-v 
-
-harapkan untuk kesempurnaan buku ini. Akhir kata penulis mengucapkan terima kasih, mudah-mudahan buku ini bermanfaat bagi para pembaca. 
-
-vi 
-
-###### **DAFTAR ISI** 
-
-|**KATA P**|**ENGANTAR**.............................................................................**iii**|
 |---|---|
-|**DAFTA**|**R ISI**............................................................................................**iv**|
 |**BAB 1**|**KONSEP DASAR KEPERAWATAN KESEHATAN**|
-||**JIWA**.........................................................................................**1**|
-||A. Latar Belakang..................................................................1|
-||B. Definisi Kesehatan Jiwa....................................................2|
-||C. Kriteria Sehat Jiwa............................................................3|
-||D. Tujuan Keperawatan Kesehatan Jiwa............................4|
-||E. Ruang Lingkup Keperawatan Kesehatan Jiwa..............6|
-||F. Perkembangan Keperawatan Kesehatan Jiwa..............9|
-||G. Standar Praktik Keperawatan Kesehatan Jiwa........11|
-||H. Peran Perawat Kesehatan Jiwa...................................12|
-||I. Sasaran dalam Keperawatan Kesehatan Jiwa..........15|
-||DAFTAR PUSTAKA...............................................................19|
-|**BAB 2**|**TEORI DAN MODEL KEPERAWATAN JIWA..............21**|
-||A. Pendahuluan...................................................................21|
-||B. Model Konsep Keperawatan Jiwa...............................25|
-||DAFTAR PUSTAKA...............................................................44|
-|**BAB 3**|**PENGKAJIAN KEPERAWATAN JIWA**...........................**46**|
-||A. Pendahuluan...................................................................46|
 ||B. Pengkajian pada Klien dengan Gangguan Persepsi|
-||Sensori : Halusinasi Pendengaran<br>............................................................................................|
 ||46|
-||C. Pengkajian pada Klien dengan Waham....................50|
-||D. Pengkajian pada Klien dengan Isolasi Sosial...........53|
-||E. Pengkajian pada Klien dengan Risiko Perilaku<br>Kekerasan<br>............................................................................................|
 ||57|
-||F. Pengkajian pada Perilaku Kekerasan........................58|
 ||G. Pengkajian pada Klien dengan Harga Diri Rendah|
-
-
-
-vii 
 
 |Kr|onik|
 |---|---|
-|.....<br>59|.......................................................................................|
-|DAFT|AR PUSTAKA...............................................................62|
-|**BAB 4**<br>**KOM**|**UNIKASI TERAPEUTIK DALAM**|
-|**KEPE**|**RAWATAN JIWA**......................................................**63**|
-|A. Pe|ndahuluan...................................................................63|
-|B. Pe|ngertian Komunikasi Terapeutik...........................64|
-|C. Tu|juan Komunikasi Terapeutik..................................65|
-|D.|Prinsip-Prinsip Komunikasi Terapeutik....................66|
-|E.|Tahapan Komunikasi Terapeutik...............................68|
+|**BAB 4KOM**|**UNIKASI TERAPEUTIK DALAM**|
 |F.|Hambatan-Hambatan dalam Komunikasi|
 ||Terapeutik|
-||............................................................................................|
 ||69|
-|G.|Sikap Komunikasi Terapeutik.....................................70|
-|H.|Teknik Komunikasi Terapeutik..................................71|
 |I.|Hubungan Perawat dengan Klien (The Helping|
 ||Relationship) dalam Komunikasi Terapeutik|
-||............................................................................................<br>75|
-|DA|FTAR PUSTAKA...............................................................78|
-|**BAB 5**<br>**AS**|**UHAN KEPERAWATAN PADA PASIEN**|
-|**DE**|**NGAN GANGGUAN KONSEP DIRI**............................**79**|
-|A.|Konsep Diri......................................................................79|
-|B.|Ciri-Ciri Konsep Diri.......................................................82|
-|C.|Tahap-Tahap Perkembangan Konsep Diri................86|
-|D.|Indikator Konsep Diri....................................................87|
-|E.|Faktor yang Mempengaruhi Konsep Diri..................89|
-|F.|Rentang Respon Konsep Diri.......................................90|
-|G.|Aspek-Aspek Konsep Diri.............................................91|
-|H.|Komponen Konsep Diri.................................................92|
-|I.|Asuhan Keperawatan pada Harga Diri Rendah......93|
-|DA|FTAR PUSTAKA...............................................................94|
-
-
-
-viii 
+|**BAB 5AS**|**UHAN KEPERAWATAN PADA PASIEN**|
 
 |**BAB 6**|**ASUHAN KEPERAWATAN PADA PASIEN**|
 |---|---|
-||**DENGAN KEHILANGAN**...................................................**95**|
-||A. Kehilangan......................................................................95|
-||B. Berduka............................................................................98|
 ||C. Faktor yang Mempengaruhi Kehilangan dan|
-||Berduka..........................................................................100|
-||D. Rentang Respon Berduka dan Kehilangan.............102|
-||E. Konsep Keperawatan..................................................104|
-||DAFTAR PUSTAKA.............................................................111|
 |**BAB 7**|**ASUHAN KEPERAWATAN PADA PASIEN**|
-||**DENGAN DEPRESI**............................................................**113**|
-||A. Pendahuluan.................................................................113|
-||B. Sejarah Perkembangan Gangguan Depresi............114|
-||C. Definisi Depresi............................................................115|
-||D. Rentang Respon Depresi.............................................115|
-||E. Patofisiologi Depresi...................................................116|
-|F.|Etiologi Depresi.............................................................116|
-|G.|Gejala Klinis Depresi...................................................118|
-|H.|Klasifikasi Depresi........................................................119|
-|I.|Penatalaksanaan Depresi..........................................120|
-|J.|Asuhan Keperawatan pada Pasien dengan<br>Depresi...........................................................................121|
-|DA|FTAR PUSTAKA.............................................................125|
-|**BAB 8**<br>**AS**|**UHAN KEPERAWATAN PADA PASIEN**|
-|**DE**|**NGAN PERILAKU KEKERASAN**..............................**126**|
-|A.|Pengertian Perilaku Kekerasan................................126|
-|B.|Etiologi Perilaku Kekerasan.......................................127|
-|C.|Mekanisme Koping......................................................128|
-|D.|Tanda dan Gejala.........................................................128|
-|E.|Proses Keperawatan....................................................129|
-|F.|Konsep Skoring RUFA (Respon Umum Fungsi<br>Adaptif)<br>..........................................................................................<br>130|
+|**BAB 8AS**|**UHAN KEPERAWATAN PADA PASIEN**|
 
-
-
-ix 
-
-|G.|Pohon Masalah.............................................................131|
 |---|---|
-|H.|Diagnosa Keperawatan...............................................131|
 |I.|Rencana Tindakan Keperawatan Pada Pasien|
-||Perilaku Kekerasan.....................................................132|
-|J.|Evaluasi..........................................................................135|
-|DA|FTAR PUSTAKA.............................................................136|
-|**BAB 9**<br>**AS**|**UHAN KEPERAWATAN PADA KLIEN**|
-|**DE**|**NGAN MASALAH KECEMASAN**..............................**137**|
-|A.|Definisi...........................................................................137|
-|B.|Pengkajian.....................................................................138|
-|C.|Penilaian Stressor........................................................141|
-|D.|Sumber Koping.............................................................142|
-|E.|Diagnosis........................................................................145|
-|F.|Rencana Tindakan.......................................................147|
-|G.|Tindakan Keperawatan..............................................149|
-|H.|Evaluasi..........................................................................151|
-|I.|Dokumentasi.................................................................152|
-|DA|FTAR PUSTAKA.............................................................153|
+|**BAB 9AS**|**UHAN KEPERAWATAN PADA KLIEN**|
 |**BAB 10**|**ASUHAN KEPERAWATAN PADA PASIEN**|
-||**DENGAN GANGGUAN KOGNITIF**................................**154**|
-||A. Pendahuluan.................................................................154|
-||B. Sejarah Penyakit Kognitif...........................................155|
-||C. Definisi Gangguan Kognitif........................................157|
-||D. Jenis-Jenis Gangguan Kognitif...................................158|
-||E. Faktor Penyebab Gangguan Kognitif.......................159|
-||F. Manifestasi Klinis Gangguan Kognitif.....................161|
-||G. Pengkajian Data pada Pasien dengan Gangguan<br>Kognitif|
-||..........................................................................................<br>164|
-||H. Diagnosa Keperawatan pada Pasien dengan<br>Gangguan Kognitif<br>..........................................................................................|
+||G. Pengkajian Data pada Pasien dengan Gangguan Kognitif|
 
-
-
-x 
-
-|166<br>I. Rencana Keperawatan pada Pasien dengan|
+|166 I. Rencana Keperawatan pada Pasien dengan|
 |---|
-|Gangguan Kognitif.......................................................168|
-|J.<br>Implementasi Keperawatan pada Pasien dengan<br>Gangguan Kognitif<br>..........................................................................................|
 |170|
 |K. Evaluasi Keperawatan pada Pasien dengan|
-|Gangguan Kognitif.......................................................173|
-|DAFTAR PUSTAKA.............................................................176|
 |**BAB 11  ASUHAN KEPERAWATAN PADA PASIEN**|
-|**DENGAN GANGGUAN BIPOLAR**..................................**178**|
-|A. Pendahuluan.................................................................178|
-|B. Tipe Gangguan Bipolar...............................................179|
-|C. Epidemiologi Bipolar...................................................182|
 |D. Asuhan Keperawatan pada Pasien dengan|
-|Gangguan Bipolar........................................................183|
-|DAFTAR PUSTAKA.............................................................191|
 |**BAB 12  ASUHAN KEPERAWATAN PADA PASIEN**|
-|**DENGAN PENYALAHGUNAAN ZAT (NAPZA)**........**193**|
-|A. Pendahuluan.................................................................193|
-|B. Penyalahgunaan Napza.............................................194|
 |C. Asuhan Keperawatan pada Penyalahgunaan|
-|Napza..............................................................................197|
-|DAFTAR PUSTAKA.............................................................204|
 |**BAB 13  TERAPI MODALITAS DALAM KEPERAWATAN**|
-|**JIWA**.....................................................................................**205**|
-|A. Pendahuluan.................................................................205|
-|B. Terapi Modalitas..........................................................206|
-|DAFTAR PUSTAKA.............................................................220|
 |**BAB 14  MANAJEMEN KRISIS DALAM KEPERAWATAN**|
-|**JIWA**.....................................................................................**222**|
-|A. Pendahuluan.................................................................222|
 
-
-
-xi 
-
-|B. Tujuan............................................................................223|
 |---|
-|C. Penilaian........................................................................223|
-|D. Intervensi Manajemen Krisis....................................225|
-|E. Rehabilitasi dan Tindak Lanjut Pasien....................231|
-|DAFTAR PUSTAKA.............................................................232|
-|**TENTANG PENULIS................................................................236**|
 
+## BAB
 
+# KONSEP DASAR KEPERAWATAN KESEHATAN JIWA 1
 
-xii 
+###### Ns. Ade Sucipto, M.Tr.Kep
 
-## **BAB** 
+###### A. Latar Belakang
 
-# **KONSEP DASAR KEPERAWATAN KESEHATAN JIWA 1** 
+Kesehatan jiwa merupakan salah satu aspek penting dalam kehidupan individu yang mempengaruhi kesejahteraan fisik, emosional, dan sosial. Organisasi Kesehatan Dunia (WHO) mendefinisikan kesehatan jiwa sebagai kondisi di mana individu dapat menyadari potensi dirinya, mengelola stres, bekerja secara produktif, dan berkontribusi kepada komunitasnya. Namun, kenyataannya, gangguan kesehatan jiwa menjadi salah satu tantangan terbesar dalam sistem pelayanan kesehatan global (World Health Organization (WHO), 2023).
 
-###### **Ns. Ade Sucipto, M.Tr.Kep** 
+Menurut data WHO tahun 2023, sekitar 970 juta orang di dunia mengalami gangguan jiwa, dengan depresi dan kecemasan menjadi dua gangguan paling umum. Di Indonesia, berdasarkan Riset Kesehatan Dasar (Riskesdas) 2018, prevalensi gangguan jiwa berat, seperti skizofrenia, mencapai 7 dari 1.000 penduduk, sementara prevalensi gejala depresi pada penduduk berusia di atas 15 tahun mencapai 6,1%(Kementerian Kesehatan Republik Indonesia, 2018).
 
-###### **A. Latar Belakang** 
+Perawat, sebagai salah satu tenaga kesehatan
 
-Kesehatan jiwa merupakan salah satu aspek penting dalam kehidupan individu yang mempengaruhi kesejahteraan fisik, emosional, dan sosial. Organisasi Kesehatan Dunia (WHO) mendefinisikan kesehatan jiwa sebagai kondisi di mana individu dapat menyadari potensi dirinya, mengelola stres, bekerja secara produktif, dan berkontribusi kepada komunitasnya. Namun, kenyataannya, gangguan kesehatan jiwa menjadi salah satu tantangan terbesar dalam sistem pelayanan kesehatan global (World Health Organization (WHO), 2023). 
+profesional, memiliki peran strategis dalam mendukung individu yang mengalami gangguan jiwa. Peran mereka tidak hanya terbatas pada pemberian perawatan medis, tetapi juga meliputi pendampingan psikologis, edukasi kesehatan jiwa, serta advokasi untuk mencegah stigma terhadap penderita gangguan
 
-Menurut data WHO tahun 2023, sekitar 970 juta orang di dunia mengalami gangguan jiwa, dengan depresi dan kecemasan menjadi dua gangguan paling umum. Di Indonesia, berdasarkan Riset Kesehatan Dasar (Riskesdas) 2018, prevalensi gangguan jiwa berat, seperti skizofrenia, mencapai 7 dari 1.000 penduduk, sementara prevalensi gejala depresi pada penduduk berusia di atas 15 tahun mencapai 6,1%(Kementerian Kesehatan Republik Indonesia, 2018). 
+jiwa. Pendekatan holistik dalam keperawatan kesehatan jiwa sangat diperlukan untuk memastikan pasien mendapatkan perawatan yang komprehensif, baik secara fisik maupun emosional(Purnell, 2021).
 
-Perawat, sebagai salah satu tenaga kesehatan 
+Namun, tantangan dalam keperawatan kesehatan jiwa masih cukup besar. Minimnya sumber daya manusia, stigma sosial, serta kurangnya pemahaman masyarakat terhadap kesehatan jiwa seringkali menghambat upaya preventif dan kuratif. Oleh karena itu, buku ini hadir untuk memberikan pemahaman mendalam tentang konsep dasar keperawatan kesehatan jiwa, mulai dari teori hingga praktik, guna mendukung para perawat dan tenaga kesehatan lainnya dalam menjalankan peran mereka secara maksimal (Townsend, 2022).
 
-1 
+###### B. Definisi Kesehatan Jiwa
 
-profesional, memiliki peran strategis dalam mendukung individu yang mengalami gangguan jiwa. Peran mereka tidak hanya terbatas pada pemberian perawatan medis, tetapi juga meliputi pendampingan psikologis, edukasi kesehatan jiwa, serta advokasi untuk mencegah stigma terhadap penderita gangguan 
+Kesehatan jiwa, sebagaimana didefinisikan oleh World Health Organization (WHO), adalah keadaan di mana individu menyadari potensinya sendiri, dapat mengatasi tekanan hidup yang normal, bekerja secara produktif, dan mampu berkontribusi kepada komunitasnya (WHO, 2023). Kesehatan jiwa tidak hanya mencakup ketiadaan gangguan mental, tetapi juga keberfungsian optimal dalam aspek emosional, psikologis, dan sosial.
 
-2 
+Menurut Townsend dan Morgan menjelaskan kesehatan jiwa mencakup kemampuan seseorang untuk beradaptasi terhadap stres kehidupan, membangun hubungan yang harmonis, dan menjalani kehidupan sehari-hari dengan tingkat kesejahteraan yang memadai. Konsep ini menggarisbawahi pentingnya keseimbangan antara pikiran, perasaan, dan tindakan dalam berbagai situasi (Townsend, 2022).
 
-jiwa. Pendekatan holistik dalam keperawatan kesehatan jiwa sangat diperlukan untuk memastikan pasien mendapatkan perawatan yang komprehensif, baik secara fisik maupun emosional(Purnell, 2021). 
+Gangguan kesehatan jiwa adalah kondisi yang
 
-Namun, tantangan dalam keperawatan kesehatan jiwa masih cukup besar. Minimnya sumber daya manusia, stigma sosial, serta kurangnya pemahaman masyarakat terhadap kesehatan jiwa seringkali menghambat upaya preventif dan kuratif. Oleh karena itu, buku ini hadir untuk memberikan pemahaman mendalam tentang konsep dasar keperawatan kesehatan jiwa, mulai dari teori hingga praktik, guna mendukung para perawat dan tenaga kesehatan lainnya dalam menjalankan peran mereka secara maksimal (Townsend, 2022). 
+ditandai dengan perubahan pola pikir, emosi, atau perilaku yang menyebabkan gangguan signifikan dalam fungsi sosial, pekerjaan, atau kegiatan sehari-hari. Gangguan ini dapat berupa depresi, kecemasan, bipolar, hingga gangguan psikotik seperti skizofrenia (American Psychiatric Association (APA), 2022).
 
-###### **B. Definisi Kesehatan Jiwa** 
+###### C. Kriteria Sehat Jiwa
 
-Kesehatan jiwa, sebagaimana didefinisikan oleh World Health Organization (WHO), adalah keadaan di mana individu menyadari potensinya sendiri, dapat mengatasi tekanan hidup yang normal, bekerja secara produktif, dan mampu berkontribusi kepada komunitasnya (WHO, 2023). Kesehatan jiwa tidak hanya mencakup ketiadaan gangguan mental, tetapi juga keberfungsian optimal dalam aspek emosional, psikologis, dan sosial. 
+Kesehatan jiwa merujuk pada kondisi keseimbangan emosional, mental, dan sosial seseorang, yang memungkinkan individu untuk mengatasi tantangan hidup, berinteraksi dengan orang lain, serta berkontribusi secara positif kepada masyarakat. Berikut adalah beberapa kriteria sehat jiwa yang dapat digunakan untuk menilai kesejahteraan psikologis seseorang:
 
-Menurut Townsend dan Morgan menjelaskan kesehatan jiwa mencakup kemampuan seseorang untuk beradaptasi terhadap stres kehidupan, membangun hubungan yang harmonis, dan menjalani kehidupan sehari-hari dengan tingkat kesejahteraan yang memadai. Konsep ini menggarisbawahi pentingnya keseimbangan antara pikiran, perasaan, dan tindakan dalam berbagai situasi (Townsend, 2022). 
+1. Kemampuan Untuk Mengelola Emosi
 
-Gangguan kesehatan jiwa adalah kondisi yang 
+Individu dengan kesehatan jiwa yang baik dapat mengenali, mengelola, dan mengekspresikan emosinya secara tepat. Mereka tidak terjebak dalam perasaan negatif yang berlarut-larut dan mampu menghadapi stres dengan cara yang konstruktif.
 
-3 
+2. Kemandirian dan Pengendalian Diri
 
-ditandai dengan perubahan pola pikir, emosi, atau perilaku yang menyebabkan gangguan signifikan dalam fungsi sosial, pekerjaan, atau kegiatan sehari-hari. Gangguan ini dapat berupa depresi, kecemasan, bipolar, hingga gangguan psikotik seperti skizofrenia (American Psychiatric Association (APA), 2022). 
+Individu yang sehat jiwa memiliki rasa percaya diri yang tinggi dan dapat mengontrol tindakan serta keputusan mereka. Mereka mampu bertanggung jawab terhadap pilihan dan tindakannya.
 
-4 
+3. Kemampuan Beradaptasi
 
-###### **C. Kriteria Sehat Jiwa** 
+Orang yang sehat jiwa dapat beradaptasi dengan berbagai situasi dan perubahan yang terjadi dalam hidup. Kemampuan untuk menyesuaikan diri dalam lingkungan yang terus berubah merupakan salah satu tanda kesehatan mental yang baik.
 
-Kesehatan jiwa merujuk pada kondisi keseimbangan emosional, mental, dan sosial seseorang, yang memungkinkan individu untuk mengatasi tantangan hidup, berinteraksi dengan orang lain, serta berkontribusi secara positif kepada masyarakat. Berikut adalah beberapa kriteria sehat jiwa yang dapat digunakan untuk menilai kesejahteraan psikologis seseorang: 
+4. Hubungan Sosial yang Positif
 
-1. Kemampuan Untuk Mengelola Emosi 
+Mampu menjalin dan mempertahankan hubungan sosial yang sehat adalah indikator penting kesehatan jiwa. Individu dengan kesehatan jiwa yang baik memiliki dukungan sosial yang kuat, baik itu keluarga, teman, atau komunitas.
 
-Individu dengan kesehatan jiwa yang baik dapat mengenali, mengelola, dan mengekspresikan emosinya secara tepat. Mereka tidak terjebak dalam perasaan negatif yang berlarut-larut dan mampu menghadapi stres dengan cara yang konstruktif. 
+5. Perasaan Puas dengan Diri Sendiri
 
-2. Kemandirian dan Pengendalian Diri 
+Individu yang sehat jiwa memiliki perasaan puas dengan diri mereka sendiri. Mereka tidak terjebak
 
-Individu yang sehat jiwa memiliki rasa percaya diri yang tinggi dan dapat mengontrol tindakan serta keputusan mereka. Mereka mampu bertanggung jawab terhadap pilihan dan tindakannya. 
+dalam rasa tidak aman atau perasaan rendah diri. Mereka memahami dan menerima kekuatan dan kelemahan diri mereka.
 
-3. Kemampuan Beradaptasi 
+6. Kemampuan Menghadapi Tantangan
 
-Orang yang sehat jiwa dapat beradaptasi dengan berbagai situasi dan perubahan yang terjadi dalam hidup. Kemampuan untuk menyesuaikan diri dalam lingkungan yang terus berubah merupakan salah satu tanda kesehatan mental yang baik. 
+Kemampuan untuk menghadapi tantangan hidup, baik yang bersifat pribadi maupun profesional, dan tetap maju meskipun menghadapi kesulitan adalah tanda orang yang sehat jiwa.
 
-4. Hubungan Sosial yang Positif 
+7. Keseimbangan dalam Hidup
 
-Mampu menjalin dan mempertahankan hubungan sosial yang sehat adalah indikator penting kesehatan jiwa. Individu dengan kesehatan jiwa yang baik memiliki dukungan sosial yang kuat, baik itu keluarga, teman, atau komunitas. 
+Kesehatan jiwa juga mencakup kemampuan untuk menemukan keseimbangan antara pekerjaan, keluarga, kegiatan pribadi, dan waktu untuk diri sendiri. Ini membantu individu menjaga kesejahteraan mental yang lebih stabil.
 
-5. Perasaan Puas dengan Diri Sendiri 
+8. Perasaan Bahagia dan Memiliki Tujuan
 
-Individu yang sehat jiwa memiliki perasaan puas dengan diri mereka sendiri. Mereka tidak terjebak 
+Seseorang dengan kesehatan jiwa yang baik cenderung merasa bahagia dan memiliki tujuan hidup yang jelas. Mereka merasa diberdayakan untuk mencapai impian dan tujuan hidup mereka, dan ini memberikan makna dalam hidup mereka.
 
-5 
+9. Tidak Terlalu Terpengaruh oleh Masalah
 
-dalam rasa tidak aman atau perasaan rendah diri. Mereka memahami dan menerima kekuatan dan kelemahan diri mereka. 
+Individu yang sehat jiwa tidak terlarut-larut dalam masalah. Mereka memiliki perspektif yang baik dalam melihat kesulitan dan mampu melihatnya sebagai tantangan yang bisa dihadapi dengan cara yang positif.
 
-6 
+- 10.Tidak Mengalami Gangguan Mental yang Signifikan Meskipun sesekali mengalami stres atau kecemasan,
 
-6. Kemampuan Menghadapi Tantangan 
+individu yang sehat jiwa tidak menderita gangguan mental seperti depresi, gangguan kecemasan, atau gangguan psikologis yang lainnya dalam jangka waktu lama (Rohman, 2016).
 
-Kemampuan untuk menghadapi tantangan hidup, baik yang bersifat pribadi maupun profesional, dan tetap maju meskipun menghadapi kesulitan adalah tanda orang yang sehat jiwa. 
+###### D. Tujuan Keperawatan Kesehatan Jiwa
 
-7. Keseimbangan dalam Hidup 
+Keperawatan kesehatan jiwa memiliki beberapa tujuan utama yang menjadi pedoman dalam memberikan
 
-Kesehatan jiwa juga mencakup kemampuan untuk menemukan keseimbangan antara pekerjaan, keluarga, kegiatan pribadi, dan waktu untuk diri sendiri. Ini membantu individu menjaga kesejahteraan mental yang lebih stabil. 
+pelayanan kepada individu dengan masalah kesehatan mental. Tujuan ini mencerminkan pendekatan holistik untuk mendukung kesejahteraan mental, emosional, dan sosial klien. Berikut adalah penjelasan rinci dari setiap tujuan:
 
-8. Perasaan Bahagia dan Memiliki Tujuan 
+1. Meningkatkan Pemahaman tentang Kesehatan Mental Pemahaman tentang kesehatan mental yang baik
 
-Seseorang dengan kesehatan jiwa yang baik cenderung merasa bahagia dan memiliki tujuan hidup yang jelas. Mereka merasa diberdayakan untuk mencapai impian dan tujuan hidup mereka, dan ini memberikan makna dalam hidup mereka. 
+adalah langkah awal untuk mencegah gangguan jiwa. Tujuan ini berfokus pada:
 
-9. Tidak Terlalu Terpengaruh oleh Masalah 
+- a. Edukasi klien dan keluarga: Memberikan informasi tentang pentingnya kesehatan mental, termasuk bagaimana menjaga keseimbangan emosi dan mengelola stres.
 
-Individu yang sehat jiwa tidak terlarut-larut dalam masalah. Mereka memiliki perspektif yang baik dalam melihat kesulitan dan mampu melihatnya sebagai tantangan yang bisa dihadapi dengan cara yang positif. 
+- b. Mengurangi stigma: Mengedukasi masyarakat agar memahami bahwa gangguan jiwa adalah kondisi medis yang dapat diobati, bukan sekadar kelemahan karakter atau mitos budaya.
 
-- 10.Tidak Mengalami Gangguan Mental yang Signifikan Meskipun sesekali mengalami stres atau kecemasan, 
+- c. Meningkatkan kesadaran diri: Membantu individu mengenali tanda-tanda awal gangguan mental, sehingga mereka dapat mencari bantuan lebih dini.
 
-individu yang sehat jiwa tidak menderita gangguan mental seperti depresi, gangguan kecemasan, atau gangguan psikologis yang lainnya dalam jangka waktu lama (Rohman, 2016). 
+Contoh Implementasi: Mengadakan program edukasi kesehatan mental di komunitas, menyebarkan informasi melalui media sosial, atau mengadakan sesi konseling kelompok.
 
-###### **D. Tujuan Keperawatan Kesehatan Jiwa** 
+2. Memulihkan Fungsi Klien dengan Gangguan Jiwa Tujuan ini menitikberatkan pada pemulihan
 
-Keperawatan kesehatan jiwa memiliki beberapa tujuan utama yang menjadi pedoman dalam memberikan 
+kondisi klien agar dapat kembali berfungsi secara optimal dalam kehidupan sehari-hari. Pendekatannya meliputi:
 
-7 
+   - a. Terapi rehabilitasi: Memberikan terapi yang berfokus pada pemulihan kemampuan klien, seperti terapi kognitif-behavioral, terapi okupasi, atau terapi seni.
 
-pelayanan kepada individu dengan masalah kesehatan mental. Tujuan ini mencerminkan pendekatan holistik untuk mendukung kesejahteraan mental, emosional, dan sosial klien. Berikut adalah penjelasan rinci dari setiap tujuan: 
+   - b. Pendampingan psikososial: Membantu klien mengembangkan keterampilan sosial dan membangun hubungan interpersonal yang sehat.
 
-8 
+   - c. Pemberian dukungan holistik: Menyelaraskan
 
-1. Meningkatkan Pemahaman tentang Kesehatan Mental Pemahaman tentang kesehatan mental yang baik 
+pendekatan biologis (obat), psikologis (terapi), dan sosial (dukungan komunitas) untuk mempercepat pemulihan.
 
-adalah langkah awal untuk mencegah gangguan jiwa. Tujuan ini berfokus pada: 
+Contoh Implementasi: Melibatkan klien dalam kegiatan komunitas, mendukung reintegrasi mereka ke dalam pekerjaan, atau membantu klien menetapkan tujuan hidup yang realistis.
 
-- a. Edukasi klien dan keluarga: Memberikan informasi tentang pentingnya kesehatan mental, termasuk bagaimana menjaga keseimbangan emosi dan mengelola stres. 
+3. Mencegah Terjadinya Gangguan Kesehatan Jiwa Upaya preventif menjadi pilar utama dalam
 
-- b. Mengurangi stigma: Mengedukasi masyarakat agar memahami bahwa gangguan jiwa adalah kondisi medis yang dapat diobati, bukan sekadar kelemahan karakter atau mitos budaya. 
+keperawatan kesehatan jiwa. Pencegahan dilakukan dalam tiga tingkatan:
 
-- c. Meningkatkan kesadaran diri: Membantu individu mengenali tanda-tanda awal gangguan mental, sehingga mereka dapat mencari bantuan lebih dini. 
+   - a. Pencegahan primer: Mengurangi risiko gangguan jiwa melalui promosi kesehatan mental, seperti mengelola stres, menciptakan lingkungan yang mendukung, dan meningkatkan keterampilan koping.
 
-Contoh Implementasi: Mengadakan program edukasi kesehatan mental di komunitas, menyebarkan informasi melalui media sosial, atau mengadakan sesi konseling kelompok. 
+   - b. Pencegahan sekunder: Deteksi dini gangguan mental melalui skrining, konseling, atau observasi terhadap individu dengan risiko tinggi.
 
-2. Memulihkan Fungsi Klien dengan Gangguan Jiwa Tujuan ini menitikberatkan pada pemulihan 
+   - c. Pencegahan tersier: Mencegah kekambuhan pada klien dengan riwayat gangguan jiwa melalui perawatan berkelanjutan dan dukungan jangka panjang.
 
-kondisi klien agar dapat kembali berfungsi secara optimal dalam kehidupan sehari-hari. Pendekatannya meliputi: 
+Contoh Implementasi: Mengadakan pelatihan manajemen stres, melibatkan masyarakat dalam program kesehatan jiwa berbasis komunitas, atau mengembangkan hotline konsultasi psikologis.
 
-   - a. Terapi rehabilitasi: Memberikan terapi yang berfokus pada pemulihan kemampuan klien, seperti terapi kognitif-behavioral, terapi okupasi, atau terapi seni. 
+###### E. Ruang Lingkup Keperawatan Kesehatan Jiwa
 
-   - b. Pendampingan psikososial: Membantu klien mengembangkan keterampilan sosial dan membangun hubungan interpersonal yang sehat. 
+Keperawatan kesehatan jiwa memiliki ruang lingkup yang luas dan beragam, mencakup berbagai aspek perawatan, pendekatan multidisiplin, serta upaya pencegahan yang terorganisasi. Berikut adalah uraian rinci mengenai setiap aspek ruang lingkup tersebut:
 
-   - c. Pemberian dukungan holistik: Menyelaraskan 
+1. Fokus Perawatan Kesehatan Jiwa
 
-9 
+Keperawatan kesehatan jiwa berfokus pada
 
-pendekatan biologis (obat), psikologis (terapi), dan sosial (dukungan komunitas) untuk mempercepat pemulihan. 
+pelayanan kesehatan jiwa yang komprehensif dan holistik kepada berbagai tingkatan individu dan kelompok, meliputi:
 
-10 
+###### a. Klinik
 
-Contoh Implementasi: Melibatkan klien dalam kegiatan komunitas, mendukung reintegrasi mereka ke dalam pekerjaan, atau membantu klien menetapkan tujuan hidup yang realistis. 
+Memberikan perawatan langsung kepada pasien di
 
-3. Mencegah Terjadinya Gangguan Kesehatan Jiwa Upaya preventif menjadi pilar utama dalam 
+fasilitas kesehatan, seperti rumah sakit jiwa, unit psikiatri di rumah sakit umum, atau klinik kesehatan jiwa. Contohnya adalah terapi farmakologis, terapi okupasi, atau konseling.
 
-keperawatan kesehatan jiwa. Pencegahan dilakukan dalam tiga tingkatan: 
+- b. Komunitas:
 
-   - a. Pencegahan primer: Mengurangi risiko gangguan jiwa melalui promosi kesehatan mental, seperti mengelola stres, menciptakan lingkungan yang mendukung, dan meningkatkan keterampilan koping. 
+Mengimplementasikan pendekatan kesehatan berbasis komunitas, termasuk penyuluhan kesehatan jiwa dan mendukung reintegrasi pasien ke masyarakat. Contoh: Program rehabilitasi berbasis komunitas (community-based rehabilitation/CBR).
 
-   - b. Pencegahan sekunder: Deteksi dini gangguan mental melalui skrining, konseling, atau observasi terhadap individu dengan risiko tinggi. 
+- c. Individu:
 
-   - c. Pencegahan tersier: Mencegah kekambuhan pada klien dengan riwayat gangguan jiwa melalui perawatan berkelanjutan dan dukungan jangka panjang. 
+Memberikan perawatan yang berpusat pada pasien (patient-centered care), seperti konseling individu atau terapi kognitif-behavioral untuk membantu pasien mengelola gangguan mentalnya.
 
-Contoh Implementasi: Mengadakan pelatihan manajemen stres, melibatkan masyarakat dalam program kesehatan jiwa berbasis komunitas, atau mengembangkan hotline konsultasi psikologis. 
+- d. Keluarga
 
-###### **E. Ruang Lingkup Keperawatan Kesehatan Jiwa** 
+Melibatkan keluarga sebagai bagian dari proses perawatan, memberikan edukasi tentang cara mendukung pasien, dan membantu mengurangi stigma di lingkungan keluarga. Contoh: Pelatihan kepada keluarga tentang pengelolaan stres atau intervensi krisis.
 
-Keperawatan kesehatan jiwa memiliki ruang lingkup yang luas dan beragam, mencakup berbagai aspek perawatan, pendekatan multidisiplin, serta upaya pencegahan yang terorganisasi. Berikut adalah uraian rinci mengenai setiap aspek ruang lingkup tersebut: 
+2. Pekerjaan Lintas Disiplin dengan Profesional Kesehatan Lainnya
 
-1. Fokus Perawatan Kesehatan Jiwa 
+Keperawatan kesehatan jiwa melibatkan kolaborasi dengan berbagai profesional kesehatan untuk memastikan perawatan yang terintegrasi. Kolaborasi ini mencakup:
 
-Keperawatan kesehatan jiwa berfokus pada 
+a. Psikiater
 
-11 
+Bertugas mendiagnosis dan memberikan terapi medis, seperti pemberian obat antidepresan atau
 
-pelayanan kesehatan jiwa yang komprehensif dan holistik kepada berbagai tingkatan individu dan kelompok, meliputi: 
+antipsikotik. Perawat bekerja untuk memantau efek obat dan memberikan pendidikan kepada pasien.
 
-12 
+###### b. Psikolog
 
-###### a. Klinik 
+Menyediakan terapi non-farmakologis seperti terapi kognitif, terapi kelompok, atau terapi keluarga. Perawat mendukung implementasi rekomendasi psikolog dalam perawatan sehari-hari.
 
-Memberikan perawatan langsung kepada pasien di 
+- c. Pekerja Sosial
 
-fasilitas kesehatan, seperti rumah sakit jiwa, unit psikiatri di rumah sakit umum, atau klinik kesehatan jiwa. Contohnya adalah terapi farmakologis, terapi okupasi, atau konseling. 
+Membantu menangani aspek sosial pasien, seperti dukungan hukum, reintegrasi sosial, dan akses terhadap sumber daya masyarakat. Perawat mendampingi pasien dalam menjalani program rehabilitasi sosial.
 
-- b. Komunitas: 
+d. Terapi Okupasi
 
-Mengimplementasikan pendekatan kesehatan berbasis komunitas, termasuk penyuluhan kesehatan jiwa dan mendukung reintegrasi pasien ke masyarakat. Contoh: Program rehabilitasi berbasis komunitas (community-based rehabilitation/CBR). 
+Membantu pasien mengembangkan keterampilan untuk kehidupan sehari-hari melalui kegiatan yang terstruktur. Perawat memberikan dukungan untuk menjaga keberlanjutan program terapi.
 
-- c. Individu: 
+3. Tahapan Pencegahan
 
-Memberikan perawatan yang berpusat pada pasien (patient-centered care), seperti konseling individu atau terapi kognitif-behavioral untuk membantu pasien mengelola gangguan mentalnya. 
+Upaya pencegahan dalam keperawatan kesehatan jiwa dilakukan pada tiga tingkat berikut:
 
-- d. Keluarga 
+a. Pencegahan Primer
 
-Melibatkan keluarga sebagai bagian dari proses perawatan, memberikan edukasi tentang cara mendukung pasien, dan membantu mengurangi stigma di lingkungan keluarga. Contoh: Pelatihan kepada keluarga tentang pengelolaan stres atau intervensi krisis. 
+Bertujuan untuk menghindari terjadinya gangguan jiwa melalui edukasi kesehatan mental, promosi pola hidup sehat, dan menciptakan lingkungan yang mendukung. Contoh: Mengadakan seminar kesehatan mental di sekolah atau kampus.
 
-2. Pekerjaan Lintas Disiplin dengan Profesional Kesehatan Lainnya 
+- b. Pencegahan Sekunder
 
-Keperawatan kesehatan jiwa melibatkan kolaborasi dengan berbagai profesional kesehatan untuk memastikan perawatan yang terintegrasi. Kolaborasi ini mencakup: 
+Deteksi dini gangguan mental dan intervensi segera untuk mencegah perburukan kondisi. Contoh: Skrining gejala depresi pada remaja atau memberikan terapi awal kepada pasien yang mengalami kecemasan.
 
-a. Psikiater 
+- c. Pencegahan Tersier
 
-Bertugas mendiagnosis dan memberikan terapi medis, seperti pemberian obat antidepresan atau 
+Bertujuan untuk mengurangi dampak jangka
 
-13 
+panjang dari gangguan mental melalui rehabilitasi dan pencegahan kekambuhan. Contoh: Memberikan dukungan kepada pasien skizofrenia yang telah menjalani pengobatan untuk menjaga kestabilan kondisi mentalnya.
 
-antipsikotik. Perawat bekerja untuk memantau efek obat dan memberikan pendidikan kepada pasien. 
+###### F. Perkembangan Keperawatan Kesehatan Jiwa
 
-14 
+Keperawatan kesehatan jiwa telah mengalami perjalanan panjang dari sekadar bentuk perawatan dasar hingga menjadi disiplin ilmu yang terstruktur dan berbasis bukti (evidence-based). Perkembangannya mencakup sejarah awal, kemajuan metode, hingga tantangan yang dihadapi dalam praktik di era modern. Berikut adalah uraian rinci tentang perkembangan keperawatan kesehatan jiwa.
 
-###### b. Psikolog 
+1. Sejarah Keperawatan Kesehatan Jiwa
 
-Menyediakan terapi non-farmakologis seperti terapi kognitif, terapi kelompok, atau terapi keluarga. Perawat mendukung implementasi rekomendasi psikolog dalam perawatan sehari-hari. 
+   - a. Era Tradisional
 
-- c. Pekerja Sosial 
+Pada masa lalu, gangguan jiwa sering dianggap sebagai akibat dari dosa, gangguan spiritual, atau pengaruh supranatural. Perawatan biasanya dilakukan melalui pendekatan tradisional seperti ritual, pengasingan, atau perlakuan kasar. Peran perawat belum dikenal dalam konteks ini.
 
-Membantu menangani aspek sosial pasien, seperti dukungan hukum, reintegrasi sosial, dan akses terhadap sumber daya masyarakat. Perawat mendampingi pasien dalam menjalani program rehabilitasi sosial. 
+- b. Revolusi Psikiatri
 
-d. Terapi Okupasi 
+Pada abad ke-18 hingga 19, muncul pendekatan moral terhadap pasien gangguan jiwa. Philippe Pinel di Prancis dan William Tuke di Inggris memperkenalkan perlakuan manusiawi terhadap pasien. Ini menjadi cikal bakal konsep keperawatan kesehatan jiwa yang lebih etis.
 
-Membantu pasien mengembangkan keterampilan untuk kehidupan sehari-hari melalui kegiatan yang terstruktur. Perawat memberikan dukungan untuk menjaga keberlanjutan program terapi. 
+- c. Peran Perawat Modern
 
-3. Tahapan Pencegahan 
+Florence Nightingale, melalui pendekatannya dalam keperawatan, menekankan pentingnya lingkungan yang mendukung penyembuhan, termasuk untuk pasien dengan gangguan mental. Pada abad ke-20, pendidikan formal untuk perawat kesehatan jiwa mulai berkembang di berbagai negara, termasuk Indonesia.
 
-Upaya pencegahan dalam keperawatan kesehatan jiwa dilakukan pada tiga tingkat berikut: 
+2. Kemajuan dalam Praktik Keperawatan Kesehatan Jiwa
 
-a. Pencegahan Primer 
+   - a. Metode Terapi Baru
 
-Bertujuan untuk menghindari terjadinya gangguan jiwa melalui edukasi kesehatan mental, promosi pola hidup sehat, dan menciptakan lingkungan yang mendukung. Contoh: Mengadakan seminar kesehatan mental di sekolah atau kampus. 
+Perkembangan terapi berbasis kognitif dan perilaku (CBT) menjadi pendekatan utama untuk berbagai gangguan mental seperti depresi dan kecemasan (Beck, 2009). Integrasi terapi farmakologis dengan psikososial memungkinkan perawatan yang lebih efektif
 
-- b. Pencegahan Sekunder 
+untuk gangguan berat seperti skizofrenia dan bipolar(American Psychiatric Association (APA), 2022).
 
-Deteksi dini gangguan mental dan intervensi segera untuk mencegah perburukan kondisi. Contoh: Skrining gejala depresi pada remaja atau memberikan terapi awal kepada pasien yang mengalami kecemasan. 
+- b. Pendekatan Holistik
 
-- c. Pencegahan Tersier 
+Keperawatan kesehatan jiwa modern tidak hanya fokus pada pengobatan medis tetapi juga memperhatikan aspek psikologis, sosial, budaya, dan spiritual pasien. Pendekatan ini memberikan hasil yang lebih baik dalam mendukung pemulihan pasien secara menyeluruh (Purnell, 2021).
 
-Bertujuan untuk mengurangi dampak jangka 
+- c. Teknologi dalam Keperawatan Jiwa
 
-15 
+Penggunaan aplikasi berbasis teknologi untuk terapi, konseling jarak jauh (tele-counseling), dan monitoring kesehatan jiwa pasien menjadi tren yang mempermudah akses layanan.
 
-panjang dari gangguan mental melalui rehabilitasi dan pencegahan kekambuhan. Contoh: Memberikan dukungan kepada pasien skizofrenia yang telah menjalani pengobatan untuk menjaga kestabilan kondisi mentalnya. 
+3. Tantangan dan Prospek Keperawatan Kesehatan Jiwa di Era Modern
 
-16 
+   - a. Tantangan
 
-###### **F. Perkembangan Keperawatan Kesehatan Jiwa** 
+      - 1) Stigma Sosial
 
-Keperawatan kesehatan jiwa telah mengalami perjalanan panjang dari sekadar bentuk perawatan dasar hingga menjadi disiplin ilmu yang terstruktur dan berbasis bukti (evidence-based). Perkembangannya mencakup sejarah awal, kemajuan metode, hingga tantangan yang dihadapi dalam praktik di era modern. Berikut adalah uraian rinci tentang perkembangan keperawatan kesehatan jiwa. 
+Meskipun telah ada kemajuan signifikan, stigma terhadap gangguan jiwa masih tinggi. Ini menghambat pasien dalam mencari bantuan.
 
-1. Sejarah Keperawatan Kesehatan Jiwa 
+- 2) Kekurangan Tenaga Ahli
 
-   - a. Era Tradisional 
+Di banyak negara, termasuk Indonesia, jumlah perawat kesehatan jiwa yang terlatih masih terbatas dibandingkan kebutuhan yang terus meningkat.
 
-Pada masa lalu, gangguan jiwa sering dianggap sebagai akibat dari dosa, gangguan spiritual, atau pengaruh supranatural. Perawatan biasanya dilakukan melalui pendekatan tradisional seperti ritual, pengasingan, atau perlakuan kasar. Peran perawat belum dikenal dalam konteks ini. 
+- 3) Kompleksitas Kasus
 
-- b. Revolusi Psikiatri 
+Meningkatnya gangguan jiwa akibat tekanan hidup modern, seperti depresi dan kecanduan teknologi, menuntut pendekatan baru yang lebih adaptif.
 
-Pada abad ke-18 hingga 19, muncul pendekatan moral terhadap pasien gangguan jiwa. Philippe Pinel di Prancis dan William Tuke di Inggris memperkenalkan perlakuan manusiawi terhadap pasien. Ini menjadi cikal bakal konsep keperawatan kesehatan jiwa yang lebih etis. 
+- b. Prospek
 
-- c. Peran Perawat Modern 
+   - 1) Peningkatan Literasi Kesehatan Jiwa
 
-Florence Nightingale, melalui pendekatannya dalam keperawatan, menekankan pentingnya lingkungan yang mendukung penyembuhan, termasuk untuk pasien dengan gangguan mental. Pada abad ke-20, pendidikan formal untuk perawat kesehatan jiwa mulai berkembang di berbagai negara, termasuk Indonesia. 
+Upaya edukasi masyarakat melalui kampanye publik mulai menunjukkan hasil positif dalam meningkatkan kesadaran dan penerimaan terhadap gangguan jiwa.
 
-2. Kemajuan dalam Praktik Keperawatan Kesehatan Jiwa 
+###### 2) Pendidikan dan Pelatihan
 
-   - a. Metode Terapi Baru 
+Pendidikan formal dan pelatihan khusus bagi perawat kesehatan jiwa terus berkembang, menciptakan tenaga kerja yang lebih kompeten.
 
-17 
+- 3) Integrasi Pelayanan Kesehatan Jiwa dalam Sistem Kesehatan Umum
 
-Perkembangan terapi berbasis kognitif dan perilaku (CBT) menjadi pendekatan utama untuk berbagai gangguan mental seperti depresi dan kecemasan (Beck, 2009). Integrasi terapi farmakologis dengan psikososial memungkinkan perawatan yang lebih efektif 
+Banyak negara mulai mengintegrasikan layanan kesehatan jiwa ke dalam layanan kesehatan primer untuk meningkatkan aksesibilitas.
 
-18 
+###### G. Standar Praktik Keperawatan Kesehatan Jiwa
 
-untuk gangguan berat seperti skizofrenia dan bipolar(American Psychiatric Association (APA), 2022). 
+Standar praktik keperawatan kesehatan jiwa bertujuan untuk memberikan panduan kepada perawat dalam memberikan pelayanan yang holistik dan berbasis bukti. Standar ini mencakup seluruh tahapan asuhan keperawatan, mulai dari asesmen hingga evaluasi, yang berfokus pada pemulihan kesehatan jiwa individu, keluarga, dan masyarakat.
 
-- b. Pendekatan Holistik 
+1. Standar 1: Asesmen
 
-Keperawatan kesehatan jiwa modern tidak hanya fokus pada pengobatan medis tetapi juga memperhatikan aspek psikologis, sosial, budaya, dan spiritual pasien. Pendekatan ini memberikan hasil yang lebih baik dalam mendukung pemulihan pasien secara menyeluruh (Purnell, 2021). 
+Mengumpulkan data komprehensif mengenai kondisi bio-psiko-sosial, spiritual, dan budaya pasien. Penggunaan alat asesmen seperti MMSE ( _Mini-Mental State Examination_ ), SRQ-20 ( _Self-Reporting Questionnaire_ ), atau _Hamilton Anxiety_ Scale. Identifikasi kebutuhan pasien, seperti risiko bunuh diri, isolasi sosial, atau kecemasan.
 
-- c. Teknologi dalam Keperawatan Jiwa 
+2. Standar 2: Diagnosa Keperawatan
 
-Penggunaan aplikasi berbasis teknologi untuk terapi, konseling jarak jauh (tele-counseling), dan monitoring kesehatan jiwa pasien menjadi tren yang mempermudah akses layanan. 
+Mengidentifikasi masalah keperawatan
 
-3. Tantangan dan Prospek Keperawatan Kesehatan Jiwa di Era Modern 
+berdasarkan hasil asesmen, Menetapkan diagnosa keperawatan menggunakan SDKI (Standar Diagnosis Keperawatan Indonesia). Contoh diagnosa Halusinasi, Waham, Resiko bunuh diri, Resiko kekerasan, Isolasi sosial, Harga diri rendah, Defisit perawatan diri.
 
-   - a. Tantangan 
+3. Standar 3: Perencanaan Keperawatan Merancang rencana asuhan keperawatan sesuai
 
-      - 1) Stigma Sosial 
+prioritas pasien, menyusun tujuan dengan menentukan luar keperawatan menggunakan SLKI (Standar Luaran Keperawatan Indonesia) dan Menyusun rencana
 
-Meskipun telah ada kemajuan signifikan, stigma terhadap gangguan jiwa masih tinggi. Ini menghambat pasien dalam mencari bantuan. 
+keperawatan menggunakan SIKI (Standar Intervensi Keperawatan Indonesia).
 
-- 2) Kekurangan Tenaga Ahli 
+4. Standar 4: Implementasi
 
-Di banyak negara, termasuk Indonesia, jumlah perawat kesehatan jiwa yang terlatih masih terbatas dibandingkan kebutuhan yang terus meningkat. 
+Melakukan tindakan keperawatan sesuai rencana yang telah ditetapkan baik sifatnya: Observasi, Terapeutik, Edukasi dan Kolaborasi.
 
-- 3) Kompleksitas Kasus 
+5. Standar 5: Evaluasi
 
-Meningkatnya gangguan jiwa akibat tekanan hidup modern, seperti depresi dan kecanduan teknologi, menuntut pendekatan baru yang lebih adaptif. 
+Mengevaluasi efektivitas intervensi yang telah diberikan, mengukur pencapaian tujuan asuhan keperawatan atau luaran keperawatan yang sudah ditetapkan (SLKI), dan membuat rencana lanjutan jika diperlukan.
 
-- b. Prospek 
+###### H. Peran Perawat Kesehatan Jiwa
 
-   - 1) Peningkatan Literasi Kesehatan Jiwa 
+Perawat kesehatan jiwa memiliki peran yang sangat penting dalam merawat pasien dengan gangguan kesehatan jiwa, baik di rumah sakit, puskesmas, maupun dalam keperawatan komunitas. Perawat bertanggung jawab tidak hanya untuk memberikan perawatan fisik, tetapi juga untuk mendukung pasien dalam proses pemulihan mental dan emosional mereka. Berikut adalah beberapa peran perawat kesehatan jiwa menurut berbagai ahli dan praktik keperawatan:
 
-19 
+1. Peran Sebagai Pemberi Perawatan ( _Caregiver_ )
 
-Upaya edukasi masyarakat melalui kampanye publik mulai menunjukkan hasil positif dalam meningkatkan kesadaran dan penerimaan terhadap gangguan jiwa. 
+Sebagai pemberi perawatan, perawat kesehatan jiwa bertanggung jawab untuk memberikan perawatan langsung kepada pasien dengan gangguan kesehatan jiwa. Perawat melakukan asesmen untuk memahami kondisi fisik, emosional, dan mental pasien, serta merencanakan intervensi yang tepat sesuai dengan kebutuhan individu. Perawat juga memberikan pengobatan yang tepat, memberikan terapi psikologis sederhana, serta memantau efek samping dari pengobatan (Neuman, 1995).
 
-20 
+2. Peran Sebagai Pengasuh Emosional dan Sosial ( _Emotional and Social Supporter_ )
 
-###### 2) Pendidikan dan Pelatihan 
+Perawat kesehatan jiwa sering kali berfungsi sebagai pengasuh emosional bagi pasien yang mengalami gangguan mental, seperti kecemasan, depresi, atau gangguan psikosis. Mereka berkomunikasi dengan pasien untuk memberikan dukungan sosial, mendengarkan keluhan dan perasaan pasien, serta membantu pasien untuk memahami dan mengelola emosinya. Dalam hubungan ini, perawat menggunakan pendekatan terapeutik untuk membantu pasien mengatasi stres dan kecemasan mereka (Peplau, 1997).
 
-Pendidikan formal dan pelatihan khusus bagi perawat kesehatan jiwa terus berkembang, menciptakan tenaga kerja yang lebih kompeten. 
+3. Peran Sebagai Pendamping dalam Proses Terapeutik
 
-- 3) Integrasi Pelayanan Kesehatan Jiwa dalam Sistem Kesehatan Umum 
+- ( _Therapeutic Companion)_
 
-Banyak negara mulai mengintegrasikan layanan kesehatan jiwa ke dalam layanan kesehatan primer untuk meningkatkan aksesibilitas. 
+Perawat memainkan peran kunci dalam membimbing pasien melalui proses terapeutik. Mereka bekerja sama dengan pasien untuk mengidentifikasi dan memecahkan masalah yang dihadapi, serta mendukung pengembangan keterampilan koping yang efektif. Dalam konteks ini, perawat menciptakan lingkungan yang aman dan mendukung dimana pasien dapat merasa dihargai dan didengarkan. Mereka membantu pasien untuk mencapai pemahaman yang lebih baik tentang kondisi mental mereka, serta memberikan dukungan selama proses pemulihan (Roy, 2009).
 
-###### **G. Standar Praktik Keperawatan Kesehatan Jiwa** 
+4. Peran Sebagai Pendidik ( _Educator_ )
 
-Standar praktik keperawatan kesehatan jiwa bertujuan untuk memberikan panduan kepada perawat dalam memberikan pelayanan yang holistik dan berbasis bukti. Standar ini mencakup seluruh tahapan asuhan keperawatan, mulai dari asesmen hingga evaluasi, yang berfokus pada pemulihan kesehatan jiwa individu, keluarga, dan masyarakat. 
+Sebagai pendidik, perawat kesehatan jiwa bertugas memberikan informasi kepada pasien dan keluarganya mengenai gangguan kesehatan jiwa yang dialami. Ini termasuk memberikan edukasi tentang pengobatan, pengelolaan gejala, teknik relaksasi, serta bagaimana cara menghindari faktor pemicu yang dapat memperburuk kondisi kesehatan jiwa pasien. Perawat
 
-1. Standar 1: Asesmen 
+juga memberikan informasi mengenai dukungan sosial yang tersedia dan membantu pasien serta keluarganya untuk memahami pentingnya perawatan lanjutan (Meleis, 2007).
 
-Mengumpulkan data komprehensif mengenai kondisi bio-psiko-sosial, spiritual, dan budaya pasien. Penggunaan alat asesmen seperti MMSE ( _Mini-Mental State Examination_ ), SRQ-20 ( _Self-Reporting Questionnaire_ ), atau _Hamilton Anxiety_ Scale. Identifikasi kebutuhan pasien, seperti risiko bunuh diri, isolasi sosial, atau kecemasan. 
+5. Peran Sebagai Fasilitator dalam Intervensi Psikososial ( _Facilitator in Psychosocial Interventions_ )
 
-2. Standar 2: Diagnosa Keperawatan 
+Perawat kesehatan jiwa berperan dalam melakukan intervensi psikososial untuk membantu pasien mengembangkan keterampilan sosial yang sehat dan meningkatkan kualitas hidup mereka. Ini termasuk intervensi untuk mengatasi kesepian, meningkatkan interaksi sosial, dan memfasilitasi kegiatan yang dapat meningkatkan kesejahteraan psikologis pasien. Perawat menggunakan teknik komunikasi yang efektif, seperti mendengarkan secara aktif, memberikan umpan balik yang membangun, dan membantu pasien untuk memahami perasaan dan emosi mereka (Benner, 1984).
 
-Mengidentifikasi masalah keperawatan 
+6. Peran Sebagai Penghubung antara Pasien dan Tim Kesehatan ( _Coordinator and Liaison_ )
 
-berdasarkan hasil asesmen, Menetapkan diagnosa keperawatan menggunakan SDKI (Standar Diagnosis Keperawatan Indonesia). Contoh diagnosa Halusinasi, Waham, Resiko bunuh diri, Resiko kekerasan, Isolasi sosial, Harga diri rendah, Defisit perawatan diri. 
+Perawat kesehatan jiwa juga berfungsi sebagai penghubung antara pasien dan anggota tim kesehatan lainnya, seperti psikolog, psikiater, pekerja sosial, dan keluarga. Mereka membantu mengkoordinasikan perawatan dan memastikan bahwa semua informasi mengenai kondisi pasien diteruskan dengan tepat kepada semua pihak yang terlibat dalam perawatan. Perawat juga membantu memfasilitasi rujukan ke pelayanan kesehatan lainnya jika diperlukan (Rogers, 1970).
 
-21 
+7. Peran Sebagai Pengamat dan Evaluator ( _Observer and Evaluator_ )
 
-3. Standar 3: Perencanaan Keperawatan Merancang rencana asuhan keperawatan sesuai 
+Perawat kesehatan jiwa melakukan evaluasi berkala terhadap kondisi pasien, mengidentifikasi perubahan dalam gejala atau perilaku, serta memantau efek terapi yang diberikan. Mereka harus memperhatikan tanda-tanda peringatan yang menunjukkan perubahan kondisi mental pasien, seperti peningkatan kecemasan, depresi, atau perilaku berisiko.
 
-prioritas pasien, menyusun tujuan dengan menentukan luar keperawatan menggunakan SLKI (Standar Luaran Keperawatan Indonesia) dan Menyusun rencana 
+Hasil evaluasi ini kemudian digunakan untuk menyesuaikan rencana perawatan agar lebih efektif (Neuman, 1995).
 
-22 
+###### 8. Peran Sebagai Advokat untuk Pasien ( _Advocate)_
 
-keperawatan menggunakan SIKI (Standar Intervensi Keperawatan Indonesia). 
+Sebagai advokat, perawat kesehatan jiwa berperan dalam memastikan bahwa hak-hak pasien dihormati dan diperhatikan selama proses perawatan. Mereka membantu pasien untuk berbicara tentang kebutuhannya, baik dalam hal perawatan medis, dukungan sosial, atau kebutuhan psikologis lainnya. Perawat juga memberikan informasi kepada pasien tentang hak-hak mereka dalam perawatan kesehatan dan membantu mereka untuk mengakses sumber daya yang mereka perlukan untuk mendukung pemulihan mereka (Peplau, 1997).
 
-4. Standar 4: Implementasi 
+###### I. Sasaran dalam Keperawatan Kesehatan Jiwa
 
-Melakukan tindakan keperawatan sesuai rencana yang telah ditetapkan baik sifatnya: Observasi, Terapeutik, Edukasi dan Kolaborasi. 
+Keperawatan kesehatan jiwa memiliki berbagai sasaran yang bertujuan untuk meningkatkan kesejahteraan mental dan emosional pasien yang mengalami gangguan jiwa. Sasaran ini ditetapkan berdasarkan asesmen menyeluruh terhadap kondisi fisik, psikologis, sosial, dan lingkungan pasien. Perawat berperan dalam merancang, melaksanakan, dan mengevaluasi intervensi yang sesuai untuk setiap pasien agar dapat mencapai keseimbangan emosional dan kualitas hidup yang lebih baik. Berikut adalah beberapa sasaran utama dalam keperawatan kesehatan jiwa: 1. Peningkatan Kesejahteraan Mental Pasien
 
-5. Standar 5: Evaluasi 
+Sasaran utama dalam keperawatan kesehatan jiwa adalah meningkatkan kesejahteraan mental pasien. Ini mencakup pengurangan gejala-gejala gangguan jiwa seperti kecemasan, depresi, atau gangguan afektif. Perawat bertugas untuk membantu pasien dalam mengidentifikasi masalah yang mereka hadapi, mengembangkan keterampilan koping yang lebih baik, dan meningkatkan rasa kontrol diri pasien
 
-Mengevaluasi efektivitas intervensi yang telah diberikan, mengukur pencapaian tujuan asuhan keperawatan atau luaran keperawatan yang sudah ditetapkan (SLKI), dan membuat rencana lanjutan jika diperlukan. 
+(Cherry, 2021). Seorang pasien dengan gangguan kecemasan akan diajarkan teknik relaksasi (seperti pernapasan dalam atau meditasi) untuk mengurangi kecemasan yang dirasakannya dan meningkatkan kontrol emosionalnya. Pasien dengan depresi akan diberikan dukungan emosional
 
-###### **H. Peran Perawat Kesehatan Jiwa** 
+dan diberi informasi mengenai terapi perilaku kognitif (CBT) untuk membantu mereka mengatasi pikiran negatif.
 
-Perawat kesehatan jiwa memiliki peran yang sangat penting dalam merawat pasien dengan gangguan kesehatan jiwa, baik di rumah sakit, puskesmas, maupun dalam keperawatan komunitas. Perawat bertanggung jawab tidak hanya untuk memberikan perawatan fisik, tetapi juga untuk mendukung pasien dalam proses pemulihan mental dan emosional mereka. Berikut adalah beberapa peran perawat kesehatan jiwa menurut berbagai ahli dan praktik keperawatan: 
+2. Peningkatan Keterampilan Koping ( _Coping Skills_ )
 
-1. Peran Sebagai Pemberi Perawatan ( _Caregiver_ ) 
+Sasaran lainnya adalah membantu pasien untuk mengembangkan keterampilan koping yang sehat untuk menghadapi stres atau gangguan emosional. Perawat membantu pasien untuk mengenali faktorfaktor pemicu (triggers) stres dan memberikan pendekatan untuk mengelola stres tersebut dengan cara yang lebih konstruktif (Sullivan, 2019). Pasien yang mengalami stres kronis akibat pekerjaan dapat diberi teknik manajemen stres seperti time management, relaksasi, atau perencanaan kegiatan yang lebih realistis untuk mengurangi beban mental.
 
-Sebagai pemberi perawatan, perawat kesehatan jiwa bertanggung jawab untuk memberikan perawatan langsung kepada pasien dengan gangguan kesehatan jiwa. Perawat melakukan asesmen untuk memahami kondisi fisik, emosional, dan mental pasien, serta merencanakan intervensi yang tepat sesuai dengan kebutuhan individu. Perawat juga memberikan pengobatan yang tepat, memberikan terapi psikologis sederhana, serta memantau efek samping dari pengobatan (Neuman, 1995). 
+3. Peningkatan Keterlibatan Pasien dalam Pengobatan dan Perawatan
 
-23 
+Keterlibatan aktif pasien dalam perawatan dan pengobatan mereka adalah sasaran penting dalam keperawatan kesehatan jiwa. Hal ini bertujuan agar pasien merasa memiliki kontrol atas kondisi kesehatannya, sehingga mereka lebih kooperatif dalam menjalani terapi atau pengobatan yang dianjurkan (Morgan, 2020). Seorang pasien dengan gangguan bipolar diberi penjelasan mengenai pentingnya adherensi terhadap pengobatan (obat stabilizer suasana hati) dan diajak berdiskusi tentang peran mereka dalam menjaga rutinitas obat yang teratur. Pasien dengan gangguan stres pascatrauma (PTSD) didorong untuk berpartisipasi dalam terapi kelompok untuk meningkatkan keterampilan sosial dan berbagi pengalaman dengan orang lain yang memiliki masalah serupa.
 
-2. Peran Sebagai Pengasuh Emosional dan Sosial ( _Emotional and Social Supporter_ ) 
+4. Pemulihan Fungsi Sosial Pasien
 
-Perawat kesehatan jiwa sering kali berfungsi sebagai pengasuh emosional bagi pasien yang mengalami gangguan mental, seperti kecemasan, depresi, atau gangguan psikosis. Mereka berkomunikasi dengan pasien untuk memberikan dukungan sosial, mendengarkan keluhan dan perasaan pasien, serta membantu pasien untuk memahami dan mengelola emosinya. Dalam hubungan ini, perawat menggunakan pendekatan terapeutik untuk membantu pasien mengatasi stres dan kecemasan mereka (Peplau, 1997). 
+Sasaran lain adalah pemulihan fungsi sosial pasien, yang meliputi kemampuan pasien untuk berinteraksi dengan orang lain, menjalani kehidupan sosial, dan melakukan aktivitas sehari-hari secara produktif. Perawat mendorong pasien untuk membangun kembali hubungan interpersonal yang sehat dan terlibat dalam kegiatan sosial yang positif .
 
-3. Peran Sebagai Pendamping dalam Proses Terapeutik 
+Pasien yang sebelumnya menghindari interaksi sosial akibat gangguan kecemasan sosial akan didorong untuk menghadiri kelompok dukungan atau acara sosial kecil untuk meningkatkan keterampilan sosial mereka. Pasien dengan gangguan bipolar diberi dukungan untuk kembali bekerja atau melanjutkan pendidikan, dengan memberi pemahaman tentang bagaimana mereka bisa menjaga stabilitas suasana hati mereka saat berinteraksi di lingkungan sosial.
 
-- ( _Therapeutic Companion)_ 
+5. Pencegahan Kekambuhan dan Komplikasi
 
-Perawat memainkan peran kunci dalam membimbing pasien melalui proses terapeutik. Mereka bekerja sama dengan pasien untuk mengidentifikasi dan memecahkan masalah yang dihadapi, serta mendukung pengembangan keterampilan koping yang efektif. Dalam konteks ini, perawat menciptakan lingkungan yang aman dan mendukung dimana pasien dapat merasa dihargai dan didengarkan. Mereka membantu pasien untuk mencapai pemahaman yang lebih baik tentang kondisi mental mereka, serta memberikan dukungan selama proses pemulihan (Roy, 2009). 
+Dalam keperawatan kesehatan jiwa, salah satu sasaran adalah mencegah kekambuhan gangguan jiwa dan komplikasi yang mungkin timbul. Ini melibatkan pemantauan rutin terhadap kondisi pasien dan identifikasi tanda-tanda peringatan yang menunjukkan potensi kekambuhan. Pasien yang memiliki riwayat gangguan kecemasan diberi informasi tentang tandatanda awal serangan kecemasan dan cara-cara untuk mengelola stres agar tidak berkembang menjadi gangguan yang lebih serius. Pasien yang menjalani perawatan untuk skizofrenia akan diberikan edukasi tentang pentingnya rutin mengkonsumsi obat antipsikotik dan menjaga kesehatan mental mereka melalui aktivitas fisik dan relaksasi.
 
-4. Peran Sebagai Pendidik ( _Educator_ ) 
+6. Meningkatkan Kualitas Hidup Pasien
 
-Sebagai pendidik, perawat kesehatan jiwa bertugas memberikan informasi kepada pasien dan keluarganya mengenai gangguan kesehatan jiwa yang dialami. Ini termasuk memberikan edukasi tentang pengobatan, pengelolaan gejala, teknik relaksasi, serta bagaimana cara menghindari faktor pemicu yang dapat memperburuk kondisi kesehatan jiwa pasien. Perawat 
+Sasaran terakhir adalah meningkatkan kualitas hidup pasien secara keseluruhan, termasuk mengurangi gejala-gejala negatif yang dapat mempengaruhi fungsi kehidupan sehari-hari mereka. Kualitas hidup pasien yang baik mencakup keseimbangan antara aspek fisik, mental, emosional, sosial, dan spiritual. Pasien dengan gangguan tidur yang disebabkan oleh kecemasan akan dibantu untuk membangun kebiasaan tidur yang sehat melalui terapi perilaku tidur dan teknik relaksasi.
 
-24 
+Pasien yang mengalami depresi kronis didorong untuk berpartisipasi dalam kegiatan yang mereka nikmati, seperti berolahraga, berkebun, atau
 
-juga memberikan informasi mengenai dukungan sosial yang tersedia dan membantu pasien serta keluarganya untuk memahami pentingnya perawatan lanjutan (Meleis, 2007). 
+seni, untuk meningkatkan kualitas hidup dan kesejahteraan emosional mereka.
 
-25 
+###### DAFTAR PUSTAKA
 
-5. Peran Sebagai Fasilitator dalam Intervensi Psikososial ( _Facilitator in Psychosocial Interventions_ ) 
+- American Psychiatric Association (APA). (2022). _Diagnostic and Statistical Manual of Mental Disorders (5th ed., DSM-5-TR)_ . APA Publishing.
 
-Perawat kesehatan jiwa berperan dalam melakukan intervensi psikososial untuk membantu pasien mengembangkan keterampilan sosial yang sehat dan meningkatkan kualitas hidup mereka. Ini termasuk intervensi untuk mengatasi kesepian, meningkatkan interaksi sosial, dan memfasilitasi kegiatan yang dapat meningkatkan kesejahteraan psikologis pasien. Perawat menggunakan teknik komunikasi yang efektif, seperti mendengarkan secara aktif, memberikan umpan balik yang membangun, dan membantu pasien untuk memahami perasaan dan emosi mereka (Benner, 1984). 
+Beck, A. T. , & A. B. A. (2009). _Depression: Causes and Treatment_ .
 
-6. Peran Sebagai Penghubung antara Pasien dan Tim Kesehatan ( _Coordinator and Liaison_ ) 
+University of Pennsylvania Press.
 
-Perawat kesehatan jiwa juga berfungsi sebagai penghubung antara pasien dan anggota tim kesehatan lainnya, seperti psikolog, psikiater, pekerja sosial, dan keluarga. Mereka membantu mengkoordinasikan perawatan dan memastikan bahwa semua informasi mengenai kondisi pasien diteruskan dengan tepat kepada semua pihak yang terlibat dalam perawatan. Perawat juga membantu memfasilitasi rujukan ke pelayanan kesehatan lainnya jika diperlukan (Rogers, 1970). 
+- Benner, P. (1984). _From Novice to Expert: Excellence and Power in Clinical Nursing Practice_ . Addison-Wesley.
 
-7. Peran Sebagai Pengamat dan Evaluator ( _Observer and Evaluator_ ) 
+- Cherry, B. (2021). Contemporary Nursing: Issues, Trends, and Management. 9th ed. _Elsevier Health Sciences_ .
 
-Perawat kesehatan jiwa melakukan evaluasi berkala terhadap kondisi pasien, mengidentifikasi perubahan dalam gejala atau perilaku, serta memantau efek terapi yang diberikan. Mereka harus memperhatikan tanda-tanda peringatan yang menunjukkan perubahan kondisi mental pasien, seperti peningkatan kecemasan, depresi, atau perilaku berisiko. 
+- Kementerian Kesehatan Republik Indonesia. (2018). _Riset Kesehatan Dasar (Riskesdas)_ .
 
-26 
+Meleis, A. I. (2007). _Theoretical Nursing: Development and Progress_ .
 
-Hasil evaluasi ini kemudian digunakan untuk menyesuaikan rencana perawatan agar lebih efektif (Neuman, 1995). 
+Lippincott Williams & Wilkins.
 
-27 
+Morgan, T. , & S. T. (2020). Foundations of Mental Health Nursing.
 
-###### 8. Peran Sebagai Advokat untuk Pasien ( _Advocate)_ 
+3rd ed. _Sage Publications._
 
-Sebagai advokat, perawat kesehatan jiwa berperan dalam memastikan bahwa hak-hak pasien dihormati dan diperhatikan selama proses perawatan. Mereka membantu pasien untuk berbicara tentang kebutuhannya, baik dalam hal perawatan medis, dukungan sosial, atau kebutuhan psikologis lainnya. Perawat juga memberikan informasi kepada pasien tentang hak-hak mereka dalam perawatan kesehatan dan membantu mereka untuk mengakses sumber daya yang mereka perlukan untuk mendukung pemulihan mereka (Peplau, 1997). 
+- Neuman, B. (1995). _The Neuman Systems Model: A Total System Approach to Nursing Care_ . Appleton & Lange.
 
-###### **I. Sasaran dalam Keperawatan Kesehatan Jiwa** 
+- Peplau, H. E. (1997). _Interpersonal Relations in Nursing: A Conceptual Frame of Reference for Psychodynamic Nursing_ . Publishing Company.
 
-Keperawatan kesehatan jiwa memiliki berbagai sasaran yang bertujuan untuk meningkatkan kesejahteraan mental dan emosional pasien yang mengalami gangguan jiwa. Sasaran ini ditetapkan berdasarkan asesmen menyeluruh terhadap kondisi fisik, psikologis, sosial, dan lingkungan pasien. Perawat berperan dalam merancang, melaksanakan, dan mengevaluasi intervensi yang sesuai untuk setiap pasien agar dapat mencapai keseimbangan emosional dan kualitas hidup yang lebih baik. Berikut adalah beberapa sasaran utama dalam keperawatan kesehatan jiwa: 1. Peningkatan Kesejahteraan Mental Pasien 
+- Purnell, L. D. , & P. B. J. (2021). _Transcultural Health Care: A Culturally Competent Approach_ . F.A. Davis Company.
 
-Sasaran utama dalam keperawatan kesehatan jiwa adalah meningkatkan kesejahteraan mental pasien. Ini mencakup pengurangan gejala-gejala gangguan jiwa seperti kecemasan, depresi, atau gangguan afektif. Perawat bertugas untuk membantu pasien dalam mengidentifikasi masalah yang mereka hadapi, mengembangkan keterampilan koping yang lebih baik, dan meningkatkan rasa kontrol diri pasien 
+Rogers, M. E. (1970). _An Introduction to the Theoretical Basis of Nursing_ .
 
-28 
+Davis Company.
 
-(Cherry, 2021). Seorang pasien dengan gangguan kecemasan akan diajarkan teknik relaksasi (seperti pernapasan dalam atau meditasi) untuk mengurangi kecemasan yang dirasakannya dan meningkatkan kontrol emosionalnya. Pasien dengan depresi akan diberikan dukungan emosional 
+Rohman, M. , & S. S. (2016). _Psikologi Kesehatan: Teori dan Praktek_ .
 
-29 
+Pustaka Pelajar.
 
-dan diberi informasi mengenai terapi perilaku kognitif (CBT) untuk membantu mereka mengatasi pikiran negatif. 
+Roy, C. (2009). _The Roy Adaptation Model: Theoretical Foundations and Applications_ . Pearson Education.
 
-2. Peningkatan Keterampilan Koping ( _Coping Skills_ ) 
+- Sullivan, S. , & M. E. S. (2019). Psychiatric Nursing: Assessment, Care Plans, and Medications. 7th ed. _Elsevier Health Sciences._
 
-Sasaran lainnya adalah membantu pasien untuk mengembangkan keterampilan koping yang sehat untuk menghadapi stres atau gangguan emosional. Perawat membantu pasien untuk mengenali faktorfaktor pemicu (triggers) stres dan memberikan pendekatan untuk mengelola stres tersebut dengan cara yang lebih konstruktif (Sullivan, 2019). Pasien yang mengalami stres kronis akibat pekerjaan dapat diberi teknik manajemen stres seperti time management, relaksasi, atau perencanaan kegiatan yang lebih realistis untuk mengurangi beban mental. 
+- Townsend, M. C. , & M. K. I. (2022). _Psychiatric Mental Health Nursing: Concepts of Care in Evidence-Based Practice_ . F.A. Davis Company.
 
-3. Peningkatan Keterlibatan Pasien dalam Pengobatan dan Perawatan 
+- World Health Organization (WHO). (2023). _Mental Health. Retrieved from https://www.who.int_ .
 
-Keterlibatan aktif pasien dalam perawatan dan pengobatan mereka adalah sasaran penting dalam keperawatan kesehatan jiwa. Hal ini bertujuan agar pasien merasa memiliki kontrol atas kondisi kesehatannya, sehingga mereka lebih kooperatif dalam menjalani terapi atau pengobatan yang dianjurkan (Morgan, 2020). Seorang pasien dengan gangguan bipolar diberi penjelasan mengenai pentingnya adherensi terhadap pengobatan (obat stabilizer suasana hati) dan diajak berdiskusi tentang peran mereka dalam menjaga rutinitas obat yang teratur. Pasien dengan gangguan stres pascatrauma (PTSD) didorong untuk berpartisipasi dalam terapi kelompok untuk meningkatkan keterampilan sosial dan berbagi pengalaman dengan orang lain yang memiliki masalah serupa. 
+## BAB
 
-4. Pemulihan Fungsi Sosial Pasien 
+# TEORI DAN MODEL KEPERAWATAN JIWA 2
 
-30 
+**Hanim Nur Faizah, S.Kep., Ns., M.Kep.**
 
-Sasaran lain adalah pemulihan fungsi sosial pasien, yang meliputi kemampuan pasien untuk berinteraksi dengan orang lain, menjalani kehidupan sosial, dan melakukan aktivitas sehari-hari secara produktif. Perawat mendorong pasien untuk membangun kembali hubungan interpersonal yang sehat dan terlibat dalam kegiatan sosial yang positif . 
+###### A. Pendahuluan
 
-31 
+Model konseptual merupakan kerangka kerja konseptual, system atau skema yang menerangkan tentang serangkaian ide global tentang keterlibatan individu, kelompok, situasi atau kejadian terhadap suatu ilmu dan perkembangannya. Konsep model keperawatan jiwa tentunya mengarah pada kesehatan jiwa seseorang, yaitu perasaan sehat dan bahagia serta mampu mengatasi tantangan hidup, dapat menerima orang lain sebagaimana adanya, serta mempunyai sikap positif pada diri sendiri dan orang lain.
 
-Pasien yang sebelumnya menghindari interaksi sosial akibat gangguan kecemasan sosial akan didorong untuk menghadiri kelompok dukungan atau acara sosial kecil untuk meningkatkan keterampilan sosial mereka. Pasien dengan gangguan bipolar diberi dukungan untuk kembali bekerja atau melanjutkan pendidikan, dengan memberi pemahaman tentang bagaimana mereka bisa menjaga stabilitas suasana hati mereka saat berinteraksi di lingkungan sosial. 
+Kesehatan jiwa seseorang meliputi, perasaan terhadap diri sendiri, terhadap orang lain, mengatasi persoalan hidup sehari-hari. Model konseptual keperawatan jiwa mengurai situasi yang terjadi dalam lingkungan atau stresor yang mengakibatkan seseorang individu menciptakan perubahan yang adaptif baik secara mandiri maupun bantuan perawat. Model konseptual keperawatan jiwa merupakan upaya yang dilakukan baik oleh perawat untuk menolong seseorang dalam mempertahankan keseimbangan melalui mekanisme
 
-5. Pencegahan Kekambuhan dan Komplikasi 
+koping yang positif untuk mengatasi stresor yang dialaminya (Videbeck, 2008). Oleh karena itu, berbagai teori keperawatan yang sering digunakan dalam keperawatan kesehatan jiwa sangat banyak, mulai dari teori tentang psikodinamika
 
-Dalam keperawatan kesehatan jiwa, salah satu sasaran adalah mencegah kekambuhan gangguan jiwa dan komplikasi yang mungkin timbul. Ini melibatkan pemantauan rutin terhadap kondisi pasien dan identifikasi tanda-tanda peringatan yang menunjukkan potensi kekambuhan. Pasien yang memiliki riwayat gangguan kecemasan diberi informasi tentang tandatanda awal serangan kecemasan dan cara-cara untuk mengelola stres agar tidak berkembang menjadi gangguan yang lebih serius. Pasien yang menjalani perawatan untuk skizofrenia akan diberikan edukasi tentang pentingnya rutin mengkonsumsi obat antipsikotik dan menjaga kesehatan mental mereka melalui aktivitas fisik dan relaksasi. 
+bagaimana gangguan jiwa itu terjadi sampai pada semua tindakan dan intervensi untuk membantu pasien
 
-6. Meningkatkan Kualitas Hidup Pasien 
+gangguan jiwa. Teori model yang paling banyak digunakan dalam keperawatan kesehatan jiwa dan wajib diketahui bagi tenaga kesehatan yang bekerja di area keperawatan kesehatan jiwa, pemerhati masalah kesehatan jiwa atau termasuk _care giver_ antara lain tentang perkembangan kepribadian dan pengaruhnya terhadap penyimpanganperilaku sehingga menimbulkan gangguan jiwa, teori model psikobiologi dari gangguan jiwa dan teori pengaruh budaya dan spiritualitas pada gangguan jiwa (Alligood, 2010).
 
-Sasaran terakhir adalah meningkatkan kualitas hidup pasien secara keseluruhan, termasuk mengurangi gejala-gejala negatif yang dapat mempengaruhi fungsi kehidupan sehari-hari mereka. Kualitas hidup pasien yang baik mencakup keseimbangan antara aspek fisik, mental, emosional, sosial, dan spiritual. Pasien dengan gangguan tidur yang disebabkan oleh kecemasan akan dibantu untuk membangun kebiasaan tidur yang sehat melalui terapi perilaku tidur dan teknik relaksasi. 
+**Tabel 2.1** Teori dalam lingkup kesehatan jiwa
 
-32 
-
-Pasien yang mengalami depresi kronis didorong untuk berpartisipasi dalam kegiatan yang mereka nikmati, seperti berolahraga, berkebun, atau 
-
-33 
-
-seni, untuk meningkatkan kualitas hidup dan kesejahteraan emosional mereka. 
-
-34 
-
-###### **DAFTAR PUSTAKA** 
-
-- American Psychiatric Association (APA). (2022). _Diagnostic and Statistical Manual of Mental Disorders (5th ed., DSM-5-TR)_ . APA Publishing. 
-
-Beck, A. T. , & A. B. A. (2009). _Depression: Causes and Treatment_ . 
-
-University of Pennsylvania Press. 
-
-- Benner, P. (1984). _From Novice to Expert: Excellence and Power in Clinical Nursing Practice_ . Addison-Wesley. 
-
-- Cherry, B. (2021). Contemporary Nursing: Issues, Trends, and Management. 9th ed. _Elsevier Health Sciences_ . 
-
-- Kementerian Kesehatan Republik Indonesia. (2018). _Riset Kesehatan Dasar (Riskesdas)_ . 
-
-Meleis, A. I. (2007). _Theoretical Nursing: Development and Progress_ . 
-
-Lippincott Williams & Wilkins. 
-
-Morgan, T. , & S. T. (2020). Foundations of Mental Health Nursing. 
-
-3rd ed. _Sage Publications._ 
-
-- Neuman, B. (1995). _The Neuman Systems Model: A Total System Approach to Nursing Care_ . Appleton & Lange. 
-
-- Peplau, H. E. (1997). _Interpersonal Relations in Nursing: A Conceptual Frame of Reference for Psychodynamic Nursing_ . Publishing Company. 
-
-- Purnell, L. D. , & P. B. J. (2021). _Transcultural Health Care: A Culturally Competent Approach_ . F.A. Davis Company. 
-
-Rogers, M. E. (1970). _An Introduction to the Theoretical Basis of Nursing_ . 
-
-Davis Company. 
-
-35 
-
-Rohman, M. , & S. S. (2016). _Psikologi Kesehatan: Teori dan Praktek_ . 
-
-Pustaka Pelajar. 
-
-Roy, C. (2009). _The Roy Adaptation Model: Theoretical Foundations and Applications_ . Pearson Education. 
-
-36 
-
-- Sullivan, S. , & M. E. S. (2019). Psychiatric Nursing: Assessment, Care Plans, and Medications. 7th ed. _Elsevier Health Sciences._ 
-
-- Townsend, M. C. , & M. K. I. (2022). _Psychiatric Mental Health Nursing: Concepts of Care in Evidence-Based Practice_ . F.A. Davis Company. 
-
-- World Health Organization (WHO). (2023). _Mental Health. Retrieved from https://www.who.int_ . 
-
-37 
-
-## **BAB** 
-
-# **TEORI DAN MODEL KEPERAWATAN JIWA 2** 
-
-**Hanim Nur Faizah, S.Kep., Ns., M.Kep.** 
-
-###### **A. Pendahuluan** 
-
-Model konseptual merupakan kerangka kerja konseptual, system atau skema yang menerangkan tentang serangkaian ide global tentang keterlibatan individu, kelompok, situasi atau kejadian terhadap suatu ilmu dan perkembangannya. Konsep model keperawatan jiwa tentunya mengarah pada kesehatan jiwa seseorang, yaitu perasaan sehat dan bahagia serta mampu mengatasi tantangan hidup, dapat menerima orang lain sebagaimana adanya, serta mempunyai sikap positif pada diri sendiri dan orang lain. 
-
-Kesehatan jiwa seseorang meliputi, perasaan terhadap diri sendiri, terhadap orang lain, mengatasi persoalan hidup sehari-hari. Model konseptual keperawatan jiwa mengurai situasi yang terjadi dalam lingkungan atau stresor yang mengakibatkan seseorang individu menciptakan perubahan yang adaptif baik secara mandiri maupun bantuan perawat. Model konseptual keperawatan jiwa merupakan upaya yang dilakukan baik oleh perawat untuk menolong seseorang dalam mempertahankan keseimbangan melalui mekanisme 
-
-38 
-
-koping yang positif untuk mengatasi stresor yang dialaminya (Videbeck, 2008). Oleh karena itu, berbagai teori keperawatan yang sering digunakan dalam keperawatan kesehatan jiwa sangat  banyak,  mulai  dari teori  tentang  psikodinamika 
-
-39 
-
-bagaimana gangguan jiwa itu terjadi sampai pada semua tindakan dan intervensi untuk membantu pasien 
-
-gangguan jiwa. Teori model yang paling banyak digunakan dalam keperawatan kesehatan jiwa dan wajib diketahui bagi tenaga kesehatan yang bekerja di area keperawatan kesehatan jiwa, pemerhati masalah kesehatan jiwa atau termasuk _care giver_ antara lain tentang perkembangan kepribadian dan pengaruhnya terhadap penyimpanganperilaku sehingga menimbulkan gangguan jiwa, teori model psikobiologi dari gangguan jiwa dan teori pengaruh budaya dan spiritualitas pada gangguan jiwa (Alligood, 2010). 
-
-**Tabel 2.1** Teori dalam lingkup kesehatan jiwa 
-
-|**Teori Model**|**Ruang Lingkup**<br>**Pembahasan Teori**|**Tokoh**<br>**Pengembang**|
+|**Teori Model**|**Ruang LingkupPembahasan Teori**|**TokohPengembang**|
 |---|---|---|
 |Perkembangan|Psikoanalisa|Sigmund Frued|
-|Kepribadian|Hubungan<br>interpersonal|Sullivan|
-||Perkembangan<br>psikososial|Erikson|
+|Kepribadian|Hubungan interpersonal|Sullivan|
+||Perkembangan psikososial|Erikson|
 ||Teori terkait tujuan|Mohler|
 ||Perkembangan kognitif|Piaget|
 ||Perkembangan moral|Kohelberg’s|
-||Model keperawatan|Hildegard E.<br>Peplau|
+||Model keperawatan|Hildegard E. Peplau|
 |Psikobiologi|Sistem saraf dan anatom|i otak|
 ||Neuroendocrinology||
 ||Genetik||
@@ -812,2162 +560,1811 @@ gangguan jiwa. Teori model yang paling banyak digunakan dalam keperawatan keseha
 |Budaya dan|Budaya|Griffin|
 |Spiritualitas|Spiritual|Smucker|
 
+Konsep teori yang secara khusus digunakan untuk mempelajari penyimpangan perilaku dan bagaimana
 
+proses terapeutik dikembangkan antara lain teori psikoanalisa, interpersonal, sosial, eksistensial, komunikasi, supportif,
 
-Konsep teori yang secara khusus digunakan untuk mempelajari penyimpangan perilaku dan bagaimana 
+perilaku, model medik dan stress adaptasi, secara ringkas seperti pada tabel berikut :
 
-40 
-
-proses terapeutik dikembangkan antara lain teori psikoanalisa, interpersonal, sosial, eksistensial, komunikasi,  supportif, 
-
-41 
-
-perilaku, model medik dan stress adaptasi, secara ringkas seperti pada tabel berikut : 
-
-**Tabel 2.2** Teori yang mempelajari penyimpangan perilaku 
+**Tabel 2.2** Teori yang mempelajari penyimpangan perilaku
 
 |**Model**|**Tokoh**|**Konsep Inti**|
 |---|---|---|
-|Psikoanalisa|Sigmund<br>Frued<br>Erikson<br>Klien<br>Horney<br>Fromm-<br>Reichman<br>n<br>Menninger|Penyimpangan perilaku<br>didasarkan pada<br>perkembangan dini dan<br>resolusi konflik yang tidak<br>adekuat|
-|Interpersonal|Sulliva<br>n<br>Peplau|Ansietas timbul dan dialami<br>secara interpersonal, rasa<br>takut yang mendasar adalah<br>takut terhadap penolakan.<br>Seseorang membutuhkan<br>rasa aman dan kepuasan<br>yang diperoleh melalui<br>hubungan<br>interpersonalyang positif|
-|Sosial|Szasz<br>Capla<br>n|Faktor sosial dan<br>lingkungan menciptakan<br>stres, menyebabkan<br>ansietas, mengakibatkan<br>timbulnya gejala. Perilaku<br>yang tidak dapat diterima<br>atau menyimpang diartikan<br>secara sosial dan memenuhi<br>kebutuhan sistem sosial|
+|Psikoanalisa|Sigmund Frued Erikson Klien Horney Fromm- Reichman n Menninger|Penyimpangan perilaku didasarkan pada perkembangan dini dan resolusi konflik yang tidak adekuat|
+|Interpersonal|Sulliva n Peplau|Ansietas timbul dan dialami secara interpersonal, rasa takut yang mendasar adalah takut terhadap penolakan. Seseorang membutuhkan rasa aman dan kepuasan yang diperoleh melalui hubungan interpersonalyang positif|
+|Sosial|Szasz Capla n|Faktor sosial dan lingkungan menciptakan stres, menyebabkan ansietas, mengakibatkan timbulnya gejala. Perilaku yang tidak dapat diterima atau menyimpang diartikan secara sosial dan memenuhi kebutuhan sistem sosial|
 |Eksistensial|Perls|Hidup ini akan sangat berarti|
 
-
-
-42 
-
-||Glesse<br>r Ellis<br>Rogers<br>Frankl|apabila seseorang dapat<br>mengalami dan menerima<br>_self_(diri) sepenuhnya.<br>Penyimpangan perilaku<br>terjadi<br>jika individugagal dalam|
+||Glesse r Ellis Rogers Frankl|apabila seseorang dapat mengalami dan menerima _self_(diri) sepenuhnya. Penyimpangan perilaku terjadi jika individugagal dalam|
 |---|---|---|
 |**Model**|**Tokoh**|**Konsep Inti**|
-|||upayanya untuk menemukan<br>dan menerima diri|
-|Supportif|Werman<br>Rocklan<br>d|Masalah terjadi sebagai<br>akibat dari faktor biologis,<br>psikologis dan sosial.<br>Penekanan pada respon<br>koping maladaptif saat<br>ini|
-|Komunikasi|Berne<br>Watzlawick|Gangguan perilaku terjadi<br>apabila pesan tidak<br>dikomunikasikan dengan<br>jelas. Bahasa dapat<br>digunakan untuk merusak<br>makna pesan bisa<br>diteruskan secara serentak<br>pada berbagai tingkatan.<br>Kesan verbal dan non verbal<br>mungkin tidak selaras.|
-|Perilaku|Bandur<br>a<br>Pavlov<br>Wolpe<br>Skinner|Perilaku dapat dipelajari.<br>Penyimpangan terjadi<br>karena manusia telah<br>membentuk kebiasaan<br>perilaku yang tidak<br>diinginkan. Karena perilaku<br>dapat dipelajari, maka<br>perilaku juga dapat tidak<br>dipelajari.|
+|||upayanya untuk menemukan dan menerima diri|
+|Supportif|Werman Rocklan d|Masalah terjadi sebagai akibat dari faktor biologis, psikologis dan sosial. Penekanan pada respon koping maladaptif saat ini|
+|Komunikasi|Berne Watzlawick|Gangguan perilaku terjadi apabila pesan tidak dikomunikasikan dengan jelas. Bahasa dapat digunakan untuk merusak makna pesan bisa diteruskan secara serentak pada berbagai tingkatan. Kesan verbal dan non verbal mungkin tidak selaras.|
+|Perilaku|Bandur a Pavlov Wolpe Skinner|Perilaku dapat dipelajari. Penyimpangan terjadi karena manusia telah membentuk kebiasaan perilaku yang tidak diinginkan. Karena perilaku dapat dipelajari, maka perilaku juga dapat tidak dipelajari.|
 
-
-
-43 
-
-|||Perilaku menyimpang<br>terjadi berulang karena<br>berguna untuk mengurangi<br>ansietas. Jika demikian,<br>perilaku lain yang dapat<br>mengurangi ansietas dapat<br>dipakai sebagai<br>pengganti|
+|||Perilaku menyimpang terjadi berulang karena berguna untuk mengurangi ansietas. Jika demikian, perilaku lain yang dapat mengurangi ansietas dapat dipakai sebagai pengganti|
 |---|---|---|
-|Medik|Meyer<br>Kraepli<br>n<br>Spritzer<br>Frances|Gangguan perilaku<br>disebabkan oleh penyakit<br>biologis.|
+|Medik|Meyer Kraepli n Spritzer Frances|Gangguan perilaku disebabkan oleh penyakit biologis.|
 |**Model**|**Tokoh**|**Konsep Inti**|
-|||Gejala timbul sebagai akibat<br>dari kombinasi faktor<br>fisiologis, genetik,<br>lingkungan dan sosial.<br>Perilaku menyimpang<br>berhubungan dengan<br>toleransi<br>pasien terhadapstress<br>i|
-|Stress<br>Adaptas<br>i|Stuart|Mengidentifikasi sehat sakit<br>sebagai hasil berbagai<br>karakteristik individu yang<br>berinteraksi dengan faktor<br>lingkungan, terdiri dari;<br>faktor predisposisi, stressor<br>presipitasi, penilaian<br>terhadap stres, sumber<br>koping dan<br>mekanisme koping|
+|||Gejala timbul sebagai akibat dari kombinasi faktor fisiologis, genetik, lingkungan dan sosial. Perilaku menyimpang berhubungan dengan toleransi pasien terhadapstress i|
+|Stress Adaptas i|Stuart|Mengidentifikasi sehat sakit sebagai hasil berbagai karakteristik individu yang berinteraksi dengan faktor lingkungan, terdiri dari; faktor predisposisi, stressor presipitasi, penilaian terhadap stres, sumber koping dan mekanisme koping|
 
+Teori filosofis dan grand teori dalam keperawatan
 
+telah menjadi titik tolak pengembangan ilmu keperawatan, termasuk dalam keperawatan jiwa. Beberapa jenis teori telah dikembangkan dengan objek studi yang lebih spesifik melalui berbagai riset, sehingga disebut kelompok _middle range_ teori, beberapa juga telah dikembangkan untuk menjadi panduan praktis pemberian asuhan keperawatan. Beberapa teori _middle range_ yang sering dipakai dalam keperawatan jiwa diantaranya; Cheryl Tetano Back, Merle Helaine Mishel, Phill Barker, Kristen Swanson, Shirly M. Moore dan Georgene Gaskill Easkes, teori _middle range_ .
 
-Teori filosofis dan grand teori dalam keperawatan 
+###### B. Model Konsep Keperawatan Jiwa
 
-44 
+**1. Model Konsep Adaptasi Stres Gail Stuart**
 
-telah menjadi titik tolak pengembangan ilmu keperawatan, termasuk dalam keperawatan jiwa. Beberapa jenis teori telah dikembangkan dengan objek studi yang lebih spesifik melalui berbagai riset, sehingga disebut kelompok _middle range_ teori, beberapa juga telah dikembangkan untuk menjadi panduan praktis pemberian asuhan keperawatan. Beberapa teori _middle range_ yang sering dipakai dalam keperawatan jiwa diantaranya; Cheryl Tetano Back, Merle Helaine Mishel, Phill Barker, Kristen Swanson, Shirly M. Moore dan Georgene Gaskill Easkes, teori _middle range_ . 
+   - **a. Deskripsi Model Adaptasi Stres Gail Stuart**
 
-###### **B. Model Konsep Keperawatan Jiwa** 
+Model adaptasi stres yang pertama kali dikembangkan oleh Gail Stuart pada tahun 1983 mengemukakan model stres adaptif untuk pelayanan keperawatan jiwa bahwa perilaku manusia dari perspektif
 
-**1. Model Konsep Adaptasi Stres Gail Stuart** 
+holistik yang menyatukan beberapa aspek meliputi aspek biologis, psikologis dan sosial budaya dari layanan praktik keperawatan holistik. Semua aspek tersebut mengkaji individu dan lingkungannya. Sedangkan aspek psikososial biologis model adaptasi Stuart ditunjukkan dalam skema berikut:
 
-   - **a. Deskripsi Model Adaptasi Stres Gail Stuart** 
+**Gambar 2.1** Pengkajian Model Adaptasi Stress Gail
 
-Model adaptasi stres yang pertama kali dikembangkan oleh Gail Stuart pada tahun 1983 mengemukakan model stres adaptif untuk pelayanan keperawatan jiwa bahwa perilaku manusia dari perspektif 
+###### Stuart
 
-45 
+Sumber: Gail Stuart dan Laraia, 2005 dalam Yusuf, Fitryasari dan Nihayati, 2015
 
-holistik yang menyatukan beberapa aspek meliputi aspek biologis, psikologis dan sosial budaya dari layanan praktik keperawatan holistik. Semua aspek tersebut mengkaji individu dan lingkungannya. Sedangkan aspek psikososial biologis model adaptasi Stuart ditunjukkan dalam skema berikut: 
+Gambar pengkajian model stres adaptif terdiri dari faktor predisposisi, faktor presipitasi, penilaian terhadap stresor, sumber koping dan mekanisme koping serta koping stres terdiri dari adaptif dan maladaptif.
 
+###### b. Komponen Pengkajian Model Adaptasi Stress Gail Stuart
 
+Komponen pengkajian model adaptasi stres Gail
 
-<!-- Start of picture text -->
-Tn RIOR RO ee<br>—_ :<br>Biologis Psikologis —_Sosiokultural :<br>+ 3<br>—FAKTOR PRESIPITAS| H:<br>: Sifat ‘Sumber } Waktu Jumlah z<br>Kognitif Afektif[eatenPENILAIAN TERHADAPFisiologisnneeenuenE STRESORREESE}Perilaku Sosial E :<br>i E<br>Kemampuan Personal DukunganeeeSosialSUMBER+KOPINGAset Ekonomi Motivasi :=<br>MEKANISME KOPING :<br>SSny :<br>3 Konstruktif Destruktif :<br>v v z<br>: RESPONS KOPING KONTINU ;<br>ResponsAdaptif §<= =—Respons Maladaptif<br>DIAGNOSIS KEPERAWATAN<br><!-- End of picture text -->
+Stuart dalam keperawatan kesehatan jiwa sebagai berikut:
 
-**Gambar 2.1** Pengkajian Model Adaptasi Stress Gail 
+###### 1) Faktor Predisposisi
 
-###### Stuart 
+Faktor predisposisi adalah faktor risiko yang menjadi sumber terjadinya stres yang berasal dari faktor biologis, psikososial dan sosiokultural. Faktor tersebut akan mempengaruhi seseorang dalam memberikan arti dan nilai terhadap stres serta pengalaman stres yang dialaminya. Beberapa faktor predisposisi meliputi sebagai berikut:
 
-Sumber: Gail Stuart dan Laraia, 2005 dalam Yusuf, Fitryasari dan Nihayati, 2015 
+   - a) Biologi: latar belakang genetik, status gizi, sensitivitas biologis, kesehatan umum dan paparan racun.
 
-Gambar pengkajian model stres adaptif terdiri dari faktor predisposisi, faktor presipitasi, penilaian terhadap stresor, sumber koping dan mekanisme koping serta koping stres terdiri dari adaptif dan maladaptif. 
+   - b) Psikologis: kecerdasan, keterampilan lisan, budi pekerti, pengalaman pribadi, pengalaman masa lalu, konsep diri, motivasi, pertahanan psikologis dan lain-lain.
 
-###### **b. Komponen Pengkajian Model Adaptasi Stress Gail Stuart** 
+   - c) Sosiokultural: usia, gender, pendidikan, pendapatan, pekerjaan, latar belakang budaya, keyakinan, politik, pengalaman sosial dan tingkatan sosial.
 
-Komponen pengkajian model adaptasi stres Gail 
+- 2) Faktor Presipitasi
 
-46 
+Faktor presipitasi adalah dorongan yang mengancam individu. Faktor presipitasi membutuhkan energi untuk menghadapi stres atau tekanan hidup. Faktor presipitasi ini dapat bersifat biologis, psikologis dan sosiokultural. Beberapa faktor presipitasi meliputi sebagai berikut:
 
-Stuart dalam keperawatan kesehatan jiwa sebagai berikut: 
+a) Kejadian yang menekan (stressful)
 
-47 
+Ada tiga jenis kejadian yang menekan kehidupan, yaitu aktivitas sosial, lingkungan sosial dan keinginan sosial.
 
-###### 1) Faktor Predisposisi 
+b) Ketegangan hidup
 
-Faktor predisposisi adalah faktor risiko yang menjadi sumber terjadinya stres yang berasal dari faktor biologis, psikososial dan sosiokultural. Faktor tersebut akan mempengaruhi seseorang dalam memberikan arti dan nilai terhadap stres serta pengalaman stres yang dialaminya. Beberapa faktor predisposisi meliputi sebagai berikut: 
+Kondisi kronis dapat meningkatkan stres yang disebabkan oleh ketegangan keluarga yang terus-menerus, ketidakpuasan kerja dan kesendirian.
 
-   - a) Biologi: latar belakang genetik, status gizi, sensitivitas biologis, kesehatan umum dan paparan racun. 
+3) Penilaian terhadap Stresor
 
-   - b) Psikologis: kecerdasan, keterampilan lisan, budi pekerti, pengalaman pribadi, pengalaman masa lalu, konsep diri, motivasi, pertahanan psikologis dan lain-lain. 
+Penilaian terhadap stresor melibatkan penentuan arti dan pemahaman terhadap dampak situasi stres bagi individu.
 
-   - c) Sosiokultural: usia, gender, pendidikan, pendapatan, pekerjaan, latar belakang budaya, keyakinan, politik, pengalaman sosial dan tingkatan sosial. 
+a) Respons kognitif
 
-- 2) Faktor Presipitasi 
+Respons kognitif merupakan bagian penting dari model ini. Faktor kognitif memainkan peran sentral dalam adaptasi. Faktor kognitif menangkap kejadian yang menimbulkan stres, memilih pola koping yang akan digunakan, serta menangkap respon emosional, fisiologis, perilaku dan reaksi sosial seseorang. Penilaian kognitif adalah jembatan psikologis antara seseorang dengan lingkungannya dalam menghadapi kehancuran dan potensial kehancuran. Ada tiga jenis utama penilaian stressor stres yaitu kehilangan, ancaman dan tantangan.
 
-Faktor presipitasi adalah dorongan yang mengancam individu. Faktor presipitasi membutuhkan energi untuk menghadapi stres atau tekanan hidup. Faktor presipitasi ini dapat bersifat biologis, psikologis dan sosiokultural. Beberapa faktor presipitasi meliputi sebagai berikut: 
+b) Respons afektif
 
-a) Kejadian yang menekan (stressful) 
+Respons afektif adalah membangun perasaan. Dalam menilai terhadap stresor respons afektif utama adalah reaksi nonspesifik atau reaksi kecemasan yang diekspresikan dalam bentuk emosi. Respons afektif seperti kesedihan, ketakutan, kemarahan, penerimaan, ketidak percayaan, antusias atau kejutan. Emosi juga menggambarkan jenis, waktu dan karakter yang berubah sebagai hasil dari suatu kejadian.
 
-Ada tiga jenis kejadian yang menekan kehidupan, yaitu aktivitas sosial, lingkungan sosial dan keinginan sosial. 
+c) Respons fisiologis
 
-b) Ketegangan hidup 
+Respons fisiologis merefleksikan interaksi beberapa hormon neuroendokrin seperti prolaktin, hormon adrenokortikotropik
 
-48 
+(ACTH), vasopresin, oksitosin, insulin, epinefrin norepinefrin dan neurotransmiter lain di otak. Respons fisiologis melawan atau menghindar ( _the fight-or-flight_ ) merangsang divisi simpatik dari sistem saraf otonom dan meningkatkan aktivitas kelenjar
 
-Kondisi kronis dapat meningkatkan stres yang disebabkan oleh ketegangan keluarga yang terus-menerus, ketidakpuasan kerja dan kesendirian. 
+adrenal. Selain itu, stres dapat mempengaruhi sistem kekebalan tubuh untuk melawan penyakit.
 
-49 
+- d) Respons perilaku
 
-3) Penilaian terhadap Stresor 
+Respons perilaku dihasilkan dari respons emosional dan fisiologis.
 
-Penilaian terhadap stresor melibatkan penentuan arti dan pemahaman terhadap dampak situasi stres bagi individu. 
+e) Respons sosial
 
-a) Respons kognitif 
+Respons ini didasarkan pada tiga aktivitas, yaitu pencarian makna, tanda pengenal sosial dan perbandingan sosial.
 
-Respons kognitif merupakan bagian penting dari model ini. Faktor kognitif memainkan peran sentral dalam adaptasi. Faktor kognitif menangkap kejadian yang menimbulkan stres, memilih pola koping yang akan digunakan, serta menangkap respon emosional, fisiologis, perilaku dan reaksi sosial seseorang. Penilaian kognitif adalah jembatan psikologis antara seseorang dengan lingkungannya dalam menghadapi kehancuran dan potensial kehancuran. Ada tiga jenis utama penilaian stressor stres yaitu kehilangan, ancaman dan tantangan. 
+###### 1) Sumber Koping
 
-b) Respons afektif 
+Sumber koping meliputi aset keuangan, kemampuan dan keterampilan, keterampilan pertahanan, dukungan sosial dan motivasi.
 
-Respons afektif adalah membangun perasaan. Dalam menilai terhadap stresor respons afektif utama adalah reaksi nonspesifik atau reaksi kecemasan yang diekspresikan dalam bentuk emosi. Respons afektif seperti kesedihan, ketakutan, kemarahan, penerimaan, ketidak percayaan, antusias atau kejutan. Emosi juga menggambarkan jenis, waktu dan karakter yang berubah sebagai hasil dari suatu kejadian. 
+###### 2) Mekanisme Koping
 
-c) Respons fisiologis 
+Mekanisme koping adalah usaha langsung dalam mengatasi stres. Ada tiga jenis mekanisme koping sebagai berikut:
 
-Respons fisiologis merefleksikan interaksi beberapa hormon neuroendokrin seperti prolaktin, hormon adrenokortikotropik 
+- a) Mekanisme koping _problem focus_ Mekanisme ini terdiri atas tugas dan upaya langsung untuk mengatasi ancaman diri.
 
-50 
+- b) Mekanisme koping _cognitively focus_ Berfokus kepada seseorang dapat mengontrol masalah dan menetralisirnya.
 
-(ACTH), vasopresin, oksitosin, insulin, epinefrin norepinefrin dan neurotransmiter lain di otak. Respons fisiologis melawan atau menghindar ( _the fight-or-flight_ ) merangsang divisi simpatik dari sistem saraf otonom  dan meningkatkan  aktivitas  kelenjar 
+- c) Mekanisme koping _emotion focus_ Mampu menyesuaikan diri terhadap distres emosional secara tidak berlebihan.
 
-51 
+###### 2. Kristen Swanson (Theory Of Caring)
 
-adrenal. Selain itu, stres dapat mempengaruhi sistem kekebalan tubuh untuk melawan penyakit. 
+Asal teori Swanson ditemukan dalam wawancara pada wanita yang mengalami keguguran, orangtua yang memiliki anak di unit perawatan intensif dan ibu yang secara sosial berisiko serta telah melalui sistem untuk
 
-- d) Respons perilaku 
+menerima berbagai macam bentuk perawatan kesehatan (Potter & Perry, 2005). Melalui wawancara ini, Swanson mampu memahami ruang lingkup _caring_ secara keseluruhan. Salah satu hal paling penting yang memberikan kontribusi pada teori keperawatan
 
-Respons perilaku dihasilkan dari respons emosional dan fisiologis. 
+adalah argumen bahwa pasien seharusnya tidak hanya dilihat sebagai individu yang terpisah, melainkan sebagai manusia seutuhnya antara pikiran, perasaan dan perilaku.
 
-e) Respons sosial 
+Tingkat dan ruang lingkup teori memerlukan segala sesuatu baik hubungan antara pasien dan perawat, maupun keseluruhan hubungan antara profesi keperawatan dan masyarakat. Hal ini karena konsep Swanson tentang “person” tergantung pada tingkat analisis dan disposisi yang sedang dilakukan perawat dalam merawat pasien. Dalam beberapa kasus, “person” dapat diartikan hanya satu orang saja yaitu pasien, sementara dalam kasus lain bisa diartikan juga anggota keluarga yang secara langsung sangat erat terlibat. Menurut Swanson, yang lain bahkan bisa menjadi konsep dan ideal yang harus diperjuangkan perawat, termasuk hak asasi manusia, akses ke perawatan kesehatan dan keadilan sosial.
 
-Respons ini didasarkan pada tiga aktivitas, yaitu pencarian makna, tanda pengenal sosial dan perbandingan sosial. 
+Konsep utama teori caring Swanson adalah:
 
-###### 1) Sumber Koping 
+- a. _Caring_ adalah cara mengasihi orang lain dengan adanya komitmen dan tanggungjawab terhadap orang tersebut
 
-Sumber koping meliputi aset keuangan, kemampuan dan keterampilan, keterampilan pertahanan, dukungan sosial dan motivasi. 
+- b. _Knowing_ , dalam hal ini dimaksudkan memahami arti sebuah peristiwa yang terjadi dalam hidup orang lain, menghindari asumsi-asumsi, berfokus pada orang yang dirawat/pasien, mengkaji, serta melibatkan orang yang memberi asuhan dan orang yang diberi asuhan dalam proses “ _knowing_ ” atau pengenalan
 
-###### 2) Mekanisme Koping 
+- c. _Being with_ , dalam hal ini dimaksudkan mendukung orang lain secara emosional termasuk keberadaannya untuk orang lain dan berbagi kesedihan dengan orang tersebut
 
-Mekanisme koping adalah usaha langsung dalam mengatasi stres. Ada tiga jenis mekanisme koping sebagai berikut: 
+- d. _Doing for_ adalah melakukan sesuatu demi
 
-- a) Mekanisme koping _problem focus_ Mekanisme ini terdiri atas tugas dan upaya langsung untuk mengatasi ancaman diri. 
+kepentingan orang lain termasuk memenuhi kebutuhan, kenyamanan dan melindungi orang tersebut
 
-- b) Mekanisme koping _cognitively focus_ Berfokus kepada seseorang dapat mengontrol masalah dan menetralisirnya. 
+- e. _Enabling_ , yaitu memfasilitasi orang lain untuk melalui masa-masa transisi dalam hidupnya dan melewati setiap peristiwa hidupnya dengan berfokus pada peristiwa tersebut, mendukungnya, memberi penjelasan,
 
-- c) Mekanisme koping _emotion focus_ Mampu menyesuaikan diri terhadap distres emosional secara tidak berlebihan. 
+memvalidasi apa yang dirasakan, menemukan alternatif penyelesaian dan memberikan _feedback_ /umpan balik
 
-###### **2. Kristen Swanson (Theory Of Caring)** 
+f. _Maintaining belief_ , yaitu menumbuhkan keyakinan seseorang dalam melalui setiap peristiwa hidup dan masa-masa transisi hidupnya serta menghadapi masa depan dengan penuh keyakinan, meyakini kemampuan orang lain, menumbuhkan sikap optimis, membantu menemukan arti atau mengambil hikmah dari setiap peristiwa dan selalu ada untuk orang lain dalam situasi apapun.
 
-Asal teori Swanson ditemukan dalam wawancara pada wanita yang mengalami keguguran, orangtua yang memiliki anak di unit perawatan intensif dan ibu yang secara sosial berisiko serta telah melalui sistem untuk 
+Asumsi dasar dari teori ini ditemukan dalam gagasan _caring_ yang dijelaskan Swanson. Menurut Swanson, _caring_ adalah proses multifaset yang terus ada dalam dinamika hubungan pasien-perawat. Ada yang melihat proses ini sebagai hubungan yang linier, namun juga harus dianggap sebagai hubungan siklik dan proses yang terjadi harus selalu diperbarui karena peran perawat untuk membantu klien mencapai kesehatan dan kesejahteraan.
 
-52 
+Secara umum, proses yang terjadi sebagai berikut, pertama perawat membantu klien mempertahankan keyakinannya, yang berarti bahwa perawat mendorong pasien dan membantu untuk memperkuat harapan mereka mengatasi kesulitan saat ini. Hal ini sangat penting terutama dalam kasus dimana pasien menghadapi penyakit yang mengancam nyawa seperti kanker atau peristiwa yang traumatis seperti keguguran (Wojnar & Swanson, 2007).
 
-menerima berbagai macam bentuk perawatan kesehatan (Potter & Perry, 2005). Melalui wawancara ini, Swanson mampu memahami ruang lingkup _caring_ secara keseluruhan. Salah satu hal paling penting yang memberikan kontribusi pada teori keperawatan 
+Sebagai pelengkap dan langkah berikutnya dalam proses untuk mempertahankan keyakinan, adalah “ _knowing_ ”. Dalam proses “ _knowing_ ”, perawat berusaha untuk memahami apa arti situasi yang terjadi saat ini
 
-53 
+bagi pasien, hal ini muncul dalam bentuk latihan sebagai seorang perawat, yang menciptakan seseorang dengan rasa tertentu bagaimana kondisi fisik dan psikologis dapat mempengaruhi seseorang secara keseluruhan. Dengan mengetahui apa yang dialami pasien, perawat kemudian dapat melanjutkan proses “ _do for_ ”, ada untuk memberikan tindakan terapi dan
 
-adalah argumen bahwa pasien seharusnya tidak hanya dilihat sebagai individu yang terpisah, melainkan sebagai manusia seutuhnya antara pikiran, perasaan dan perilaku. 
+intervensi bagi pasien. Proses “ _do for_ ”, diikuti dengan proses “ _enabling_ ” yang memungkinkan pasien untuk mencapai kesehatan dan kesejahteraannya.
 
-Tingkat dan ruang lingkup teori memerlukan segala sesuatu baik hubungan antara pasien dan perawat, maupun keseluruhan hubungan antara profesi keperawatan dan masyarakat. Hal ini karena konsep Swanson tentang “person” tergantung pada tingkat analisis dan disposisi yang sedang dilakukan perawat dalam merawat pasien. Dalam beberapa kasus, “person” dapat diartikan hanya satu orang saja yaitu pasien, sementara dalam kasus lain bisa diartikan juga anggota keluarga yang secara langsung sangat erat terlibat. Menurut Swanson, yang lain bahkan bisa menjadi konsep dan ideal yang harus diperjuangkan perawat, termasuk hak asasi manusia, akses ke perawatan kesehatan dan keadilan sosial. 
+###### 3. Cheryl Tatano Beck (Teori Depresi Postpartum)
 
-Konsep utama teori caring Swanson adalah: 
+Cheryl adalah seorang profesor di University of Connecticut, telah menerima berbagai penghargaan seperti Eastern Nursing Research Society’s Distinguished Researcher Award, the Distinguished Alumna Award from Yale University and the Connecticut Nurses’ Association Diamond Jubilee Award untuk kontribusinya dalam penelitian keperawatan. Selama 20 tahun terakhir Cheryl memfokuskan program penelitian pada mood postpartum dan gangguan kecemasan. Beliau telah meneliti secara ekstensif menggunakan metode penelitian kualitatif dan kuantitatif. Beberapa pertemuan dari beberapa penelitian kualitatifnya, Cheryl telah mengembangkan Skala Skrining Depresi Postpartum atau Postpartum Depression Screening Scale (PDSS) yang diterbitkan oleh Western Psychological Services.
 
-- a. _Caring_ adalah cara mengasihi orang lain dengan adanya komitmen dan tanggungjawab terhadap orang tersebut 
+Depresi Postpartum adalah gangguan mood yang secara historis sering diabaikan dalam perawatan kesehatan, membiarkan ibu menderita dalam ketakutan, kebingungan dan keheningan. Jika hal ini tidak terdiagnosa, dapat mempengaruhi hubungan ibubayi dan menyebabkan masalah emosional jangka panjang bagi anak. Teori ini membedakan depresi postpartum dari gangguan mood dan kecemasan postpartum lainnya dan aspek-aspek depresi postpartum: gejala, prevalensi, faktor risiko, intervensi dan efek pada hubungan dan perkembangan anak. Juga dibahas tentang instrumen yang tersedia yang digunakan untuk skrining depresi postpartum. Cheryl
 
-- b. _Knowing_ , dalam hal ini dimaksudkan memahami arti sebuah peristiwa yang terjadi dalam hidup orang lain, menghindari asumsi-asumsi, berfokus pada orang yang dirawat/pasien, mengkaji, serta melibatkan orang yang memberi asuhan dan orang yang diberi asuhan dalam proses “ _knowing_ ” atau pengenalan 
+menegaskan bahwa depresi merupakan hasil dari kombinasi stres fisiologis, psikologis dan lingkungan dan bahwa gejala bervariasi dan kemungkinan akan muncul beberapa gejala.
 
-- c. _Being with_ , dalam hal ini dimaksudkan mendukung orang lain secara emosional termasuk keberadaannya untuk orang lain dan berbagi kesedihan dengan orang tersebut 
+Cheryl memperkenalkan istilah NURSE program untuk menangani depresi postpartum, yaitu :
 
-- d. _Doing for_ adalah melakukan sesuatu demi 
+**Gambar 2.2** Model Konsep Cheryl Tatano Beck Sumber: Yusuf, et al., 2019
 
-54 
+Setiap aspek didiskusikan secara terpisah dan dikolaborasikan dengan ibu yang bersangkutan. Mereka seringkali hanya bisa berfokus pada satu atau dua aspek dalam satu waktu, namun program ini harus diselesaikan dalam setiap tahap penyembuhan mereka.
 
-kepentingan orang lain termasuk memenuhi kebutuhan, kenyamanan dan melindungi orang tersebut 
+###### Konsep Teori Cheryl Tatano Beck
 
-- e. _Enabling_ , yaitu memfasilitasi orang lain untuk melalui masa-masa transisi dalam hidupnya dan melewati setiap peristiwa hidupnya dengan berfokus pada peristiwa tersebut, mendukungnya, memberi penjelasan, 
+Cheryl Tatano Beck menggunakan ide-ide dari Jean Watson yaitu perawat sebagai pusat perawatan. Beck juga menggunakan studi phenomenology dalam penelitiannya terhadap bagaimana wanita mengalami depresi postpartum (pendekatan Colaizzi’s 1978). Selanjutnya Beck menggunakan teori grounded sebagai pengaruh dari ide-ide teori dan filosofi glasser (1978), Gkasser dan Strauss (1967) dan Hutchinson (1986). Sumber teori yang tidak seperti biasanya juga diambil oleh Beck dari Sichel dan Driscoll (1999).
 
-55 
+a. Depresi Postpartum
 
-memvalidasi apa yang dirasakan, menemukan alternatif penyelesaian dan memberikan _feedback_ /umpan balik 
+Beck mengemukakan (2002) dalam Records, Rice, Beck (2007), depresi postpartum adalah episode depresi mayor yang bisa terjadi selama 12 bulan
 
-f. _Maintaining belief_ , yaitu menumbuhkan keyakinan seseorang dalam melalui setiap peristiwa hidup dan masa-masa transisi hidupnya serta menghadapi masa depan dengan penuh keyakinan, meyakini kemampuan orang lain, menumbuhkan sikap optimis, membantu menemukan arti atau mengambil hikmah dari setiap peristiwa dan selalu ada untuk orang lain dalam situasi apapun. 
+pertama setelah melahirkan.
 
-Asumsi dasar dari teori ini ditemukan dalam gagasan _caring_ yang dijelaskan Swanson. Menurut Swanson, _caring_ adalah proses multifaset yang terus ada dalam dinamika hubungan pasien-perawat. Ada yang melihat proses ini sebagai hubungan yang linier, namun juga harus dianggap sebagai hubungan siklik dan proses yang terjadi harus selalu diperbarui karena peran perawat untuk membantu klien mencapai kesehatan dan kesejahteraan. 
+- b. Faktor penyebab depresi postpartum
 
-Secara umum, proses yang terjadi sebagai berikut, pertama perawat membantu klien mempertahankan keyakinannya, yang berarti bahwa perawat mendorong pasien dan membantu untuk memperkuat harapan mereka mengatasi kesulitan saat ini. Hal ini sangat penting terutama dalam kasus dimana pasien menghadapi penyakit yang mengancam nyawa seperti kanker atau peristiwa yang traumatis seperti keguguran (Wojnar & Swanson, 2007). 
+Beck mengemukakan, faktor-faktor yang menyebabkan depresi postpartum ada 13, yaitu (Varney, et al., 2008) :
 
-Sebagai pelengkap dan langkah berikutnya dalam proses untuk mempertahankan keyakinan, adalah “ _knowing_ ”. Dalam proses “ _knowing_ ”, perawat berusaha untuk memahami apa arti situasi yang terjadi saat ini 
+   - 1) Depresi prenatal
 
-56 
+   - 2) Stress merawat anak
 
-bagi pasien, hal ini muncul dalam bentuk latihan sebagai seorang perawat, yang menciptakan seseorang dengan rasa tertentu bagaimana kondisi fisik dan psikologis dapat mempengaruhi seseorang secara keseluruhan. Dengan mengetahui apa yang dialami pasien, perawat kemudian dapat melanjutkan proses “ _do for_ ”, ada untuk memberikan tindakan terapi dan 
+   - 3) Stress dalam kehidupan
 
-57 
+   - 4) Dukungan sosial
 
-intervensi bagi pasien. Proses “ _do for_ ”, diikuti dengan proses “ _enabling_ ” yang memungkinkan pasien untuk mencapai kesehatan dan kesejahteraannya. 
+   - 5) Ansietas prenatal
 
-###### **3. Cheryl Tatano Beck (Teori Depresi Postpartum)** 
+   - 6) Kepuasan perkawinan
 
-Cheryl adalah seorang profesor di University of Connecticut, telah menerima berbagai penghargaan seperti Eastern Nursing Research Society’s Distinguished Researcher Award, the Distinguished Alumna Award from Yale University and the Connecticut Nurses’ Association Diamond Jubilee Award untuk kontribusinya dalam penelitian keperawatan. Selama 20 tahun terakhir Cheryl memfokuskan program penelitian pada mood postpartum dan gangguan kecemasan. Beliau telah meneliti secara ekstensif menggunakan metode penelitian kualitatif dan kuantitatif. Beberapa pertemuan dari beberapa penelitian kualitatifnya, Cheryl telah mengembangkan Skala Skrining Depresi Postpartum atau Postpartum Depression Screening Scale (PDSS) yang diterbitkan oleh Western Psychological Services. 
+   - 7) Riwayat depresi sebelumnya
 
-Depresi Postpartum adalah gangguan mood yang secara historis sering diabaikan dalam perawatan kesehatan, membiarkan ibu menderita dalam ketakutan, kebingungan dan keheningan. Jika hal ini tidak terdiagnosa, dapat mempengaruhi hubungan ibubayi dan menyebabkan masalah emosional jangka panjang bagi anak. Teori ini membedakan depresi postpartum dari gangguan mood dan kecemasan postpartum lainnya dan aspek-aspek depresi postpartum: gejala, prevalensi, faktor risiko, intervensi dan efek pada hubungan dan perkembangan anak. Juga dibahas tentang instrumen yang tersedia yang digunakan untuk skrining depresi postpartum. Cheryl 
+   - 8) Maternity blues
 
-58 
+   - 9) Harga diri
 
-menegaskan bahwa depresi merupakan hasil dari kombinasi stres fisiologis, psikologis dan lingkungan dan bahwa gejala bervariasi dan kemungkinan akan muncul beberapa gejala. 
+   - 10) Status sosio ekonomi
 
-59 
+   - 11) Status perkawinan
 
-Cheryl memperkenalkan istilah NURSE program untuk menangani depresi postpartum, yaitu : 
+   - 12) Kehamilan tidak diinginkan atau tidak direncanakan
 
+**4. Merle Helaine Mishel (Uncertainty In Illness Theory)**
 
+Merle H. Mishel lahir di Boston, Masssachusetts. Dia lulus dari University of Boston dengan gelar B.A tahun 1961 dan memperoleh gelar M.S di bidang keperawatan psikiatri dari Universitas California tahun 1966. Mishel menyelesaikan gelar M.A dan Ph. D pada area psikologi sosial di sekolah Claremont Graduate School di Claremont, California tahun 1976 dan tahun 1980. Penyusunan penelitian disertasi didukung oleh _Nation Research Service Award_ untuk mengembangkan dan menguji alat ukur _Perceived Ambiguity in Illness Scale_ , yang sekarang dikenal dengan _Mishel Uncertainty in Illness Scale_ (MUISA).
 
-<!-- Start of picture text -->
-Cheryl NURSE untuk Depresi Post Partum<br>Nourishment and needs (nutrisi dan kebutuhan lainnya)<br>Understanding (pemahaman)<br>Rest and relaxation (istirahat dan relaksasi)<br>Spirituality (spiritualitas)<br>Exercise (latihan)<br><!-- End of picture text -->
+Mishel memiliki gelar master dalam keperawatan jiwa dan PhD dalam psikologi sosial. Dia dikenal karena penelitiannya tentang keraguan dan manajemen dalam penyakit kronis dan mengancam jiwa. Dia memiliki
 
-**Gambar 2.2** Model Konsep Cheryl Tatano Beck Sumber: Yusuf, et al., 2019 
+keahlian dalam respon psikososial untuk pasien penyakit kanker dan penyakit kronis serta intervensi untuk mengelola keraguan. Dia juga mengembangkan instrumen yang digunakan di
 
-Setiap aspek didiskusikan secara terpisah dan dikolaborasikan dengan ibu yang bersangkutan. Mereka seringkali hanya bisa berfokus pada satu atau dua aspek dalam satu waktu, namun program ini harus diselesaikan dalam setiap tahap penyembuhan mereka. 
+seluruh dunia tentang keraguan terhadap penyakit yaitu _Uncertainty in Illness Scale-Community Form_ (MUIS-C).
 
-###### **Konsep Teori Cheryl Tatano Beck** 
+Teori ini menjelaskan bahwa keraguan dapat mempengaruhi kemampuan pasien untuk beradaptasi pada suatu penyakit. Keraguan dalam hal ini diartikan sebagai “ketidakmampuan pasien untuk menentukan makna kejadian suatu penyakit dan kemungkinan memprediksi secara akurat akibat yang ditimbulkan oleh penyakit tersebut”. Konsep keraguan terhadap penyakit yang berlaku untuk penyakit akut dan kronis dijelaskan sebagai stressor kognitif, rasa kehilangan kontrol dan persepsi keraguan bahwa terjadi perubahan keadaan dari waktu ke waktu.
 
-Cheryl Tatano Beck menggunakan ide-ide dari Jean Watson yaitu perawat sebagai pusat perawatan. Beck juga menggunakan studi phenomenology dalam penelitiannya terhadap bagaimana wanita mengalami depresi postpartum (pendekatan Colaizzi’s 1978). Selanjutnya Beck menggunakan teori grounded sebagai pengaruh dari ide-ide teori dan filosofi glasser (1978), Gkasser dan Strauss (1967) dan Hutchinson (1986). Sumber teori yang tidak seperti biasanya juga diambil oleh Beck dari Sichel dan Driscoll (1999). 
+Keraguan terhadap penyakit berhubungan dengan penyesuaian yang buruk dan sering perlu dinilai sebagai ancaman yang memiliki efek merusak. Dalam populasi sakit, keraguan terhadap penyakit terkait dengan kepekaan yang meningkat terhadap nyeri dan toleransi yang menurun terhadap rangsangan nyeri. Keraguan terhadap penyakit juga terkait dengan koping maladaptif, distress psikologis yang lebih tinggi dan penurunan kualitas hidup. Literatur mengenai keraguan terhadap penyakit dalam kaitannya dengan nyeri agak terbatas tetapi jelas menunjukkan potensi dampak negatif terhadap persepsi dan penyesuaian terhadap nyeri.
 
-a. Depresi Postpartum 
+Mishel menyatakan keraguan pada awalnya merupakan tingkatan netral kognitif yang mewakili ketidakmampuan pasien dengan kondisi kronis atau yang mengancam jiwa untuk menginterpretasi kejadian yang terkait dengan penyakit dan bahwa intervensi keperawatan harus membantu pasien beradaptasi dan mengatasi keraguan ini secara produktif,
 
-Beck mengemukakan (2002) dalam Records, Rice, Beck (2007), depresi postpartum adalah episode depresi mayor yang bisa terjadi selama 12 bulan 
+mengintegrasikannya ke dalam kehidupan mereka dan meningkatkan kualitas hidup. Keraguan tiap pasien harus dipahami sebagai karakteristik masalah dari pengalaman penyakit individu terlepas dari sifat akut atau kronis berbagai penyakit.
 
-60 
+**5. Phil Barker (Tidal Model Of Mental Health Recovery)** Tidal model adalah sebuah model pemulihan untuk promosi kesehatan mental yang dikembangkan oleh Profesor Phil Barker, Poppy Buchanan-Barker dan rekan-rekan mereka. Tidal model berfokus pada proses perubahan yang ada pada semua orang. Model ini berusaha mengungkapkan arti dari pengalaman seseorang, menekankan pentingnya suara mereka sendiri dan kebijaksanaan melalui kekuatan metafora. Tujuannya memberdayakan seseorang untuk memimpin pemulihannya sendiri bukannya diarahkan oleh para profesional.
 
-pertama setelah melahirkan. 
+Model Pemulihan Kesehatan Mental Tidal Barker banyak digunakan dalam keperawatan kesehatan mental. Ini berfokus pada proses perawatan dasar keperawatan, dapat diterapkan secara universal, dan merupakan panduan praktis untuk keperawatan psikiatri dan kesehatan mental.
 
-61 
+Menggambarkan nilai-nilai tentang berhubungan dengan orang lain dan membantu orang lain di saatsaat kesusahan mereka. Nilai-nilai Model Pasang Surut terungkap dalam Sepuluh Komitmen: Menghargai suara, Menghormati bahasa, Mengembangkan rasa ingin tahu yang tulus, Menjadi murid magang, Menggunakan toolkit yang tersedia, Membuat langkah lebih jauh, Memberikan hadiah waktu, Mengungkapkan kebijaksanaan pribadi, Mengetahui bahwa perubahan itu konstan, dan Jadilah transparan.
 
-- b. Faktor penyebab depresi postpartum 
+Filosofi yang mendasari model ini adalah hasil penelitian tentang apa yang dibutuhkan untuk perawatan kesehatan jiwa. Tidal model diaplikasikan melalui enam kunci asumsi filosofis yaitu:
 
-Beck mengemukakan, faktor-faktor yang menyebabkan depresi postpartum ada 13, yaitu (Varney, et al., 2008) : 
+a. Keyakinan tentang keingintahuan dalam arti positif
 
-   - 1) Depresi prenatal 
+b. Pengakuan atas kekuatan sumber daya, daripada
 
-   - 2) Stress merawat anak 
+berfokus pada masalah, kekurangan atau kelemahan
 
-   - 3) Stress dalam kehidupan 
+- c. Menghormati keinginan seseorang,
 
-   - 4) Dukungan sosial 
+bukannya paternalistik
 
-   - 5) Ansietas prenatal 
+- d. Penerimaan paradoks krisis sebagai peluang
 
-   - 6) Kepuasan perkawinan 
+- e. Mengakui bahwa semua tujuan berfokus pada seseorang
 
-   - 7) Riwayat depresi sebelumnya 
+- f. Keutamaan mengejar elegan dengan cara sederhana yang mungkin harus dicari
 
-   - 8) Maternity blues 
+Proses keterlibatan, agar praktisi dapat memulai proses keterlibatan dalam menggunakan teori tidal model, beberapa hal yang perlu diperhatikan antara lain :
 
-   - 9) Harga diri 
+- a. Bahwa pemulihan mungkin terjadi
 
-   - 10) Status sosio ekonomi 
+- b. Bahwa perubahan tidak bisa dihindari, tidak ada yang tetap
 
-   - 11) Status perkawinan 
+- c. Bahwa pada akhirnya, orang tahu apa yang terbaik untuk mereka
 
-   - 12) Kehamilan tidak diinginkan atau tidak direncanakan 
+- d. Bahwa orang memiliki sumber daya yang mereka butuhkan untuk memulai perjalanan pemulihan
 
-**4. Merle Helaine Mishel (Uncertainty In Illness Theory)** 
+- e. Bahwa orang tersebut adalah guru dan tenaga penolong atau praktisi adalah muridnya
 
-Merle H. Mishel lahir di Boston, Masssachusetts. Dia lulus dari University of Boston dengan gelar B.A tahun 1961 dan memperoleh gelar M.S di bidang keperawatan psikiatri dari Universitas California tahun 1966. Mishel menyelesaikan gelar M.A dan Ph. D pada area psikologi sosial di sekolah Claremont Graduate School di Claremont, California tahun 1976 dan tahun 1980. Penyusunan penelitian disertasi didukung oleh _Nation Research Service Award_ untuk mengembangkan dan menguji alat ukur _Perceived Ambiguity in Illness Scale_ , yang sekarang dikenal dengan _Mishel Uncertainty in Illness Scale_ (MUISA). 
+- f. Bahwa tenaga penolong atau praktisi harus kreatif dan mempunyai rasa ingin tahu dalam mempelajari apa yang perlu dilakukan untuk membantu seseorang
 
-Mishel memiliki gelar master dalam keperawatan jiwa dan PhD dalam psikologi sosial. Dia dikenal karena penelitiannya tentang keraguan dan manajemen dalam penyakit kronis dan mengancam jiwa. Dia memiliki 
+Proses keterlibatan dengan orang yang dalam masalah dan kesusahan terjadi dalam tiga domain atau dimensi; _self, word and others_ . Praktisi mengeksplorasi dimensi tersebut untuk sadar akan situasi saat ini dan menentukan apa yang harusnya terjadi sekarang.
 
-62 
+- a. Domain diri ( _self domain_ ) adalah suatu keadaan dimana seseorang merasakan pengalaman mereka. Ada penekanan untuk membuat orang merasa lebih aman dan praktisi membantu mengembangkan “rencana keamanan” atau _security plan_ untuk mengurangi ancaman terhadapnya atau orang lain disekitarnya.
 
-keahlian dalam respon psikososial untuk pasien penyakit kanker dan penyakit kronis serta intervensi untuk mengelola keraguan. Dia juga mengembangkan instrumen yang digunakan di 
+- b. Domain dunia ( _world domain_ ) adalah posisi dimana orang berpegang pada kisah mereka dibandingkan
 
-63 
+kejadian atau peristiwa dunia lainnya. Praktisi tidal model menggunakan cara khusus untuk mengeksplorasi cerita ini bersama-sama, mengungkapkan makna yang tersembunyi, menggali sumber daya yang ada dan untuk
 
-seluruh dunia tentang keraguan terhadap penyakit yaitu _Uncertainty in Illness Scale-Community Form_ (MUIS-C). 
+mengidentifikasi apa yang perlu dilakukan untuk membantu pemulihan.
 
-Teori ini menjelaskan bahwa keraguan dapat mempengaruhi kemampuan pasien untuk beradaptasi pada suatu penyakit. Keraguan dalam hal ini diartikan sebagai “ketidakmampuan pasien untuk menentukan makna kejadian suatu penyakit dan kemungkinan memprediksi secara akurat akibat yang ditimbulkan oleh penyakit tersebut”. Konsep keraguan terhadap penyakit yang berlaku untuk penyakit akut dan kronis dijelaskan sebagai stressor kognitif, rasa kehilangan kontrol dan persepsi keraguan bahwa terjadi perubahan keadaan dari waktu ke waktu. 
+- c. Domain lainnya ( _others domain_ ) menggambarkan berbagai hubungan yang dimiliki seseorang dimasa lalu, masa sekarang dan masa depan. Hubungan ini tidak hanya terkait praktisi tidal model tetapi juga anggota lain dari tim perawatan kesehatan, sosial, teman, keluarga dan pendukung lainnya.
 
-Keraguan terhadap penyakit berhubungan dengan penyesuaian yang buruk dan sering perlu dinilai sebagai ancaman yang memiliki efek merusak. Dalam populasi sakit, keraguan terhadap penyakit terkait dengan kepekaan yang meningkat terhadap nyeri dan toleransi yang menurun terhadap rangsangan nyeri. Keraguan terhadap penyakit juga terkait dengan koping maladaptif, distress psikologis yang lebih tinggi dan penurunan kualitas hidup. Literatur mengenai keraguan terhadap penyakit dalam kaitannya dengan nyeri agak terbatas tetapi jelas menunjukkan potensi dampak negatif terhadap persepsi dan penyesuaian terhadap nyeri. 
+Kekuatan metafora, tidal model menggunakan metafora atau filosofi air dan menjelaskan bagaimana manusia dalam kesusahan atau distress bisa menjadi rapuh secara emosional, fisik dan spiritual. Filosofi ini memandang pengalaman sehat dan sakit seperti zat cair, bukan sebuah fenomena yang stabil, kehidupan sebagai sebuah perjalanan yang dilakukan di lautan pengalaman. Filosofi ini menyatakan bahwa kesehatan jiwa, faktor yang terkait dengan krisis kejiwaan, bisa beragam serta kumulatif. Dengan berprinsip pada filosofi ini, perawat atau tenaga penolong lainnya akan mendapatkan pemahaman yang lebih tentang situasi yang saat itu sedang dihadapi seseorang dan perlunya suatu perubahan. Praktisi atau tenaga penolong, seiring berjalannya waktu akan dibimbing untuk merawat atau mengasuh seseorang mulai dari awal perjalanan mereka hingga terdampar, tenggelam atau sebaliknya dicampakkan oleh permasalahan hidup mereka. Eksplorasi kemudian dapat dilakukan untuk mengetahui apa yang sebenarnya menyebabkan badai dan apa yang perlu dilakukan segera untuk dapat berlayar lagi.
 
-Mishel menyatakan keraguan pada awalnya merupakan tingkatan netral kognitif yang mewakili ketidakmampuan pasien dengan kondisi kronis atau yang mengancam jiwa untuk menginterpretasi kejadian yang terkait dengan penyakit dan bahwa intervensi keperawatan harus membantu pasien beradaptasi dan mengatasi keraguan ini secara produktif, 
+Konsep utama tidal model berawal dari empat poin penting, yaitu; fokus terapeutik, perubahan, kekuatan dan perawat. Fokus terapeutik yang utama
 
-64 
+dalam kesehatan jiwa adalah dalam komunitas. Manusia hidup di “lautan pengalaman” dan krisis kejiwaan hanyalah satu dari sekian banyak hal yang dapat “menenggelamkan” mereka. Tujuan keperawatan atau asuhan kesehatan jiwa untuk mengembalikan mereka ke “lautan pengalaman” tersebut
 
-mengintegrasikannya ke dalam kehidupan mereka dan meningkatkan kualitas hidup. Keraguan tiap pasien harus dipahami sebagai karakteristik masalah dari pengalaman penyakit individu terlepas dari sifat akut atau kronis berbagai penyakit. 
+sehingga mereka dapat melanjutkan perjalanan hidup mereka. Perubahan merupakan proses yang terus berjalan dan konstan. Manusia akan terus berubah, namun kadang mereka tidak menyadarinya. Salah satu tujuan utama intervensi yang dilakukan adalah untuk membantu klien membangun kesadaran bahwa sekecil apapun perubahan itu akan membawa dampak yang besar bagi hidupnya. Kekuatan terletak pada proses asuhan. Perawat membantu klien untuk mengidentifikasi bagaimana pasien dapat lebih berperan dalam hidupnya. Perawat dan klien adalah satu, tidak dapat dipisahkan.
 
-65 
+###### 6. Shirly M. Moore (Teori Hidup Damai Di Akhir)
 
-**5. Phil Barker (Tidal Model Of Mental Health Recovery)** Tidal model adalah sebuah model pemulihan untuk promosi kesehatan mental yang dikembangkan oleh Profesor Phil Barker, Poppy Buchanan-Barker dan rekan-rekan mereka. Tidal model berfokus pada proses perubahan yang ada pada semua orang. Model ini berusaha mengungkapkan arti dari pengalaman seseorang, menekankan pentingnya suara mereka sendiri dan kebijaksanaan melalui kekuatan metafora. Tujuannya memberdayakan seseorang untuk memimpin pemulihannya sendiri bukannya diarahkan oleh para profesional. 
+Teori akhir hidup yang damai ( _end of life –_ EOL) adalah sejumlah langkah dalam memajukan pembangunan manusia dengan menggabungkan konsep nyeri, nyaman dan damai. Sebuah konsep tunggal terkait dengan manajemen gejala fisik psikologis. Proses dan konsep nyeri adalah sebuah kondisi yang memerlukan monitoring, pengelolaan rasa sakit dan menerapkan intervensi farmakologis dan nonfarmakologis. Kenyamanan adalah kondisi yang harus diupayakan, memantau, mencegah dan menghilangkan ketidaknyamanan fisik merupakan prioritas dari konsep ini. Damai diartikan sebagai upaya pemantauan pasien yang memenuhi kebutuhan obat anti ansietas. Intervensi non-farmakologis seperti musik, humor atau relaksasi dan lain-lain berfungsi sebagai upaya distraksi bagi pasien untuk menghilangkan nyeri, kecemasan dan ketidaknyamanan fisik secara umum.
 
-Model Pemulihan Kesehatan Mental Tidal Barker banyak digunakan dalam keperawatan kesehatan mental. Ini berfokus pada proses perawatan dasar keperawatan, dapat diterapkan secara universal, dan merupakan panduan praktis untuk keperawatan psikiatri dan kesehatan mental. 
+Proses keperawatan didefinisikan sebagai tindakan keperawatan yang dirancang untuk
 
-Menggambarkan nilai-nilai tentang berhubungan dengan orang lain dan membantu orang lain di saatsaat kesusahan mereka. Nilai-nilai Model Pasang Surut terungkap dalam Sepuluh Komitmen: Menghargai suara, Menghormati bahasa, Mengembangkan rasa ingin tahu yang tulus, Menjadi murid magang, Menggunakan toolkit yang tersedia, Membuat langkah lebih jauh, Memberikan hadiah waktu, Mengungkapkan kebijaksanaan pribadi, Mengetahui bahwa perubahan itu konstan, dan Jadilah transparan. 
+mempromosikan hasil positif dari:
 
-Filosofi yang mendasari model ini adalah hasil penelitian tentang apa yang dibutuhkan untuk perawatan kesehatan jiwa. Tidal model diaplikasikan melalui enam kunci asumsi filosofis yaitu: 
+a. Bebas dari nyeri Bebas dari menderita atau gejala distress adalah bagian utama dari pengalaman banyak pasien di akhir kehidupan. Nyeri adalah mempertimbangkan pengalaman sensori dan emosional yang tidak
 
-a. Keyakinan tentang keingintahuan dalam arti positif 
+menyenangkan berhubungan dengan kerusakan jaringan baik aktual maupun potensial (Lenz, Suppe, Gift, Pugh, & Milligan, 1995; Pain term, 1979, dalam Tomey & Alligood, 2010). Kriteria hasil yang diinginkan adalah terbebas dari nyeri
 
-b. Pengakuan atas kekuatan sumber daya, daripada 
+b. Mendapatkan kenyamanan
 
-66 
+Kenyamanan dalam teori ini didefinisikan sebagai bebas dari ketidaknyamanan, keadaan yang mudah, puas dan damai, serta apa pun yang membuat hidup mudah atau menyenangkan (Ruland dan Moore 1998). Kriteria hasil yang diinginkan adalah: (i) Pasien tidak merasa mual, (ii) Pasien tidak merasa kehausan, (iii) Pasien merasakan kenyamanan yang optimal dan (iv) orang terdekat yang bermakna bagi klien merasakan lingkungan yang menyenangkan.
 
-berfokus pada masalah, kekurangan atau kelemahan 
+- c. Merasa bermartabat dan dihormati
 
-- c. Menghormati keinginan seseorang, 
+Setiap pasien dengan penyakit terminal menginginkan dihormati dan dinilai layaknya sebagai manusia. Dasar konsep ini adalah ide dari nilai personal yang diekspresikan oleh prinsip otonomi atau rasa hormat seseorang. Ini termasuk, yang diakui dan dihormati bersama dan tidak melanggar nilai-nilai integritas pasien (Ruland dan Moore 1998). Kriteria hasil yang ingin dicapai adalah: (i) pasien keluarga berpartisipasi dalam pengambilan keputusan mengenai perawatan pasien, dan (ii) pasien dan keluarga dirawat dengan bermartabat dan dihormati sebagai manusia
 
-bukannya paternalistik 
+- d. Dalam Kedamaian
 
-- d. Penerimaan paradoks krisis sebagai peluang 
+Definisi untuk menjadi damai untuk teori ini melibatkan perasaan ketenangan, harmoni dan kepuasan (Ruland dan Moore 1998). Untuk bebas dari kecemasan, ketakutan dan kekhawatiran.
 
-- e. Mengakui bahwa semua tujuan berfokus pada seseorang 
+Kriteria hasil yang ingin dicapai adalah: (i) pasien dan keluarga mempertahankan harapan dan kebermaknaan, (ii) pasien dan keluarga mendapatkan bantuan dalam menjelaskan isu-isu praktis dan ekonomis terkait prognosa dan sebuah akhir
 
-67 
+kehidupan, (iii) Pasien tidak mati sendirian dan (iv) Pasien damai.
 
-- f. Keutamaan mengejar elegan dengan cara sederhana yang mungkin harus dicari 
+- e. Kedekatan dengan keluarga dan orang lain yang bermakna
 
-Proses keterlibatan, agar praktisi dapat memulai proses keterlibatan dalam menggunakan teori tidal model, beberapa hal yang perlu diperhatikan antara lain : 
+Kedekatan dengan keluarga dan orang lain yang bermakna untuk teori ini adalah perasaan keterhubungan dengan orang lain yang peduli (Ruland dan Moore 1998). Kriteria hasil yang ingin dicapai adalah: (i) berperan serta dalam merawat pasien seperti yang mereka inginkan, (ii) Bisa mengucapkan selamat tinggal dengan pasien sesuai dengan keyakinan mereka, ritual budaya dan keinginan,
 
-- a. Bahwa pemulihan mungkin terjadi 
+(iii) Mendapatkan informasi mengenai prosedur pemakaman yang kemungkinan berbeda.
 
-- b. Bahwa perubahan tidak bisa dihindari, tidak ada yang tetap 
+###### Asumsi Utama PEOL
 
-- c. Bahwa pada akhirnya, orang tahu apa yang terbaik untuk mereka 
+Teori peacefull EOL adalah turunan dari standar perawatan yang ditulis oleh para ahli di bidang keperawatan yang ditujukan untuk masalah praktis, suatu konsep metaparadigma yang melekat pada tujuan perawatan. Menurut Ruland & Moore (1998), Dalam pengaplikasiannya PEOL terdapat dua asumsi utama yang harus diperhatikan, yaitu:
 
-- d. Bahwa orang memiliki sumber daya yang mereka butuhkan untuk memulai perjalanan pemulihan 
+- a. Setiap perasaan dan kejadian pada pengalaman diakhir kehidupan bersifat personal dan individual
 
-- e. Bahwa orang tersebut adalah guru dan tenaga penolong atau praktisi adalah muridnya 
+- b. Pelayanan keperawatan merupakan sesuatu hal yang sangat penting dalam menciptakan akhir hidup yang tenang.
 
-- f. Bahwa tenaga penolong atau praktisi harus kreatif dan mempunyai rasa ingin tahu dalam mempelajari apa yang perlu dilakukan untuk membantu seseorang 
+Secara implisit terdapat 2 asumsi tambahan, meliputi
 
-Proses keterlibatan dengan orang yang dalam masalah dan kesusahan terjadi dalam tiga domain atau dimensi; _self, word and others_ . Praktisi mengeksplorasi dimensi tersebut untuk sadar akan situasi saat ini dan menentukan apa yang harusnya terjadi sekarang. 
+- a. Keluarga sebagai support system dalam pelayanan keperawatan klien _end of life_ .
 
-- a. Domain diri ( _self domain_ ) adalah suatu keadaan dimana seseorang merasakan pengalaman mereka. Ada penekanan untuk membuat orang merasa lebih aman dan praktisi membantu mengembangkan “rencana keamanan” atau _security plan_ untuk mengurangi ancaman terhadapnya atau orang lain disekitarnya. 
+- b. Memaksimalkan pelayanan demi pencapaian kualitas hidup dan kematian yang penuh kedamaian.
 
-- b. Domain dunia ( _world domain_ ) adalah posisi dimana orang berpegang pada kisah mereka dibandingkan 
+Penggunaan bukti empiris, Ruland dan Moore (1998, dalam Alligood & Tomey, 2014) mengidentifikasi enam pernyataan teoritis untuk teori mereka sebagai berikut:
 
-68 
+- a. Monitoring dan mengelola rasa sakit dan menerapkan intervensi farmakologis dan non pharmacological kontribusi dari pengalaman pasien tidak sakit.
 
-kejadian atau peristiwa dunia lainnya. Praktisi tidal model menggunakan cara khusus untuk mengeksplorasi cerita ini bersama-sama, mengungkapkan makna yang tersembunyi, menggali sumber daya yang ada dan untuk 
+- b. Mencegah, pemantauan dan menghilangkan ketidaknyamanan fisik, memfasilitasi istirahat, relaksasi dan kepuasan serta mencegah komplikasi berkontribusi dengan pengalaman pasien kenyamanan.
 
-69 
+- c. Termasuk yang lain pasien dan signifikan dalam pengambilan keputusan tentang perawatan pasien, memperlakukan pasien dengan martabat, empati dan rasa hormat dan menjadi perhatian terhadap pasien menyatakan kebutuhan, keinginan dan preferensi berkontribusi dengan pengalaman pasien martabat dan rasa hormat.
 
-mengidentifikasi apa yang perlu dilakukan untuk membantu pemulihan. 
+- d. Memberikan dukungan emosional, pemantauan dan pertemuan pasien menyatakan kebutuhan untuk obat antiansietas, kepercayaan inspirasi, memberikan yang lain pasien dan signifikan dengan bimbingan dalam masalah-masalah praktis dan memberikan kehadiran fisik orang lain peduli apakah berkontribusi diinginkan untuk pengalaman pasien merasa damai.
 
-- c. Domain lainnya ( _others domain_ ) menggambarkan berbagai hubungan yang dimiliki seseorang dimasa lalu, masa sekarang dan masa depan. Hubungan ini tidak hanya terkait praktisi tidal model tetapi juga anggota lain dari tim perawatan kesehatan, sosial, teman, keluarga dan pendukung lainnya. 
+- e. Fasilitasi dan berpartisipasi signifikan dalam perawatan pasien, empati kesedihan orang lain, kekhawatiran dan pertanyaan dan memfasilitasi peluang untuk kedekatan keluarga kepada orang lain yang signifikan atau orang yang peduli.
 
-Kekuatan metafora, tidal model menggunakan metafora atau filosofi air dan menjelaskan bagaimana manusia dalam kesusahan atau distress bisa menjadi rapuh secara emosional, fisik dan spiritual. Filosofi ini memandang pengalaman sehat dan sakit seperti zat cair, bukan sebuah fenomena yang stabil, kehidupan sebagai sebuah perjalanan yang dilakukan di lautan pengalaman. Filosofi ini menyatakan bahwa kesehatan jiwa, faktor yang terkait dengan krisis kejiwaan, bisa beragam serta kumulatif. Dengan berprinsip pada filosofi ini, perawat atau tenaga penolong lainnya akan mendapatkan pemahaman yang lebih tentang situasi yang saat itu sedang dihadapi seseorang dan perlunya suatu perubahan. Praktisi atau tenaga penolong, seiring berjalannya waktu akan dibimbing untuk merawat atau mengasuh seseorang mulai dari awal perjalanan mereka hingga terdampar, tenggelam atau sebaliknya dicampakkan oleh permasalahan hidup mereka. Eksplorasi kemudian dapat dilakukan untuk mengetahui apa yang sebenarnya menyebabkan badai dan apa yang perlu dilakukan segera untuk dapat berlayar lagi. 
+- f. Pengalaman pasien tidak sakit, kenyamanan, martabat dan rasa hormat yang damai, kedekatan dengan orang lain yang signifikan atau orang-orang yang peduli berkontribusi sampai akhir hidup damai.
 
-Konsep utama tidal model berawal dari empat poin penting, yaitu; fokus terapeutik, perubahan, kekuatan dan perawat. Fokus terapeutik yang utama 
+###### 7. Georgene Gaskill Eakes (Chronic Sorrow)
 
-70 
+Konsep kesedihan kronis berasal dari karya Olshansky Tahun 1962. Para ahli mengutip pengamatan Olshansky, orang tua mengalami kesedihan berulang dan kesedihan kronis jangka panjang. Konsep aslinya digambarkan secara
 
-dalam kesehatan jiwa adalah dalam komunitas. Manusia hidup di “lautan pengalaman” dan krisis kejiwaan hanyalah satu dari sekian banyak hal yang dapat “menenggelamkan” mereka. Tujuan keperawatan atau asuhan kesehatan jiwa untuk mengembalikan mereka ke “lautan pengalaman” tersebut 
+luas sebagai deskripsi sederhana reaksi psikologis untuk situasi tragis. Peneliti lain mulai mengamati pengalaman orang tua dari anak-anak baik secara fisik atau cacat mental. Karya ini divalidasi sebagai kesedihan berulang dan duka tiada akhir yang dialami oleh orang tua. Apabila anak mengalami cacat fisik atau mental, beban orang tua akan tetap tinggi sepanjang hayat, sepanjang kehidupan tanpa ada harapan dapat diselesaikan. Selama orang tua masih hidup tidak masalah, tetap ketika orang tua meninggal, siapa yang akan melanjutkan asuhan kepada anak. Inilah cerminan penderitaan kronis yang harus diberikan perhatian khusus oleh perawat. Burke dalam studinya anak-anak dengan spina bifida, kesedihan kronis merupakan kesedihan luas yang bersifat permanen, periodik dan progresif di alam.
 
-71 
+_Chronic sorrow_ tidak membatasi teori mereka hanya pada adanya kesedihan kronis tetapi berusaha untuk memeriksa respon terhadap duka. Mereka memasukkan konsep Lazarus dan Folksmans, tentang stres dan adaptasi sebagai dasar untuk metode manajemen efektif dalam model mereka (Eakes _et al_ , 1998). Kesedihan kronis adalah kesenjangan yang sedang berlangsung yang dihasilkan dari kerugian ditandai dengan pervasif dan permanen. Gejala kesedihan berulang secara periodic dan gejala ini berpotensi progresif. Metode manajemen kesedihan kronis merupakan sarana yang mungkin bersifat internal dari strategi koping pribadi atau eksternal dari praktisi perawatan kesehatan atau orang lain yang memberikan intervensi.
 
-sehingga mereka dapat melanjutkan perjalanan hidup mereka. Perubahan merupakan proses yang terus berjalan dan konstan. Manusia akan terus berubah, namun kadang mereka tidak menyadarinya. Salah satu tujuan utama intervensi yang dilakukan adalah untuk membantu klien membangun kesadaran bahwa sekecil apapun perubahan itu akan membawa dampak yang besar bagi hidupnya. Kekuatan terletak pada proses asuhan. Perawat membantu klien untuk mengidentifikasi bagaimana pasien dapat lebih berperan dalam hidupnya. Perawat dan klien adalah satu, tidak dapat dipisahkan. 
+###### DAFTAR PUSTAKA
 
-###### **6. Shirly M. Moore (Teori Hidup Damai Di Akhir)** 
+- Alligood, MR., Tomey, AM., (2010), Nursing Theory and Their Work, seventh edition, Mosby; Elsivier Inc.
 
-Teori akhir hidup yang damai ( _end of life –_ EOL) adalah sejumlah langkah dalam memajukan pembangunan manusia dengan menggabungkan konsep nyeri, nyaman dan damai. Sebuah konsep tunggal terkait dengan manajemen gejala fisik psikologis. Proses dan konsep nyeri adalah sebuah kondisi yang memerlukan monitoring, pengelolaan rasa sakit dan menerapkan intervensi farmakologis dan nonfarmakologis. Kenyamanan adalah kondisi yang harus diupayakan, memantau, mencegah dan menghilangkan ketidaknyamanan fisik merupakan prioritas dari konsep ini. Damai diartikan sebagai upaya pemantauan pasien yang memenuhi kebutuhan obat anti ansietas. Intervensi non-farmakologis seperti musik, humor atau relaksasi dan lain-lain berfungsi sebagai upaya distraksi bagi pasien untuk menghilangkan nyeri, kecemasan dan ketidaknyamanan fisik secara umum. 
+- Beck, Cheryl Tatano. 2006. Postpartum mood and axienty disorders: a clinician’s guide. Sudbury: Jones and Bartlett Publishers
 
-Proses keperawatan didefinisikan sebagai tindakan keperawatan yang dirancang untuk 
+- Kolcaba. 1997. Comfort Theory and Practice. www. Thwcomfortline.com.diunduh tanggal 30 September 2011, jam 21.10
 
-72 
+- Kementerian Kesehatan Republik Indonesia – Ikatan Dokter Indonesia, 2014, Panduan Praktis Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, edisi revisi tahun 2014
 
-mempromosikan hasil positif dari: 
+- Keputusan Menteri Kesehatan Republik Indonesia Nomor: 220/MENKES/SK/II/2002, tentang Pedoman Umum Tim Pembina, Tim Pengarah, Tim Pelaksana Kesehatan Jiwa Masyarakat (TP-KJM)
 
-a. Bebas dari nyeri Bebas dari menderita atau gejala distress adalah bagian utama dari pengalaman banyak pasien di akhir kehidupan. Nyeri adalah mempertimbangkan pengalaman sensori dan emosional  yang  tidak 
+- Model Hubungan Manusia Ke Manusia. _Nursing Theory_ . 2023.
 
-73 
+- Penerapan Teori Model Kathryn E. Barnard dalam Praktik Keperawatan
 
-menyenangkan berhubungan dengan kerusakan jaringan baik aktual maupun potensial (Lenz, Suppe, Gift, Pugh, & Milligan, 1995; Pain term, 1979, dalam Tomey & Alligood, 2010). Kriteria hasil yang diinginkan adalah terbebas dari nyeri 
+- Peraturan Menteri Kesehatan Nomor 54 Tahun 2017 tentang Penanggulangan Pemasungan pada Orang Dengan Gangguan Jiwa
 
-b. Mendapatkan kenyamanan 
+- Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia. _Pedoman Nasional Pelayanan Kedokteran Jiwa/Psikiatri._ 2012.
 
-Kenyamanan dalam teori ini didefinisikan sebagai bebas dari ketidaknyamanan, keadaan yang mudah, puas dan damai, serta apa pun yang membuat hidup mudah atau menyenangkan (Ruland dan Moore 1998). Kriteria hasil yang diinginkan adalah: (i) Pasien tidak merasa mual, (ii) Pasien tidak merasa kehausan, (iii) Pasien merasakan kenyamanan yang optimal dan (iv) orang terdekat yang bermakna bagi klien merasakan lingkungan yang menyenangkan. 
+- Safitri, M. Y., Dianti, E. N., Nurhaliza., Efinda, R., Thaya, S. D. N. E., Fitrika, M., Ramadanianti, W., Tryaningsih, M., Ridho,
 
-- c. Merasa bermartabat dan dihormati 
+R. (2021). ‘Falsafah Dan Teori Keperawatan Middle Range Theory: Postpartum Depression Cheryl Tatano Beck’, makalah Keperawatan, Pekanbaru: Stikes Hang Tuah
 
-Setiap pasien dengan penyakit terminal menginginkan dihormati dan dinilai layaknya sebagai manusia. Dasar konsep ini adalah ide dari nilai personal yang diekspresikan oleh prinsip otonomi atau rasa hormat seseorang. Ini termasuk, yang diakui dan dihormati bersama dan tidak melanggar nilai-nilai integritas pasien (Ruland dan Moore 1998). Kriteria hasil yang ingin dicapai adalah: (i) pasien keluarga berpartisipasi dalam pengambilan keputusan mengenai perawatan pasien, dan (ii) pasien dan keluarga dirawat dengan bermartabat dan dihormati sebagai manusia 
+- Teori Hubungan Interpersonal Dari Hildegard Peplau 2023. Admin Logos Indonesia, 13 Februari 2023
 
-- d. Dalam Kedamaian 
+- Undang-Undang Republik Indonesia Nomor 14 Tahun 2014 tentang Kesehatan Jiwa
 
-Definisi untuk menjadi damai untuk teori ini melibatkan perasaan ketenangan, harmoni dan kepuasan (Ruland dan Moore 1998). Untuk bebas dari kecemasan, ketakutan dan kekhawatiran. 
+- Videbeck, Sheila L. (2008). Buku Ajar Keperawatan Jiwa, Jakarta: ECG
 
-74 
+- Wayne, G. (2024, Mei). Teori dan Ahli Teori Keperawatan: Panduan Definitif untuk Perawat. Nurseslab,
 
-Kriteria hasil yang ingin dicapai adalah: (i) pasien dan keluarga mempertahankan harapan dan kebermaknaan, (ii) pasien dan keluarga mendapatkan bantuan dalam menjelaskan isu-isu praktis dan  ekonomis  terkait  prognosa  dan sebuah  akhir 
+- https://nurseslabs.com/nursing-theories/#h-evelyn-adam
 
-75 
+- World Health Organization. _Diagnostic and management guidelines for mentaldisorders in primary care: ICD-10 chapter V, primary care version._ Seattle: Hogrefe & Huber Publishers.
 
-kehidupan, (iii) Pasien tidak mati sendirian dan (iv) Pasien damai. 
+- Yusuf, Ah., Fitryasari, R., Nihayati, H.E. (2015), Buku Ajar Keperawatan Kesehatan Jiwa. Jakarta: Salemba Medika
 
-- e. Kedekatan dengan keluarga dan orang lain yang bermakna 
+- Yusuf, Ah. (2019), Kesehatan Jiwa Pendekatan Holistik Asuhan Keperawatan, Jakarta:Mitra Wacana Media
 
-Kedekatan dengan keluarga dan orang lain yang bermakna untuk teori ini adalah perasaan keterhubungan dengan orang lain yang peduli (Ruland dan Moore 1998). Kriteria hasil yang ingin dicapai adalah: (i) berperan serta dalam merawat pasien seperti yang mereka inginkan, (ii) Bisa mengucapkan selamat tinggal dengan pasien sesuai dengan keyakinan mereka, ritual budaya dan keinginan, 
+## BAB
 
-(iii) Mendapatkan informasi mengenai prosedur pemakaman yang kemungkinan berbeda. 
+# 3
 
-###### **Asumsi Utama PEOL** 
+### PENGKAJIAN KEPERAWATAN JIWA
 
-Teori peacefull EOL adalah turunan dari standar perawatan yang ditulis oleh para ahli di bidang keperawatan yang ditujukan untuk masalah praktis, suatu konsep metaparadigma yang melekat pada tujuan perawatan. Menurut Ruland & Moore (1998), Dalam pengaplikasiannya PEOL terdapat dua asumsi utama yang harus diperhatikan, yaitu: 
+**Mimi Yati, S.Kep., Ns., M.Kes**
 
-- a. Setiap perasaan dan kejadian pada pengalaman diakhir kehidupan bersifat personal dan individual 
+###### A. Pendahuluan
 
-- b. Pelayanan keperawatan merupakan sesuatu hal yang sangat penting dalam menciptakan akhir hidup yang tenang. 
+Kesehatan Jiwa Menurut WHO yaitu bukan hanya tidak ada gangguan jiwa, melainkan mengandung berbagai karakteristik yang positif yang menggambarkan keselarasan dan keseimbangan kejiwaan yang mencerminkan kedewasaan kepribadiannya.
 
-Secara implisit terdapat 2 asumsi tambahan, meliputi 
+Menurut UU Kesehatan Jiwa 18 Tahun 2014 kesehatan jiwa adalah kondisi dimana seorang individu dapat berkembang secara fisik, mental, spritual dan sosial sehingga individu tersebut menyadari kemampuan sendiri, dapat mengatasi tekanan, dapat bekerja secara produktif dan mampu memberikan kontribusi untuk komunitasnya.
 
-- a. Keluarga sebagai support system dalam pelayanan keperawatan klien _end of life_ . 
+- **B. Pengkajian pada Klien dengan Gangguan Persepsi Sensori : Halusinasi Pendengaran**
 
-- b. Memaksimalkan pelayanan demi pencapaian kualitas hidup dan kematian yang penuh kedamaian. 
+   1. Identitas
 
-76 
+      - Di dalam identitas berisikan nama, usia, Alamat, Pendidikan, pekerjaan, agama dan status perkawinan.
 
-Penggunaan bukti empiris, Ruland dan Moore (1998, dalam Alligood & Tomey, 2014) mengidentifikasi enam pernyataan teoritis untuk teori mereka sebagai berikut: 
+   2. Alasan masuk Biasanya klien masuk dengan alasan perilaku yang berubah misalnya tertawa sendiri, marah-marah
 
-77 
+sendiri atau berbicara sendiri.
 
-- a. Monitoring dan mengelola rasa sakit dan menerapkan intervensi farmakologis dan non pharmacological kontribusi dari pengalaman pasien tidak sakit. 
+3. Faktor predisposisi
 
-- b. Mencegah, pemantauan dan menghilangkan ketidaknyamanan fisik, memfasilitasi istirahat, relaksasi dan kepuasan serta mencegah komplikasi berkontribusi dengan pengalaman pasien kenyamanan. 
+- a. Faktor genetik.
 
-- c. Termasuk yang lain pasien dan signifikan dalam pengambilan keputusan tentang perawatan pasien, memperlakukan pasien dengan martabat, empati dan rasa hormat dan menjadi perhatian terhadap pasien menyatakan kebutuhan, keinginan dan preferensi berkontribusi dengan pengalaman pasien martabat dan rasa hormat. 
+   - Telah diketahui bahwa secara genetis _schizophrenia_ diturunkan melalui kromosom-kromosom tertentu.
 
-- d. Memberikan dukungan emosional, pemantauan dan pertemuan pasien menyatakan kebutuhan untuk obat antiansietas, kepercayaan inspirasi, memberikan yang lain pasien dan signifikan dengan bimbingan dalam masalah-masalah praktis dan memberikan kehadiran fisik orang lain peduli apakah berkontribusi diinginkan untuk pengalaman pasien merasa damai. 
+- b. Faktor biologis Adanya gangguan pada otak menyebabkan timbulnya respon neuro bilogikal maladaptif.
 
-- e. Fasilitasi dan berpartisipasi signifikan dalam perawatan pasien, empati kesedihan orang lain, kekhawatiran dan pertanyaan dan memfasilitasi peluang untuk kedekatan keluarga kepada orang lain yang signifikan atau orang yang peduli. 
+- c. Sosial budaya : kemiskinan, konflik sosial budaya, peperangan dan kerusuhan
 
-- f. Pengalaman pasien tidak sakit, kenyamanan, martabat dan rasa hormat yang damai, kedekatan dengan orang lain yang signifikan atau orang-orang yang peduli berkontribusi sampai akhir hidup damai. 
+4. Faktor presipitasi
 
-78 
+- a. Biologi : berlebihnya proses informasi sistem syaraf yang menerima dan memproses informasi di _thalamus_ dan frontal otak menyebabkan mekanisme penghantaran listrik di syaraf terganggu (mekanisme gathing abnormal).
 
-###### **7. Georgene Gaskill Eakes (Chronic Sorrow)** 
+- b. Stress lingkungan
 
-Konsep kesedihan kronis berasal dari karya Olshansky Tahun 1962. Para ahli mengutip pengamatan Olshansky, orang tua mengalami kesedihan berulang dan kesedihan kronis jangka panjang. Konsep aslinya digambarkan secara 
+- c. Gejala-gejala pemicu seperti kondisi kesehatan, lingkungan, sikap dan perilaku.
 
-79 
+5. Pemeriksaan fisik Memeriksa tanda-tanda vital, tinggi badan, berat badan, dan tanyaka apakah ada keluhan fisik yang dirasakan klien.
 
-luas sebagai deskripsi sederhana reaksi psikologis untuk situasi tragis. Peneliti lain mulai mengamati pengalaman orang tua dari anak-anak baik secara fisik atau cacat mental. Karya ini divalidasi sebagai kesedihan berulang dan duka tiada akhir yang dialami oleh orang tua. Apabila anak mengalami cacat fisik atau mental, beban orang tua akan tetap tinggi sepanjang hayat, sepanjang kehidupan tanpa ada harapan dapat diselesaikan. Selama orang tua masih hidup tidak masalah, tetap ketika orang tua meninggal, siapa yang akan melanjutkan asuhan kepada anak. Inilah cerminan penderitaan kronis yang harus diberikan perhatian khusus oleh perawat. Burke dalam studinya anak-anak dengan spina bifida, kesedihan kronis merupakan kesedihan luas yang bersifat permanen, periodik dan progresif di alam. 
+6. Psikososial
 
-_Chronic sorrow_ tidak membatasi teori mereka hanya pada adanya kesedihan kronis tetapi berusaha untuk memeriksa respon terhadap duka. Mereka memasukkan konsep Lazarus dan Folksmans, tentang stres dan adaptasi sebagai dasar untuk metode manajemen efektif dalam model mereka (Eakes _et al_ , 1998). Kesedihan kronis adalah kesenjangan yang sedang berlangsung yang dihasilkan dari kerugian ditandai dengan pervasif dan permanen. Gejala kesedihan berulang secara periodic dan gejala ini berpotensi progresif. Metode manajemen kesedihan kronis merupakan sarana yang mungkin bersifat internal dari strategi koping pribadi atau eksternal dari praktisi perawatan kesehatan atau orang lain yang memberikan intervensi. 
+- a. Genogram
 
-80 
+Genogram minimal 3 generasi yang menggambarkan hubungan klien dengan keluarga, masalah yang terkait dengan komunikasi, pengambilan keputusan, pola asuh, pertumbuhan individu dan keluarga.
 
-###### **DAFTAR PUSTAKA** 
+- b. Konsep diri
 
-- Alligood, MR., Tomey, AM., (2010), Nursing Theory and Their Work, seventh edition, Mosby; Elsivier Inc. 
+   1. Gambaran diri
 
-- Beck, Cheryl Tatano. 2006. Postpartum mood and axienty disorders: a clinician’s guide. Sudbury: Jones and Bartlett Publishers 
+Tanyakan persepsi klien terhadap tubuhnya bagian tubuh yang tidak disukai dan bagian yang disukai.
 
-- Kolcaba. 1997. Comfort Theory and Practice. www. Thwcomfortline.com.diunduh tanggal 30 September 2011, jam 21.10 
+2. Identitas diri
 
-- Kementerian Kesehatan Republik Indonesia – Ikatan Dokter Indonesia, 2014, Panduan Praktis Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer, edisi revisi tahun 2014 
+Klien dengan halusinasi tidak puas akan dirinya sendiri dan merasa bahwa dia tidak berguna.
 
-- Keputusan Menteri Kesehatan Republik Indonesia Nomor: 220/MENKES/SK/II/2002, tentang Pedoman Umum Tim Pembina, Tim Pengarah, Tim Pelaksana Kesehatan Jiwa Masyarakat (TP-KJM) 
+   3. Fungsi peran. Tugas atau peran klien dalam keluarga atau kelompok masyarakat, kemampuan klien dalam melaksanakan fungsi atau perannya, dan bagaimana perasaan klien akibat perubahan tersebut. Pada klien halusinasi bisa berubah atau berhenti fungsi peran yang disebabkan penyakit, trauma akan masa lalu, menarik diri dari orang lain, perilaku agresif.
 
-- Model Hubungan Manusia Ke Manusia. _Nursing Theory_ . 2023. 
+   4. Ideal diri. Harapan klien terhadap keadaan tubuh yang ideal, posisi, tugas, peran dalam keluarga, pekerjaan atau sekolah, harapan klien terhadap lingkungan, harapan klien terhadap penyakitnya, bagaimana jika kenyataan tidak sesuai dengan harapannya.
 
-- Penerapan Teori Model Kathryn E. Barnard dalam Praktik Keperawatan 
+   5. Harga diri. Klien yang mengalamai halusinasi cenderung menerima diri tanpa syarat meskipun telah melakukan kesalahan, kekalahan dan kegagalan, dia tetap merasa dirinya sangat berharga.
 
-- Peraturan Menteri Kesehatan Nomor 54 Tahun 2017 tentang Penanggulangan Pemasungan pada Orang Dengan Gangguan Jiwa 
+- c. Hubungan sosial
 
-- Perhimpunan Dokter Spesialis Kedokteran Jiwa Indonesia. _Pedoman Nasional Pelayanan Kedokteran Jiwa/Psikiatri._ 2012. 
+   - Tanyakan siapa orang terdekat klien dalam
 
-- Safitri, M. Y., Dianti, E. N., Nurhaliza., Efinda, R., Thaya, S. D. N. E., Fitrika, M., Ramadanianti, W., Tryaningsih, M., Ridho, 
+   - kehidupan sehari-hari. Siapa tempat klien mengadu, berbicara, minta bantuan atau dukungan serta tanyakan organisasi yang diikuti dalam kelompok atau masyarakat. Klien dengan halusinasi cenderung tidak mempunyai orang terdekat dan jarang mengikuti kegiatan yang ada di masyarakat. Lebih senang menyendiri dan asyik dengan isi halusinasinya.
 
-81 
+- d. Spiritual
 
-R. (2021). ‘Falsafah Dan Teori Keperawatan Middle Range Theory: Postpartum Depression Cheryl Tatano Beck’, makalah Keperawatan, Pekanbaru: Stikes Hang Tuah 
+Nilai dan keyakinan, kegiatan ibadah/menjalankan keyakinan, kepuasan dalam menjalankan keyakinan. Apakah isi halusinasinya mempengaruhi keyakinan klien dengan tuhannya.
 
-- Teori Hubungan Interpersonal Dari Hildegard Peplau 2023. Admin Logos Indonesia, 13 Februari 2023 
+7. Status mental
 
-82 
+   - a. Penampilan Pada klien dengan halusinasi mengalami defisit perawatan diri, penampilan tidak rapi, penggunaan pakaian tidak sesuai, cara berpakaian tidak seperti
 
-- Undang-Undang Republik Indonesia Nomor 14 Tahun 2014 tentang Kesehatan Jiwa 
+biasanya, rambut kotor, gigi kotor dan kuning, kuku panjang dan hitam.
 
-- Videbeck, Sheila L. (2008). Buku Ajar Keperawatan Jiwa, Jakarta: ECG 
+- b. Pembicaraan. Klien dengan halusinasi cenderung suka berbicara sendiri, ketika diajak bicara tidak fokus. Terkadang yang dibicarakan tidak masuk akal.
 
-- Wayne, G. (2024, Mei). Teori dan Ahli Teori Keperawatan: Panduan Definitif untuk Perawat. Nurseslab, 
+- c. Aktivitas motorik. Klien dengan halusinasi tampak gelisah, kelesuan, ketegangan, agitas, tremor. Klien terlihat sering menutup telinga, menunjuk ke arah tertentu, menggaruk permukaan kulit, sering meludah, menutup hidung.
 
-- https://nurseslabs.com/nursing-theories/#h-evelyn-adam 
+- d. Afek emosi. Pada klien halusinasi tingkat emosi lebih tinggi, perilaku agresif, ketakutan yang berlebih.
 
-- World Health Organization. _Diagnostic and management guidelines for mentaldisorders in primary care: ICD-10 chapter V, primary care version._ Seattle: Hogrefe & Huber Publishers. 
+- e. Interaksi selama wawancara. Klien dengan halusinasi cenderung tidak kooperatif, kontak mata kurang, mudah tersinggung.
 
-- Yusuf, Ah., Fitryasari, R., Nihayati, H.E. (2015), Buku Ajar Keperawatan Kesehatan Jiwa. Jakarta: Salemba Medika 
+- f. Persepsi – sensori
 
-- Yusuf, Ah. (2019), Kesehatan Jiwa Pendekatan Holistik Asuhan Keperawatan, Jakarta:Mitra Wacana Media 
+   - 1) Jenis halusinasi
 
-83 
+   - 2) Waktu : kapan halusinasi terjadi? Apakah pagi, siang, sore atau malam. Jika muncul pukul berapa?
 
-## **BAB** 
+   - 3) Frekuensi : frekuensi terjadinya apakah terus menerus atau hanya sekali-kali, kadang-kadang, jarang atau sudah tidak muncul lagi. Pada klien halusinasi sering mengalami halusinasi pada saat klien tidak memiliki kegiatan.
 
-# **3** 
+   - 4) Situasi yang menyebabkan munculnya halusinasi. Situasi terjadinya apakah ketika sendiri atau setelah kejadian tertentu.
 
-### **PENGKAJIAN KEPERAWATAN JIWA** 
+   - 5) Respons terhadap halusinasi. Untuk mengetahui apa yang dilakukan pasien ketika halusinasi itu muncul.
 
-**Mimi Yati, S.Kep., Ns., M.Kes** 
+- g. Proses berfikir
 
-###### **A. Pendahuluan** 
+   - 1) Bentuk fikir : bentuk pemikiran yang tidak sesuai dengan kenyataan yang ada atau tidak mengikuti
 
-Kesehatan Jiwa Menurut WHO yaitu bukan hanya tidak ada gangguan jiwa, melainkan mengandung berbagai karakteristik yang positif yang menggambarkan keselarasan dan keseimbangan kejiwaan yang mencerminkan kedewasaan kepribadiannya. 
+logika secara umum. Klien yang mengalami halusinasi lebih sering was-was terhadap hal-hal yang dialaminya.
 
-Menurut UU Kesehatan Jiwa 18 Tahun 2014 kesehatan jiwa adalah kondisi dimana seorang individu dapat berkembang secara fisik, mental, spritual dan sosial sehingga individu tersebut menyadari kemampuan sendiri, dapat mengatasi tekanan, dapat bekerja secara produktif dan mampu memberikan kontribusi untuk komunitasnya. 
+      - 2) Isi fikir. Pasien akan cenderung selalu merasa curiga terhadap suatu hal dan depersonalisasi yaitu perasaan yang aneh terhadap diri sendiri, orang lain, lingkungan sekitarnya.
 
-- **B. Pengkajian pada Klien dengan Gangguan Persepsi Sensori : Halusinasi Pendengaran** 
+   - h. Tingkat kesadaran. Pada klien halusinasi sering kali merasa bingung, apatis.
 
-   1. Identitas 
+8. Kebutuhan pulang
 
-      - Di dalam identitas berisikan nama, usia, Alamat, Pendidikan, pekerjaan, agama dan status perkawinan. 
+Kemampuan klien memenuhi kebutuhan, tanyakan apakah klien mampu atau tidak memenuhi kebutuhannya sendiri seperti makan, perawatan diri, keamanan, kebersihan.
 
-   2. Alasan masuk Biasanya klien masuk dengan alasan perilaku yang berubah misalnya tertawa sendiri, marah-marah 
+9. Mekanisme koping
 
-84 
+Pada klien halusinasi cenderung berperilaku maladaptif seperti mencederai diri sendiri dan orang lain di sekitarnya. Malas beraktifitas, perubahan suatu persepsi dengan berusaha untuk mengalihkan tanggung jawab kepada orang lain, mempercayai orang lain dan asyik dengan stimulus internal.
 
-sendiri atau berbicara sendiri. 
+###### C. Pengkajian pada Klien dengan Waham
 
-85 
+1. Identitas Klien
 
-3. Faktor predisposisi 
+Perawat yang merawat klien melakukan perkenalan dan kontrak dengan klien tentang nama klien, panggilan klien, nama perawat, tujuan, waktu pertemuan, topik pembicaraan.
 
-- a. Faktor genetik. 
+2. Keluhan utama/alasan masuk
 
-   - Telah diketahui bahwa secara genetis _schizophrenia_ diturunkan melalui kromosom-kromosom tertentu. 
+Tanyakan pada keluarga atau klien hal yang menyebabkan klien dan keluarga datang ke Rumah sakit, yang telah dilakukan keluarga untuk mengatasi masalah dan perkembangan yang dicapai.
 
-- b. Faktor biologis Adanya gangguan pada otak menyebabkan timbulnya respon neuro bilogikal maladaptif. 
+3. Tanyakan pada klien/keluarga, apakah klien pernah mengalami gangguan jiwa pada masa lalu, pernah melakukan, mengalami, penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga
 
-- c. Sosial budaya : kemiskinan, konflik sosial budaya, peperangan dan kerusuhan 
+dan tindakan kriminal. Dapat dilakukan pengkajian pada keluarga faktor yang mungkin mengakibatkan terjadinya gangguan :
 
-4. Faktor presipitasi 
+- a. **Psikologis**
 
-- a. Biologi : berlebihnya proses informasi sistem syaraf yang menerima dan memproses informasi di _thalamus_ dan frontal otak menyebabkan mekanisme penghantaran listrik di syaraf terganggu (mekanisme gathing abnormal). 
+Keluarga, pengasuh dan lingkungan klien sangat mempengaruhi respon psikologis dari klien.
 
-- b. Stress lingkungan 
+- b. **Biologis**
 
-- c. Gejala-gejala pemicu seperti kondisi kesehatan, lingkungan, sikap dan perilaku. 
+Gangguan perkembangan dan fungsi otak atau SSP, pertumbuhan dan perkembangan individu pada prenatal, neonatus dan anak-anak.
 
-5. Pemeriksaan fisik Memeriksa tanda-tanda vital, tinggi badan, berat badan, dan tanyaka apakah ada keluhan fisik yang dirasakan klien. 
+   - c. **Sosial budaya** Seperti kemiskinan, konflik sosial budaya (peperangan, kerusuhan, kerawanan), kehidupan yang terisolasi serta stress yang menumpuk.
 
-6. Psikososial 
+4. Aspek fisik/biologis
 
-- a. Genogram 
+Mengukur dan mengobservasi tanda-tanda vital : TD, nadi, suhu, pernafasan. Ukur tinggi badan dan berat badan, kalau perlu kaji fungsi organ kalau ada keluhan.
 
-Genogram minimal 3 generasi yang menggambarkan hubungan klien dengan keluarga, masalah yang terkait dengan komunikasi, pengambilan keputusan, pola asuh, pertumbuhan individu dan keluarga. 
+5. Aspek psikososial
 
-- b. Konsep diri 
+   - a. Membuat genogram yang memuat paling sedikit tiga generasi yang dapat menggambarkan hubungan klien dan keluarga, masalah yang terkait dengan komunikasi, pengambilan keputusan dan pola asuh.
 
-   1. Gambaran diri 
+   - b. Konsep diri
 
-Tanyakan persepsi klien terhadap tubuhnya bagian tubuh yang tidak disukai dan bagian yang disukai. 
+      - 1) Citra tubuh : mengenai persepsi klien terhadap tubuhnya, bagian yang disukai dan tidak disukai
 
-86 
+      - 2) Identitas diri : status dan posisi klien sebelum dirawat, kepuasan klien terhadap status dan posisinya dan kepuasan klien sebagai laki-laki atau perempuan.
 
-2. Identitas diri 
+      - 3) Peran : tugas yang diemban dalam keluarga/ kelompok dan masyarakat dan kemampuan klien dalam melaksanakan tugas tersebut.
 
-Klien dengan halusinasi tidak puas akan dirinya sendiri dan merasa bahwa dia tidak berguna. 
+      - 4) Ideal diri : harapan terhadap tubuh, posisi, status, tugas, lingkungan dan penyakitnya.
 
-87 
+      - 5) Harga diri : hubungan klien dengan orang lain, penilaian dan penghargaan orang lain terhadap
 
-   3. Fungsi peran. Tugas atau peran klien dalam keluarga atau kelompok masyarakat, kemampuan klien dalam melaksanakan fungsi atau perannya, dan bagaimana perasaan klien akibat perubahan tersebut. Pada klien halusinasi bisa berubah atau berhenti fungsi peran yang disebabkan penyakit, trauma akan masa lalu, menarik diri dari orang lain, perilaku agresif. 
+dirinya, biasanya terjadi pengungkapan kekecewaan terhadap dirinya sebagai wujud harga diri rendah.
 
-   4. Ideal diri. Harapan klien terhadap keadaan tubuh yang ideal, posisi, tugas, peran dalam keluarga, pekerjaan atau sekolah, harapan klien terhadap lingkungan, harapan klien terhadap penyakitnya, bagaimana jika kenyataan tidak sesuai dengan harapannya. 
+   - c. Hubungan sosial dengan orang lain yang terdekat dalam kehidupan, kelompok yang diikuti dalam masyarakat.
 
-   5. Harga diri. Klien yang mengalamai halusinasi cenderung menerima diri tanpa syarat meskipun telah melakukan kesalahan, kekalahan dan kegagalan, dia tetap merasa dirinya sangat berharga. 
+   - d. Spiritual, mengenai nilai dan keyakinan dan kegiatan ibadah.
 
-- c. Hubungan sosial 
+6. Status mental
 
-   - Tanyakan siapa orang terdekat klien dalam 
+Nilai penampilan klien rapi atau tidak, amati pembicaraan klien, aktivitas motorik klien, alam perasaan klien (sedih, takut, khawatir), afek klien, interaksi selama wawancara, persepsi klien, proses pikir, isi pikir, tingkat kesadaran, memori, tingkat konsetrasi dan berhitung, kemampuan penilaian dan daya tilik diri.
 
-   - kehidupan sehari-hari. Siapa tempat klien mengadu, berbicara, minta bantuan atau dukungan serta tanyakan organisasi yang diikuti dalam kelompok atau masyarakat. Klien dengan halusinasi cenderung tidak mempunyai orang terdekat dan jarang mengikuti kegiatan yang ada di masyarakat. Lebih senang menyendiri dan asyik dengan isi halusinasinya. 
+7. Proses pikir
 
-- d. Spiritual 
+Proses pikir dalam berbicara jawaban klien kadang meloncat-loncat dari topik satu ke topik lainnya, masih ada hubungan yang tidak logis dan tidak sampai pada tujuan ( _flight of ideas_ ) kadang-kadang klien mengulang pembicaraan yang sama.
 
-Nilai dan keyakinan, kegiatan ibadah/menjalankan keyakinan, kepuasan dalam menjalankan keyakinan. Apakah isi halusinasinya mempengaruhi keyakinan klien dengan tuhannya. 
+8. Isi pikir
 
-88 
+Contoh isi pikir klien saat wawancara :
 
-7. Status mental 
+Klien mengatakan bahwa dirinya banyak mobilnya karena dia orang kaya dan bos tambang nikel.
 
-   - a. Penampilan Pada klien dengan halusinasi mengalami defisit perawatan diri, penampilan tidak rapi, penggunaan pakaian tidak sesuai, cara berpakaian tidak seperti 
+9. Kebutuhan persiapan pulang
 
-89 
+   - a. Kemampuan makan klien, klien mampu menyiapkan makan dan membersihkan alat makan.
 
-biasanya, rambut kotor, gigi kotor dan kuning, kuku panjang dan hitam. 
+   - b. Klien mampu BAB dan BAK, menggunakan dan menbersihkan WC serta membersihkan dan merapikan pakaian.
 
-- b. Pembicaraan. Klien dengan halusinasi cenderung suka berbicara sendiri, ketika diajak bicara tidak fokus. Terkadang yang dibicarakan tidak masuk akal. 
+   - c. Klien mampu mandi, cara berpakaian, observasi kebersihan tubuh klien.
 
-- c. Aktivitas motorik. Klien dengan halusinasi tampak gelisah, kelesuan, ketegangan, agitas, tremor. Klien terlihat sering menutup telinga, menunjuk ke arah tertentu, menggaruk permukaan kulit, sering meludah, menutup hidung. 
+   - d. Istirahat dan tidur klien, aktivitas di dalam dan di luar rumah.
 
-- d. Afek emosi. Pada klien halusinasi tingkat emosi lebih tinggi, perilaku agresif, ketakutan yang berlebih. 
+   - e. Pantau penggunaan obat dan tanyakan reaksi yang
 
-- e. Interaksi selama wawancara. Klien dengan halusinasi cenderung tidak kooperatif, kontak mata kurang, mudah tersinggung. 
+###### diraskan setelah minum obat.
 
-- f. Persepsi – sensori 
+10.Masalah psikososial dan lingkungan
 
-   - 1) Jenis halusinasi 
+Dari data keluarga atau klien mengenai masalah yang dimiliki klien
 
-   - 2) Waktu : kapan halusinasi terjadi? Apakah pagi, siang, sore atau malam. Jika muncul pukul berapa? 
+###### D. Pengkajian pada Klien dengan Isolasi Sosial
 
-   - 3) Frekuensi : frekuensi terjadinya apakah terus menerus atau hanya sekali-kali, kadang-kadang, jarang atau sudah tidak muncul lagi. Pada klien halusinasi sering mengalami halusinasi pada saat klien tidak memiliki kegiatan. 
+Klien yang mengalami isolasi sosial sukar berinteraksi dan susah berhubungan dengan orang lain.
 
-   - 4) Situasi yang menyebabkan munculnya halusinasi. Situasi terjadinya apakah ketika sendiri atau setelah kejadian tertentu. 
+Untuk itu, perawat harus mempunyai pengetahuan, sikap dan kesadaran yang tinggi agar dapat mengenal, menerima dan mengevaluasi perasaan sensitif sehingga dapat memakai dirinya secara terapeutik dalam merawat klien.
 
-   - 5) Respons terhadap halusinasi. Untuk mengetahui apa yang dilakukan pasien ketika halusinasi itu muncul. 
+1. Identitas klien
 
-- g. Proses berfikir 
+Meliputi nama klien, umur, jenis kelamin, status perkawinan, agama, tanggal masuk, tanggal pengkajian, Alamat.
 
-   - 1) Bentuk fikir : bentuk pemikiran yang tidak sesuai dengan kenyataan yang ada atau tidak mengikuti 
+2. Keluhan utama
 
-90 
+Alasan klien masuk bisa dilihat dari rekam medik klien atau bisa didapatkan dari keluarga klien di rumah, apa yang menyebabkan pasien/keluarga datang ke RS/Puskesmas, apa yang sudah dilakukan keluarga untuk mengatasi masalah dan bagaimana hasilnya.
 
-logika secara umum. Klien yang mengalami halusinasi lebih sering was-was terhadap hal-hal yang dialaminya. 
+Keluhan berupa menyendiri, komunikasi tidak ada, tidak melakukan kegiatan sehari-hari,dll
 
-91 
+3. Faktor Predisposisi
 
-      - 2) Isi fikir. Pasien akan cenderung selalu merasa curiga terhadap suatu hal dan depersonalisasi yaitu perasaan yang aneh terhadap diri sendiri, orang lain, lingkungan sekitarnya. 
+Meliputi penjelasan apakah pasien pernah mengalami gangguan jiwa di masa lalu, pengobatan yang pernah dilakukan sebelumnya (biasanya berhasil, kurang berhasil dan tidak berhasil). Biasanya pasien pernah mengalami atau menyaksikan penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga dan tindakan kriminal. Biasanya ada anggota keluarga yang mengalami gangguan jiwa juga biasanya ada pengalaman klien yang tidak menyenangkan di masa lalu misalnya putus sekolah, PHK, perceraian, dll.
 
-   - h. Tingkat kesadaran. Pada klien halusinasi sering kali merasa bingung, apatis. 
+4. Kondisi Fisik
 
-8. Kebutuhan pulang 
+Fokus pada sistem dan fungsi organ. Pada
 
-Kemampuan klien memenuhi kebutuhan, tanyakan apakah klien mampu atau tidak memenuhi kebutuhannya sendiri seperti makan, perawatan diri, keamanan, kebersihan. 
+pemeriksaan fisik dilakukan pemeriksaan head to toe, tanda-tanda vital pengukuran tinggi badan, berat badan dan kaji lebih lanjut sistem dan fungsi organ serta jelaskan dengan kondisi yang sesuai dengan keluhan yang ada.
 
-9. Mekanisme koping 
+###### 5. Psikososial
 
-Pada klien halusinasi cenderung berperilaku maladaptif seperti mencederai diri sendiri dan orang lain di sekitarnya. Malas beraktifitas, perubahan suatu persepsi dengan berusaha untuk mengalihkan tanggung jawab kepada orang lain, mempercayai orang lain dan asyik dengan stimulus internal. 
+- a. Genogram
 
-###### **C. Pengkajian pada Klien dengan Waham** 
+Menjelaskan apakah ada anggota keluarga pasien yang lain mengalami gangguan jiwa, pola komunikasi terganggu, begitu pula dengan pengambilan keputusan dan pola asuh. Genogram dilihat dari tiga generasi sebelumnya.
 
-1. Identitas Klien 
+- b. Konsep diri
 
-Perawat yang merawat klien melakukan perkenalan dan kontrak dengan klien tentang nama klien, panggilan klien, nama perawat, tujuan, waktu pertemuan, topik pembicaraan. 
+   - 1) Citra tubuh
 
-2. Keluhan utama/alasan masuk 
+Penjelasan tentang pasien terhadap tubuhnya, bagian tubuh yang disukai dan tidak disukai. Klien menolak penjelasan perubahan tubuh, persepsi negatif terhadap tubuh sendiri atau bahkan tidak menerima perubahan tubuh yang telah terjadi.
 
-Tanyakan pada keluarga atau klien hal yang menyebabkan klien dan keluarga datang ke Rumah sakit, yang telah dilakukan keluarga untuk mengatasi masalah dan perkembangan yang dicapai. 
+- 2) Identitas diri
 
-3. Tanyakan pada klien/keluarga, apakah klien pernah mengalami gangguan jiwa pada masa lalu, pernah melakukan, mengalami, penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga 
+Penjelasan tentang status klien atau posisi klien sebelum dirawat. Keputusasaan klien sebagai laki-laki atau perempuan dan kepuasan klien terhadap status dan posisinya di sekolah, tempat kerja dan kelompok, misalnya sukar mengambil keputusan dan ketidakpastian memandang diri sendiri.
 
-92 
+- 3) Peran diri
 
-dan tindakan kriminal. Dapat dilakukan pengkajian pada keluarga faktor yang mungkin mengakibatkan terjadinya gangguan : 
+Penjelasan tentang peran atau tugas yang diemban dalam keluarga/kelompok masyarakat. Kemampuan klien dalam melaksanakan tugas atau peran tersebut biasanya mengalami krisis peran, misalnya adanya perubahan fungsi peran yang disebabkan oleh penyakit, proses menua atau bahkan kejadian lain seperti putus sekolah,dll.
 
-93 
+- 4) Ideal diri
 
-- a. **Psikologis** 
+Mengungkapkan harapan klien terhadap
 
-Keluarga, pengasuh dan lingkungan klien sangat mempengaruhi respon psikologis dari klien. 
+keadaan tubuh yang ideal, tugas atau peran dalam keluarga dan lingkungan masyarakat. Kaji apakah klien mengungkapkan keputusasaan karena penyakitnya atau mengungkapkan keinginan yang terlalu tinggi.
 
-- b. **Biologis** 
+###### 5) Harga diri
 
-Gangguan perkembangan dan fungsi otak atau SSP, pertumbuhan dan perkembangan individu pada prenatal, neonatus dan anak-anak. 
+Perasaan malu klien terhadap diri sendiri, rasa bersalah terhadap diri sendiri, gangguan hubungan sosial, merendahkan martabat, mencederai diri dan kurang percaya diri. Kaji apakah klien mempunyai gangguan atau hambatan dalam melakukan hubungan sosial dengan orang lain terdekat dalam kehidupan, kelompok yang diikuti dalam Masyarakat. Keyakinan klien terhadap Tuhan dan kegitan untuk ibadah.
 
-   - c. **Sosial budaya** Seperti kemiskinan, konflik sosial budaya (peperangan, kerusuhan, kerawanan), kehidupan yang terisolasi serta stress yang menumpuk. 
+6. Hubungan sosial
 
-4. Aspek fisik/biologis 
+Klien apatis, tidak mempunyai orang terdekat dan sering dicemooh oleh lingkungan sekitar.
 
-Mengukur dan mengobservasi tanda-tanda vital : TD, nadi, suhu, pernafasan. Ukur tinggi badan dan berat badan, kalau perlu kaji fungsi organ kalau ada keluhan. 
+7. Spiritual
 
-5. Aspek psikososial 
+Klien memiliki keyakinan tetapi jarang dalam melakukan ibadah sesuai dengan keyakinannya karena klien kurang menghiraukan manfaat spiritual dengan ibadah.
 
-   - a. Membuat genogram yang memuat paling sedikit tiga generasi yang dapat menggambarkan hubungan klien dan keluarga, masalah yang terkait dengan komunikasi, pengambilan keputusan dan pola asuh. 
+8. Status mental
 
-   - b. Konsep diri 
+   - a. Penampilan Penampilan klien tidak rapi, penggunaan pakaian tidak sesuai dan cara berpakaian klien tidak seperti biasanya. Kuku Panjang, rambut kusam dan pakaian tampak kotor.
 
-      - 1) Citra tubuh : mengenai persepsi klien terhadap tubuhnya, bagian yang disukai dan tidak disukai 
+   - b. Cara bicara
 
-      - 2) Identitas diri : status dan posisi klien sebelum dirawat, kepuasan klien terhadap status dan posisinya dan kepuasan klien sebagai laki-laki atau perempuan. 
+      - Cara bicara klien lambat, membisu daan tidak mampu memulai pembicaraan.
 
-      - 3) Peran : tugas yang diemban dalam keluarga/ kelompok dan masyarakat dan kemampuan klien dalam melaksanakan tugas tersebut. 
+   - c. Aktivitas motorik
 
-      - 4) Ideal diri : harapan terhadap tubuh, posisi, status, tugas, lingkungan dan penyakitnya. 
+Keadaan klien tampak lesu, tegang, gelisah dan sering menyendiri.
 
-      - 5) Harga diri : hubungan klien dengan orang lain, penilaian dan penghargaan orang lain terhadap 
+d. Alam perasaan Keadaan klien tampak seperti sedih, ketakutan, putus asa dan khawatir.
 
-94 
+- e. Afek
 
-dirinya, biasanya terjadi pengungkapan kekecewaan terhadap dirinya sebagai wujud harga diri rendah. 
+Afek pasien datar, tumpul, labil dan ambivalen
 
-95 
+- f. Interaksi dalam wawancara
 
-   - c. Hubungan sosial dengan orang lain yang terdekat dalam kehidupan, kelompok yang diikuti dalam masyarakat. 
+Pada saat melakukan wawancara klien tidak kooperatif, mudah tersinggung, kontak mata kurang dan selalu curiga.
 
-   - d. Spiritual, mengenai nilai dan keyakinan dan kegiatan ibadah. 
+   - g. Persepsi
 
-6. Status mental 
+      - Pada umumnya mengalami gangguan persepsi terutama halusinasi pendengaran, klien biasanya mengalami suara-suara mengancam sehingga klien cenderung menyendiri dan melamun.
 
-Nilai penampilan klien rapi atau tidak, amati pembicaraan klien, aktivitas motorik klien, alam perasaan klien (sedih, takut, khawatir), afek klien, interaksi selama wawancara, persepsi klien, proses pikir, isi pikir, tingkat kesadaran, memori, tingkat konsetrasi dan berhitung, kemampuan penilaian dan daya tilik diri. 
+   - h. Proses pikir
 
-7. Proses pikir 
+      - Klien mempunyai proses pikir sirkumstansial, tangensial dan kurangnya asosiasi.
 
-Proses pikir dalam berbicara jawaban klien kadang meloncat-loncat dari topik satu ke topik lainnya, masih ada hubungan yang tidak logis dan tidak sampai pada tujuan ( _flight of ideas_ ) kadang-kadang klien mengulang pembicaraan yang sama. 
+   - i. Kesadaran
 
-8. Isi pikir 
+      - Klien bingung dan sedasi melalui wawancara dan observasi.
 
-Contoh isi pikir klien saat wawancara : 
+   - j. Konsentrasi dan berhitung Pada saat dilakukan wawancara cenderung tidak mampu berkonsentrasi dan tidak mampu berhitung.
 
-Klien mengatakan bahwa dirinya banyak mobilnya karena dia orang kaya dan bos tambang nikel. 
+   - k. Kemampuan penilaian Klien mengalami gangguan kemampuan penilaian bermakna.
 
-9. Kebutuhan persiapan pulang 
+   - l. Daya tilik diri Klien mengingkari penyakit yang diderita dan menyalahkan hal-hal yang di luar dirinya..
 
-   - a. Kemampuan makan klien, klien mampu menyiapkan makan dan membersihkan alat makan. 
+9. Kebutuhan persiapan pulang
 
-   - b. Klien mampu BAB dan BAK, menggunakan dan menbersihkan WC serta membersihkan dan merapikan pakaian. 
+   - a. Makan : klien kurang makan dan tidak nafsu makan
 
-   - c. Klien mampu mandi, cara berpakaian, observasi kebersihan tubuh klien. 
+   - b. Mandi : klien tidak mau mandi, gosok gigi, tampak kusam dan tidak mampu menggunting kuku.
 
-   - d. Istirahat dan tidur klien, aktivitas di dalam dan di luar rumah. 
+   - c. Bab/Bak klien normal atau tidak ada gangguan
 
-   - e. Pantau penggunaan obat dan tanyakan reaksi yang 
+   - d. Berpakaian : klien tidak mau mengganti pakaian dan tidak memakai pakaian yang tidak serasi
 
-96 
+   - e. Istrahat : istrahat klien terganggu
 
-###### diraskan setelah minum obat. 
+   - f. Penggunaan obat : klien meminum obat tidak teratur
 
-10.Masalah psikososial dan lingkungan 
+   - g. Aktivitas dalam rumah : klien tidak mau beraktivitas di luar rumah karena selalu merasa ketakutan.
 
-Dari data keluarga atau klien mengenai masalah yang dimiliki klien 
+10. Mekanisme koping
 
-97 
+   - a. Adaptif
 
-###### **D. Pengkajian pada Klien dengan Isolasi Sosial** 
+Klien menyendiri, otonomi, mutualisme
 
-Klien yang mengalami isolasi sosial sukar berinteraksi dan susah berhubungan dengan orang lain. 
+dan interdependent
 
-Untuk itu, perawat harus mempunyai pengetahuan, sikap dan kesadaran yang tinggi agar dapat mengenal, menerima dan mengevaluasi perasaan sensitif sehingga dapat memakai dirinya secara terapeutik dalam merawat klien. 
+   - b. Malaadaptif Reaksi klien lambat, klien bekerja secara berlebihan, selalu menghindar dan menciderai diri sendiri.
 
-1. Identitas klien 
+   - c. Masalah psikososial dan lingkungan Klien mengalami masalah dalam berinteraksi dengan lingkungan, biasanya disebabkan oleh kurangnya dukungan dari kelompok, masalah dalam pendidikan, masalah dengan pekerjaan, masalah dengan ekonomi dan masalah dengan pelayanan kesehatan.
 
-Meliputi nama klien, umur, jenis kelamin, status perkawinan, agama, tanggal masuk, tanggal pengkajian, Alamat. 
+   - d. Pengetahuan Klien mengalami gangguan kognitif.
 
-2. Keluhan utama 
+- **E. Pengkajian pada Klien dengan Risiko Perilaku Kekerasan**
 
-Alasan klien masuk bisa dilihat dari rekam medik klien atau bisa didapatkan dari keluarga klien di rumah, apa yang menyebabkan pasien/keluarga datang ke RS/Puskesmas, apa yang sudah dilakukan keluarga untuk mengatasi masalah dan bagaimana hasilnya. 
+Perilaku kekerasan merupakan salah satu respon marah yang diekspresikan dengan melakukan ancaman atau mencederai orang lain dan merusak lingkungan atau disebut juga gaduh gelisah atau amuk merupakan respon kemarahan yang paling maladaptive yang ditandai dengan perasaan marah dan bermusuhan dan merupakan bentuk perilaku destruktif yang tidak dapat dikontrol. Etiologi perilaku kekerasan :
 
-Keluhan berupa menyendiri, komunikasi tidak ada, tidak melakukan kegiatan sehari-hari,dll 
+1. Faktor predisposisi
 
-3. Faktor Predisposisi 
+   - a. **Faktor genetik**
 
-Meliputi penjelasan apakah pasien pernah mengalami gangguan jiwa di masa lalu, pengobatan yang pernah dilakukan sebelumnya (biasanya berhasil, kurang berhasil dan tidak berhasil). Biasanya pasien pernah mengalami atau menyaksikan penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga dan tindakan kriminal. Biasanya ada anggota keluarga yang mengalami gangguan jiwa juga biasanya ada pengalaman klien yang tidak menyenangkan di masa lalu misalnya putus sekolah, PHK, perceraian, dll. 
+Adanya anggota keluarga yang mengalami gangguan jiwa, adanya faktor gen yang diturunkan melalui orang tua, menjadi potensi perilaku agresif. Dalam gen manusia terdapat dormant (potensi) agresif yang sedang tidur akan bangun jika terstimulasi oleh faktor eksternal.
 
-4. Kondisi Fisik 
+- b. **Faktor Psikologi**
 
-Fokus pada sistem dan fungsi organ. Pada 
+Hasil akumulasi dari frustasi yang dapat dipengaruhi oleh Riwayat tumbuh kembang seseorang, ketidakpuasan fase oral dan pemenuhan
 
-98 
+kebutuhan air susu yang tidak cukup atau pola asuh yang tidak mendukung serta lingkungan keluarga atau luar rumah yang merupakan model dan perilaku yang ditiru oleh
 
-pemeriksaan fisik dilakukan pemeriksaan head to toe, tanda-tanda vital pengukuran tinggi badan, berat badan dan kaji lebih lanjut sistem dan fungsi organ serta jelaskan dengan kondisi yang sesuai dengan keluhan yang ada. 
+anak anggota keluarga cenderung mengembangkan sikap agresif dan bermusuhan setelah dewasa sebagai kompensasi adanya ketidakpercayaan terhadap lingkungan.
 
-99 
+###### 2. Faktor presipitasi
 
-###### 5. Psikososial 
+Faktor presipitasi untuk berperilaku kekerasan pada setiap orang berbeda, dimana stressor dipengaruhi dari dalam maupun dari luar, seperti kehilangan pekerjaan, kehilangan orang yang dicintai, kehilangan bagian anggota tubuh, adanya penyakit yang berkepanjangan.
 
-- a. Genogram 
+Stressor dari lingkungan meliputi trauma fisik seperti penganiayaan, pemerkosaan, bullying, akibat media sosial.
 
-Menjelaskan apakah ada anggota keluarga pasien yang lain mengalami gangguan jiwa, pola komunikasi terganggu, begitu pula dengan pengambilan keputusan dan pola asuh. Genogram dilihat dari tiga generasi sebelumnya. 
+###### F. Pengkajian pada Perilaku Kekerasan
 
-- b. Konsep diri 
+1. Data Subjektif : berbicara kasar, adanya ancaman, ingin mencederai dan melukai diri sendiri atau orang lain.
 
-   - 1) Citra tubuh 
+2. Data Objektif : wajah memerah dan tegang,pandangan tajam mengatupkan rahang dengan kuat, mengepalkan tangan, bicara kasar dan suara tinggi, perilakunya mondar mandir, melempar atau memukulkan benda ke orang lain.
 
-Penjelasan tentang pasien terhadap tubuhnya, bagian tubuh yang disukai dan tidak disukai. Klien menolak penjelasan perubahan tubuh, persepsi negatif terhadap tubuh sendiri atau bahkan tidak menerima perubahan tubuh yang telah terjadi. 
+Perilaku yang berhubungan dengan agresi atau kekerasan :
 
-- 2) Identitas diri 
+###### 1. Agitasi motorik
 
-Penjelasan tentang status klien atau posisi klien sebelum dirawat. Keputusasaan klien sebagai laki-laki atau perempuan dan kepuasan klien terhadap status dan posisinya di sekolah, tempat kerja dan kelompok, misalnya sukar mengambil keputusan dan ketidakpastian memandang diri sendiri. 
+Perilaku yang bergerak cepat, tidak mampu duduk diam, memukul dengan tinju kuat, mengapit kuat, respirasi meningkat, membentuk aktivitas motorik secara tiba-tiba (katatonia).
 
-- 3) Peran diri 
+###### 2. Verbal
 
-Penjelasan tentang peran atau tugas yang diemban dalam keluarga/kelompok masyarakat. Kemampuan klien dalam melaksanakan tugas atau peran tersebut biasanya mengalami krisis peran, misalnya adanya perubahan fungsi peran yang disebabkan oleh penyakit, proses menua atau bahkan kejadian lain seperti putus sekolah,dll. 
+Perilaku yang mengancam pada objek yang tidak nyata, mengacau minta perhatian, bicara keras-keras, menunjukkan adanya delusi atau pikiran paranoid
 
-- 4) Ideal diri 
+###### 3. Afek
 
-Mengungkapkan harapan klien terhadap 
+Perilaku marah, menganggap permusuhan, kecemasan yang ekstrim, mudah terangsang, euphoria tidak sesuai, afek labil.
 
-100 
+###### 4. Tingkat Kesadaran
 
-keadaan tubuh yang ideal, tugas atau peran dalam keluarga dan lingkungan masyarakat. Kaji apakah klien mengungkapkan keputusasaan karena penyakitnya atau mengungkapkan keinginan yang terlalu tinggi. 
+Keadaan bingung, status mental berubah tibatiba, disorientasi, kerusakan memori, tidak mampu dialihkan.
 
-101 
+###### 5. Identifikasi Perilaku Kekerasan
 
-###### 5) Harga diri 
+Penilaian pada komponen gaduh gelisah, ketegangan, permusuhan, tidak kooperatif, dan pengendalian impuls menggunakan PANSS-EC ( _Potive And Negative Syndrome-Excited Component)_ untuk mengevaluasi pasien perilaku agresif atau agitasi dan menentukan pendekatan terapi pada pasien.
 
-Perasaan malu klien terhadap diri sendiri, rasa bersalah terhadap diri sendiri, gangguan hubungan sosial, merendahkan martabat, mencederai diri dan kurang percaya diri. Kaji apakah klien mempunyai gangguan atau hambatan dalam melakukan hubungan sosial dengan orang lain terdekat dalam kehidupan, kelompok yang diikuti dalam Masyarakat. Keyakinan klien terhadap Tuhan dan kegitan untuk ibadah. 
+Perilaku agitasi dan perilaku agresif (depresi) akibat gangguan psikiatri, sering ditemukan di instalasi gawat darurat. Perilaku tersebut muncul dalam bentuk peningkatan aktivitas motorik dan aktivitas emosional. Pada kondisi gawat darurat ada risiko untuk terjadinya cedera pada pasien dan petugas.
 
-6. Hubungan sosial 
+###### G. Pengkajian pada Klien dengan Harga Diri Rendah Kronik
 
-Klien apatis, tidak mempunyai orang terdekat dan sering dicemooh oleh lingkungan sekitar. 
+Harga diri rendah merupakan proses kelanjutan dari harga diri rendah situasional yang tidak terselesaikan atau dapat juga terjadi karena individu tidak pernah mendapat feed back dari lingkungan tentang perilaku klien sebelumnya bahkan kecenderungan lingkungan yang selalu memberikan respon negatif mendorong individu menjadi harga diri rendah.
 
-7. Spiritual 
+###### Pengkajian
 
-Klien memiliki keyakinan tetapi jarang dalam melakukan ibadah sesuai dengan keyakinannya karena klien kurang menghiraukan manfaat spiritual dengan ibadah. 
+1. Identitas pasien
 
-8. Status mental 
+   - Meliputi nama, umur, jenis kelamin, pendidikan, agama, pekerjaan, status marital, suku bangsa, alamat, nomor rekam medik.
 
-   - a. Penampilan Penampilan klien tidak rapi, penggunaan pakaian tidak sesuai dan cara berpakaian klien tidak seperti biasanya. Kuku Panjang, rambut kusam dan pakaian tampak kotor. 
+2. Keluhan utama
 
-   - b. Cara bicara 
+   - Biasanya pasien datang ke rumah sakit dengan alasan masuk pasien sering menyendiri, tidak berani menatap
 
-      - Cara bicara klien lambat, membisu daan tidak mampu memulai pembicaraan. 
+lawan bicara, sering menunduk dan nada suara rendah.
 
-   - c. Aktivitas motorik 
+3. Tipe keluarga Menjelaskan mengenai tipe keluarga beserta kendala mengenai jenis tipe keluarga atau masalah yang terjadi dengan jenis tipe keluarga tradisional dan non tradisional.
 
-Keadaan klien tampak lesu, tegang, gelisah dan sering menyendiri. 
+4. Status sosial dan ekonomi Status sosial ekonomi kelurga ditentukan oleh pendapatan baik dari kepala keluarga maupun anggota keluarga lainnya.
 
-d. Alam perasaan Keadaan klien tampak seperti sedih, ketakutan, putus asa dan khawatir. 
+5. Aktivitas dan rekreasi keluarga Rekreasi keluarga tidak hanya dilihat dari kapan sajja keluarga pergi bersama-sama untuk mengunjungi tempat rekreasi tertentu namun dengan menonton televisi juga merupakan aktivitas rekreasi.
 
-102 
+6. Data lingkungan
 
-- e. Afek 
+   - Meliputi karakteristik rumah, karakteristik tetangga dan komunitas RW, mobilitas geografis keluarga, perkumpulan keluarga dan interaksi dengan Masyarakat.
 
-Afek pasien datar, tumpul, labil dan ambivalen 
+7. Faktor predisposisi
 
-- f. Interaksi dalam wawancara 
+   - a. **Riwayat Gangguan Jiwa**
 
-Pada saat melakukan wawancara klien tidak kooperatif, mudah tersinggung, kontak mata kurang dan selalu curiga. 
+      - Biasanya pasien dengan harga diri rendah memiliki Riwayat gangguan jiwa dan pernah dirawat sebelumnya.
 
-103 
+   - b. **Pengobatan**
 
-   - g. Persepsi 
+      - Biasanya pasien pernah memiliki riwayat gangguan jiwa sebelumnya namun pengobatan klien belum berhasil.
 
-      - Pada umumnya mengalami gangguan persepsi terutama halusinasi pendengaran, klien biasanya mengalami suara-suara mengancam sehingga klien cenderung menyendiri dan melamun. 
+   - c. **Aniaya**
 
-   - h. Proses pikir 
+      - Biasanya pasien pernah melakukan, mengalami, menyaksikan penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga dan tindakan kriminal.
 
-      - Klien mempunyai proses pikir sirkumstansial, tangensial dan kurangnya asosiasi. 
+   - d. **Anggota keluarga yang mengalami gangguan jiwa**
 
-   - i. Kesadaran 
+Biasanya ada keluarga yang mengalami gangguan jiwa yang sama dengan pasien.
 
-      - Klien bingung dan sedasi melalui wawancara dan observasi. 
+- e. **Pengalaman masa lalu yang kurang**
 
-   - j. Konsentrasi dan berhitung Pada saat dilakukan wawancara cenderung tidak mampu berkonsentrasi dan tidak mampu berhitung. 
+**menyenangkan** Seperti kehilangan orang yang dicintai, kehilangan pekerjaan serta tidak tercapainya ideal diri merupakan stressor psikologik bagi klien yang dapat menyebabkan gangguan jiwa.
 
-   - k. Kemampuan penilaian Klien mengalami gangguan kemampuan penilaian bermakna. 
+8. Pengkajian fisik
 
-   - l. Daya tilik diri Klien mengingkari penyakit yang diderita dan menyalahkan hal-hal yang di luar dirinya.. 
+   - Pada tanda-tanda vital biasanya tekanan darah dan nadi pasien meningkat.
 
-9. Kebutuhan persiapan pulang 
+9. Pengkajian psikososial
 
-   - a. Makan : klien kurang makan dan tidak nafsu makan 
+   - a. **Genogram**
 
-   - b. Mandi : klien tidak mau mandi, gosok gigi, tampak kusam dan tidak mampu menggunting kuku. 
+      - Biasanya menggambarkan garis keturunan keluarga pasien, apakah ada keluarga pasien yang mengalami gangguan jiwa seperti yang dialami pasien.
 
-   - c. Bab/Bak klien normal atau tidak ada gangguan 
+   - b. **Konsep diri**
 
-   - d. Berpakaian : klien tidak mau mengganti pakaian dan tidak memakai pakaian yang tidak serasi 
+      - 1) Gambaran diri : biasanya pasien akan mengatakan tidak ada keluha apapun.
 
-   - e. Istrahat : istrahat klien terganggu 
+      - 2) Identitas diri : biasanya pasien merasa tidak berdaya dan rendah diri sehingga tidak mempunyai status yang dibanggakan atau diharapkan di keluarga maupun di masyarakat.
 
-   - f. Penggunaan obat : klien meminum obat tidak teratur 
+      - 3) Peran : pasien mengalami penurunan produktifitas, ketegangan peran dan merasa tidak mampu dalam melaksanakan tugas.
 
-   - g. Aktivitas dalam rumah : klien tidak mau beraktivitas di luar rumah karena selalu merasa ketakutan. 
+      - 4) Ideal diri : biasanya pasien diperlakukan dengan baik oleh keluarga maupun masyarakat sehingga pasien merasa dapat menjalankan perannya di keluarga maupun di masyarakat.
 
-10. Mekanisme koping 
+      - 5) Harga diri : selalu mengungkapkan hal negatif tentang dirinya dan orang lain, perasaan tidak mampu, pandangan hidup yang pesimis serta penolakan terhadap kemampuan diri.
 
-   - a. Adaptif 
+   - c. **Hubungan Sosial**
 
-Klien menyendiri, otonomi, mutualisme 
+      - 1) Pasien tidak mempunyai orang yang berarti untuk mengadu atau meminta dukungan.
 
-104 
+      - 2) Pasien merasa berada di lingkungan yang mengancam
 
-dan interdependent 
+      - 3) Keluarga kurang memberikan penghargaan kepada klien.
 
-105 
+###### DAFTAR PUSTAKA
 
-   - b. Malaadaptif Reaksi klien lambat, klien bekerja secara berlebihan, selalu menghindar dan menciderai diri sendiri. 
+- Anjaswarni, T. (2016). _Komunikasi dalam Keperawatan._ Jakarta : Pusdik SDM Kesehatan.
 
-   - c. Masalah psikososial dan lingkungan Klien mengalami masalah dalam berinteraksi dengan lingkungan, biasanya disebabkan oleh kurangnya dukungan dari kelompok, masalah dalam pendidikan, masalah dengan pekerjaan, masalah dengan ekonomi dan masalah dengan pelayanan kesehatan. 
+Damaiyanti,M.,& Iskandar (2012). _Asuhan Keperawatan Jiwa._
 
-   - d. Pengetahuan Klien mengalami gangguan kognitif. 
+Bandung : PT Refika Aditama
 
-- **E. Pengkajian pada Klien dengan Risiko Perilaku Kekerasan** 
+- Fitria (2019). _Buku Ajar Keperawatan Jiwa (Advance mental Health Nursing._ Bandung : Refika Aditama
 
-Perilaku kekerasan merupakan salah satu respon marah yang diekspresikan dengan melakukan ancaman atau mencederai orang lain dan merusak lingkungan atau disebut juga gaduh gelisah atau amuk merupakan respon kemarahan yang paling maladaptive yang ditandai dengan perasaan marah dan bermusuhan dan merupakan bentuk perilaku destruktif yang tidak dapat dikontrol. Etiologi perilaku kekerasan : 
+- Sutejo (2019). _Keperawatan Jiwa._ Yogyakarta : Pustaka Baru
 
-1. Faktor predisposisi 
+Stuart, G (2016). _Prinsip dan Praktik Keperawatan Kesehatan Jiwa._
 
-   - a. **Faktor genetik** 
+Singapura : Elsevier
 
-Adanya anggota keluarga yang mengalami gangguan jiwa, adanya faktor gen yang diturunkan melalui orang tua, menjadi potensi perilaku agresif. Dalam gen manusia terdapat dormant (potensi) agresif yang sedang tidur akan bangun jika terstimulasi oleh faktor eksternal. 
+## BAB
 
-- b. **Faktor Psikologi** 
+# KOMUNIKASI TERAPEUTIK DALAM KEPERAWATAN JIWA 4
 
-Hasil akumulasi dari frustasi yang dapat dipengaruhi oleh Riwayat tumbuh kembang seseorang, ketidakpuasan fase oral dan pemenuhan 
+###### Sulaiman, S.Ag., SST., M.A
 
-106 
+###### A. Pendahuluan
 
-kebutuhan air susu yang tidak cukup atau pola asuh yang tidak mendukung serta lingkungan keluarga atau luar rumah yang merupakan model dan perilaku yang ditiru oleh 
+Dalam kehidupan manusia sehari-hari, seluruh aspek hidup manusia tidak terlepas dari komunikasi. Komunikasi merupakan bagian terpenting dalam kehidupan manusia sejak lahir sampai dengan berakhirnya kehidupan dan komunikasi terus dijalankan. Sukses atau gagalnya suatu komunikasi baik antara individu maupun kelompok dipengaruhi oleh berbagai faktor. Sering ditemukan individu yang tidak dapat berkomunikasi dengan baik karena ada hambatanhambatan di dalam komunikasi.
 
-107 
+Komunikasi adalah suatu proses pengiriman pesan atau informasi antara dua orang atau lebih yang mana terkandung maksud dan tujuan yang jelas agar mudah dipahami. Komunikasi merupakan kunci utama yang memiliki peranan penting dalm melaksanakan proses keperawatan. Terlaksananya komunikasi antara perawat dan pasien di dalam asuhan keperawatan lebih dikenal dengan komunikasi terapeutik. Komunikasi terapeutik merupakan suatu proses komunikasi dalam memberikan hubungan terapeutik perawat dan pasien dengan maksud
 
-anak anggota keluarga cenderung mengembangkan sikap agresif dan bermusuhan setelah dewasa sebagai kompensasi adanya ketidakpercayaan terhadap lingkungan. 
+dapat menyembuhkan pasien atau menjadi terapi bagi pasien. Komunikasi terapeutik berpusat pada pengalaman bersama antara perawat dengan pasien agar dapat menyelesaikan masalah yang dihadapi pasien dengan harapan dapat mempengaruhi perilaku pasien kearah yang lebih baik.
 
-###### 2. Faktor presipitasi 
+Karena komunikasi sangatlah berperan dalam dalam menentukan sukses atau tidaknya suatu proses keperawatan. Proses keperawatan yang dilakukan tidaklah mudah. Dalam hal ini pelaksanaan proses keperawatan dengan gangguan jiwa benar-benar komunikasi terapeutik sebagai instrument bagi perawat di dalam menjalankan tugasnya.
 
-Faktor presipitasi untuk berperilaku kekerasan pada setiap orang berbeda, dimana stressor dipengaruhi dari dalam maupun dari luar, seperti kehilangan pekerjaan, kehilangan orang yang dicintai, kehilangan bagian anggota tubuh, adanya penyakit yang berkepanjangan. 
+###### B. Pengertian Komunikasi Terapeutik
 
-Stressor dari lingkungan meliputi trauma fisik seperti penganiayaan, pemerkosaan, bullying, akibat media sosial. 
+Komunikasi terapeutik merupakan suatu komunikasi yang dirancang atau direncakan secara sadar dan memiliki tujuan serta kegiatan mengarah pada kesembuhan pasien. oleh karena itu, perawat sangat dibutuhkan pengetahuan yang memadai dalam meningkatkan kompetensi mengenai komunikasi terapeutik yang mengutamakan kesembuhan pasiennya secara terpenuhi. berdasarkan pengertian komunikasi terapeutik menurut northouse dalam suryani (2005) merupakan kemampuan seorang perawat yang bertujuan untuk membantu pasien dalam penyesuaian saat stress, mengatasi gangguan mental (psikis), dan belajar berhubungan dengan orang lain.
 
-###### **F. Pengkajian pada Perilaku Kekerasan** 
+Hubungan terapeutik berdasarkan pengalaman dari Stuart dan Laraia dalam Suryani (2005) menjelaskan bahwa hubungan perawat dan pasien pada dasaranya merupakan hubungan interpersonal yang saling memperoleh keuntungan bahkan perawat dan pasien mendapatkan pengalaman belajar dalam rangka memperbaiki pengalaman emosional dari pasien. Dalam hubungan terapeutik juga merupakan hubungan yang memiliki sifat kerja sama dengan ditandai adanya pertukaran perilaku, perasaan, pikiran serta pengalaman ketika penyembuhan atau pemulihan pasien. Komunikasi terapeutik merupakan komunikasi profesional bagi
 
-1. Data Subjektif : berbicara kasar, adanya ancaman, ingin mencederai dan melukai diri sendiri atau orang lain. 
+perawat (Indrawati, 2003). Komunikasi terapeutik termasuk komunikasi interpersonal dengan titik saling memberikan pengertian antar perawat dengan pasien. Persoalan mendasar dan komunikasi ini adalah adanya saling membutuhkan antara perawat dan pasien, sehingga dapat dikategorikan ke dalam komunikasi pribadi di
 
-2. Data Objektif : wajah memerah dan tegang,pandangan tajam mengatupkan rahang dengan kuat, mengepalkan tangan, bicara kasar dan suara tinggi, perilakunya mondar mandir, melempar atau memukulkan benda ke orang lain. 
+antara perawat dan pasien, perawat membantu dan pasien menerima bantuan (Indrawati dan Tatik 2003).
 
-Perilaku yang berhubungan dengan agresi atau kekerasan : 
+###### C. Tujuan Komunikasi Terapeutik
 
-###### **1. Agitasi motorik** 
+Dalam komunikasi terapeutik memiliki beberapa tujuan untuk meningkatkan diri pasien ke arah yang lebih positif. Berdasarkan (Sumakul dkk 2019) menjelaskan tujuan komunikasi terapeutik ialah terjadi perubahan diri dari pasien dengan membentuk kesadaran diri dan penerimaan diri serta penghormatan diri yang membuat pasien dijauhkan dari segala penyakit, seperti stress dan depresi terhadap resiko penyakit kronis yang diderita. Pasien belajar dalam hal menerima dan diterima orang lain, maka pasien harus mampu membina hubungan interpersonal yang tidak superficial dan saling bergantung. Pasien memiliki kemampuan dalam meningkatkan fungsi untuk mencapai tujuan yang efisien sesuai dengan kemampuannya. Meningkatnya karakter diri pasien yang biasanya mengalami identitas diri.
 
-Perilaku yang bergerak cepat, tidak mampu duduk diam, memukul dengan tinju kuat, mengapit kuat, respirasi meningkat, membentuk aktivitas motorik secara tiba-tiba (katatonia). 
+Menurut Risal dkk dalam Wahyuni, L dkk (2024) Tujuan komunikasi terapeutik pada klien dengan gangguan jiwa dapat diuraikan sebagai berikut :
 
-###### **2. Verbal** 
+1. Mengidentifikasi kebutuhan klien terkait dengan masalah kesehatan yang dihadapi
 
-Perilaku yang mengancam pada objek yang tidak nyata, mengacau minta perhatian, bicara keras-keras, menunjukkan adanya delusi atau pikiran paranoid 
+2. Membina hubungan terapeutik antara perawat dan klien.
 
-108 
+3. Membantu mengatasi masalah keperawatan klien
 
-###### **3. Afek** 
+4. Membantu perawat dalam proses melaksanakan intervensi/strategi pelaksanaan yang harus dilakukan kepada klien dengan gangguan jiwa.
 
-Perilaku marah, menganggap permusuhan, kecemasan yang ekstrim, mudah terangsang, euphoria tidak sesuai, afek labil. 
+5. Mencapai tingkat terapeutik yang diharapkan sesuai kriteria hasil
 
-109 
+Stuart Sundeen menyatakan bahwa tujuan hubungan terapeutik adalah pertumbuhan klien dalam Agustina dan Isti (2022) adalah :
 
-###### **4. Tingkat Kesadaran** 
+1. Rasa kesadaran diri, penerimaan, dan rasa hormatyang lebih besar dan meningkatkan integritas diri
 
-Keadaan bingung, status mental berubah tibatiba, disorientasi, kerusakan memori, tidak mampu dialihkan. 
+2. Kapasitas untuk menciptakan ikatan interpersonal yang erat dan saling bergantung serta kemampuan untuk mencintai dan dicintai.
 
-###### **5. Identifikasi Perilaku Kekerasan** 
+3. Peningkatan fungsionalitas dan kapasitas untuk memenuhi permintaan dan mencapai tujuan pribadi yang masuk akal.
 
-Penilaian pada komponen gaduh gelisah, ketegangan, permusuhan, tidak kooperatif, dan pengendalian impuls menggunakan PANSS-EC ( _Potive And Negative Syndrome-Excited Component)_ untuk mengevaluasi pasien perilaku agresif atau agitasi dan menentukan pendekatan terapi pada pasien. 
+4. Membantu klien dalam memahami emosi dan pikiran mereka dan, jika mereka merasa perlu, memberdayakan mereka untuk mengambil tindakan yang tepat untuk mengubah keadaan saat ini.
 
-Perilaku agitasi dan perilaku agresif (depresi) akibat gangguan psikiatri, sering ditemukan di instalasi gawat darurat. Perilaku tersebut muncul dalam bentuk peningkatan aktivitas motorik dan aktivitas emosional. Pada kondisi gawat darurat ada risiko untuk terjadinya cedera pada pasien dan petugas. 
+5. Menghilangkan ketidakpastian, memfasilitasi pengambilan keputusan yang dapat ditindaklanjuti, dan menjaga kekuatan ego.
 
-###### **G. Pengkajian pada Klien dengan Harga Diri Rendah Kronik** 
+6. Memberikan dampak pada diri sendiri, orang lain, dan fisik sekitar
 
-Harga diri rendah merupakan proses kelanjutan dari harga diri rendah situasional yang tidak terselesaikan atau dapat juga terjadi karena individu tidak pernah mendapat feed back dari lingkungan tentang perilaku klien sebelumnya bahkan kecenderungan lingkungan yang selalu memberikan respon negatif mendorong individu menjadi harga diri rendah. 
+Manfaat lain komunikasi terapeutik bagi perawat menurut Vinitha (2022) adalah mampu menumbuhkan penampilan profesional dengan kemampuan untuk:
 
-###### **Pengkajian** 
+1. Tampil percaya diri, penuh kasih sayang, dan berkomitmen
 
-1. Identitas pasien 
+2. Postur tubuh yang baik dan kontak mata
 
-   - Meliputi nama, umur, jenis kelamin, pendidikan, agama, pekerjaan, status marital, suku bangsa, alamat, nomor rekam medik. 
+3. Kepribadian yang menyenangkan
 
-2. Keluhan utama 
+4. Kemampuan berpikir kritis
 
-   - Biasanya pasien datang ke rumah sakit dengan alasan masuk pasien sering menyendiri, tidak berani menatap 
+5. Mendengarkan dengan sabar
 
-110 
+6. Menggunakan bahasa yang tepat dan ringkas
 
-lawan bicara, sering menunduk dan nada suara rendah. 
+7. Kemampuan focus sepenuhnya pada klien dan mempertahankan rasa tanggung jawab terhadap aspek kemanusiaan dan menganggap memandang klien secara holistik.
 
-111 
+###### D. Prinsip-Prinsip Komunikasi Terapeutik
 
-3. Tipe keluarga Menjelaskan mengenai tipe keluarga beserta kendala mengenai jenis tipe keluarga atau masalah yang terjadi dengan jenis tipe keluarga tradisional dan non tradisional. 
+Berdasarkan Carl Rogers dalam Sarfika (2018) ada beberapa prinsip dalam komunikasi terapeutik diantaranya sebagai berikut :
 
-4. Status sosial dan ekonomi Status sosial ekonomi kelurga ditentukan oleh pendapatan baik dari kepala keluarga maupun anggota keluarga lainnya. 
+1. Seorang perawat wajib mengenal dirinya sendiri, dalam
 
-5. Aktivitas dan rekreasi keluarga Rekreasi keluarga tidak hanya dilihat dari kapan sajja keluarga pergi bersama-sama untuk mengunjungi tempat rekreasi tertentu namun dengan menonton televisi juga merupakan aktivitas rekreasi. 
+arti harus mampu menafsirkan nilai-nilai diyakini.
 
-6. Data lingkungan 
+2. Komunikasi yang ditandai wajib memiliki sikap saling menerima, percaya, dan saling menghargai.
 
-   - Meliputi karakteristik rumah, karakteristik tetangga dan komunitas RW, mobilitas geografis keluarga, perkumpulan keluarga dan interaksi dengan Masyarakat. 
+3. Seorang perawat perlu mengingat pentingnya kebutuhan pasien baik itu secara fisik maupun mental.
 
-7. Faktor predisposisi 
+4. Seorang perawat tentunya memperhatikan kondisi yang membuat pasien terus berkembang tanpa adanya rasa takut
 
-   - a. **Riwayat Gangguan Jiwa** 
+5. Seorang perawat fokus memperhatikan kondisi yang memungkinkan pasien memiliki keinginan untuk mengubah sikap dan tingkah lakunya, maka dari itu mampu dalam memecahkan permasalahan yang ada.
 
-      - Biasanya pasien dengan harga diri rendah memiliki Riwayat gangguan jiwa dan pernah dirawat sebelumnya. 
+6. Seorang perawat harus bisa mengawasi perasaan emosional seperti perasaan sedih, marah, gembira maupun kekcewaan
 
-   - b. **Pengobatan** 
+7. Seorang perawat dapat memastikan batasan waktu yang setara serta mampu menjaga konsistensinya.
 
-      - Biasanya pasien pernah memiliki riwayat gangguan jiwa sebelumnya namun pengobatan klien belum berhasil. 
+8. Seorang perawat diharapkan mampu menguasai arti empati yang disertai dengan tindakan terapeutik, dan mampu menguasai arti simpati yang bukan disertai dengan tindakan terapeutik.
 
-   - c. **Aniaya** 
+9. Seorang perawat harus bisa mengerti atas ke Jujuran dan komunikasi terbuka karena pada dasarnya merupakan suatu hubungan terapeutik.
 
-      - Biasanya pasien pernah melakukan, mengalami, menyaksikan penganiayaan fisik, seksual, penolakan dari lingkungan, kekerasan dalam keluarga dan tindakan kriminal. 
+- 10.Seorang perawat diharapkan mampu menjadi teladan _(role model)_ supya meyakinkan kepada orang lain mengenai perilaku yang sehat.
 
-   - d. **Anggota keluarga yang mengalami gangguan jiwa** 
+- 11.Seorang perawat harus bisa mengutarakan perasaan dan sikap yang jelas.
 
-112 
+- 12.Seorang perawat harus memiliki sifat menolong dan membantu pasien ketika terjadinya permasalahan secara ikhlas atau tanpa imbalan.
 
-Biasanya ada keluarga yang mengalami gangguan jiwa yang sama dengan pasien. 
+- 13.Seorang perawat mampu menentukan prinsip kesejahteraan manusia.
 
-- e. **Pengalaman masa lalu yang kurang** 
+- 14.Seorang perawat dapat bertanggung jawab terhadap sikap dan tindakan yang dilakukan.
 
-**menyenangkan** Seperti kehilangan orang yang dicintai, kehilangan pekerjaan serta tidak tercapainya ideal diri merupakan stressor psikologik bagi klien yang dapat menyebabkan gangguan jiwa. 
+###### E. Tahapan Komunikasi Terapeutik
 
-113 
+Tahapan-tahapan komunikasi terapeutik menurut Stuart dan Sundeen (2017) adalah sebagai berikut:
 
-8. Pengkajian fisik 
+###### 1. Tahap persiapan/pra-interaksi
 
-   - Pada tanda-tanda vital biasanya tekanan darah dan nadi pasien meningkat. 
+Pada tahap pra interaksi, perawat sebagai komunikator yang melaksanakan komunikasi terapeutik dengan mempersiapkan dirinya untuk bertemu dengan pasien. Sebelum bertemu pasien, perawat haruslah mengetahui beberapa informasi mengenai pasien, baik berupa nama, umur, jenis kelamin, keluhan penyakit dan sebagainya.
 
-9. Pengkajian psikososial 
+Apabila perawat telah dapat mempersiapkan diri dengan baik sebelum bertemu dengan pasien, maka ia akan bisa menyesuaikan cara yang paling tepat dalam menyampaikan komunikasi terapeutik kepada pasien, sehingga pasien dapat dengan nyaman berkonsultasi dengan perawat.
 
-   - a. **Genogram** 
+###### 2. Tahap perkenalan/orientasi
 
-      - Biasanya menggambarkan garis keturunan keluarga pasien, apakah ada keluarga pasien yang mengalami gangguan jiwa seperti yang dialami pasien. 
+Tahap perkenalan dilaksanakan setiap pertemuan dengan pasien. Tujuan dalam tahap ini adalah memvalidasi keakuratan data dan rencana yang telah dibuat sesuai dengan keadaan pasien saat ini serta mengevaluasi hasil tindakan yang telah lalu. Tahap perkenalan adalah ketika perawat bertemu dengan pasien. Persiapan yang dilakukan perawat pada tahap pra-interaksi diaplikasikan pada tahap ini dengan baik karena tahapan ini. Sangat penting bagi perawat untuk melaksanakan tahapan ini dengan baik karena tahapan ini merupakan dasar bagi hubungan terapeutik antara perawat dan pasien
 
-   - b. **Konsep diri** 
+###### 3. Tahap kerja
 
-      - 1) Gambaran diri : biasanya pasien akan mengatakan tidak ada keluha apapun. 
+Tahap kerja merupakan inti dari keseluruhan proses komunikasi terapeutik. Tahap kerja merupakan tahap yang terpanjang dalam komunikasi terapeutik
 
-      - 2) Identitas diri : biasanya pasien merasa tidak berdaya dan rendah diri sehingga tidak mempunyai status yang dibanggakan atau diharapkan di keluarga maupun di masyarakat. 
+karena di dalamnya perawat dituntut untuk membantu dan mendukung pasien untuk menyampaikan perasaan dan pikirannya, kemudian menganalisis respons ataupun pesan komunikasi verbal dan
 
-      - 3) Peran : pasien mengalami penurunan produktifitas, ketegangan peran dan merasa tidak mampu dalam melaksanakan tugas. 
+nonverbal yang disampaikan oleh pasien. Dalam tahap ini pula perawat mendengarkan secara aktif dan dengan penuh perhatian sehingga mampu membantu pasien untuk mendefinisikan masalah yang sedang dihadapi oleh pasien, mencari penyelesaian masalah dan mengevaluasinya.
 
-      - 4) Ideal diri : biasanya pasien diperlakukan dengan baik oleh keluarga maupun masyarakat sehingga pasien merasa dapat menjalankan perannya di keluarga maupun di masyarakat. 
+###### 4. Tahap Terminasi
 
-      - 5) Harga diri : selalu mengungkapkan hal negatif tentang dirinya dan orang lain, perasaan tidak mampu, pandangan hidup yang pesimis serta penolakan terhadap kemampuan diri. 
+Tahap terminasi merupakan akhir dari pertemuan perawat dan pasien. Tahap terminasi dibagi dua, yaitu terminasi sementara dan terminasi akhir. Terminasi sementara adalah akhir dari tiap pertemuan perawat dan pasien, setelah hal ini dilakukan perawat dan pasien masih akan bertemu kembali pada waktu yang berbeda sesuai kontrak waktu yang telah disepakati bersama. Sedangkan terminasi akhir dilakukan oleh perawat setelah menyelesaikan seluruh proses keperawatan.
 
-   - c. **Hubungan Sosial** 
+###### F. Hambatan-Hambatan dalam Komunikasi Terapeutik
 
-      - 1) Pasien tidak mempunyai orang yang berarti untuk mengadu atau meminta dukungan. 
+Berbagai hambatan dalam komunikasi terapeutik dapat mempersulit perawat dan pasien dalam membina hubungan terapeutik. Berikut ini adalah hambatan dalam komunikasi terapeutik menurut Berman dkk dalam Wahyuni L (2024) :
 
-      - 2) Pasien merasa berada di lingkungan yang mengancam 
+1. Stereotip
 
-      - 3) Keluarga kurang memberikan penghargaan kepada klien. 
+Perawat menilai pasien dan cepat menyimpulkan pasien berdasarkan karakteristik yang ada pada kebanyakan orang, seperti ras, jenis kelamin, suku bangsa dan karakteristik lainnya yang melekat pada individu. Respons ini mengkategorikan dan menghilangkan keunikan klien sebagai makhluk individu.
 
-114 
+2. Pengungkapan persetujuan dan ketidaksetujuan
 
-###### **DAFTAR PUSTAKA** 
+   - Perawat yang mengungkapkan setuju dan tidak
 
-- Anjaswarni, T. (2016). _Komunikasi dalam Keperawatan._ Jakarta : Pusdik SDM Kesehatan. 
+setuju menyiratkan bahwa pasien dinilai benar atau salah. Hal ini akan menghambat klien untuk mempertimbangkan pendapatnya sendiri dan memungkinkan pasien merasa perlu membela diri
 
-Damaiyanti,M.,&  Iskandar  (2012). _Asuhan  Keperawatan Jiwa._ 
+###### 3. Bersikap Defensif
 
-Bandung : PT Refika Aditama 
+Perawat berupaya melindungi individu atau layanan kesehatan dari komentar negatif untuk menyembunyikan kelemahan individu atau layanan kesehatan. Hal ini menghalangi pasien untuk mengungkapkan kekhawatiran yang seharusnya dengan sengaja melalui komunikasi verbal dan nonverbal agar terciptanya hubungan saling percaya sehingga mempercepat tercapainya tujuan perawatan dan proses penyembuhan. Tujuan dari komunikasi terapeutik adalah adalah mengidentifikasi kebutuhan pasien, mengembangkan hubungan terapeutik perawat pasien, membantu pasien mengatasi masalah pada pasien, membantu perawat melaksanakan intervensi, dan mencapai tingkat terapeutik sesuai tujuan.
 
-- Fitria (2019). _Buku Ajar Keperawatan Jiwa (Advance mental Health Nursing._ Bandung : Refika Aditama 
+###### G. Sikap Komunikasi Terapeutik
 
-- Sutejo (2019). _Keperawatan Jiwa._ Yogyakarta : Pustaka Baru 
+Merupakan sikap/cara menghadirkan diri secara fisik, ada beberapa sikap menghadirkan diri secara fisik menurut Herbert (1982) dalam Agustina and Isti, (2022) adalah:
 
-Stuart, G (2016). _Prinsip dan Praktik Keperawatan Kesehatan Jiwa._ 
+1. Sikap berhadapan yang menunjukkan bahwa perawat siap untuk klien.
 
-Singapura : Elsevier 
+2. Sikap perawat dalam menjaga kontak mata menunjukkan bahwa dia mendengarkan klien, memberikan perhatian kepada klien, menghormati klien, dan ingin berbicara dengan klien.
 
-115 
+3. Perawat merespons klien dan memberikan perhatian kepada mereka, menunjukkan keinginan membantu mereka. Membungkuk ke arah klien menyampaikan keinginan ini.
 
-## **BAB** 
+4. Mempertahankan sikap terbuka, menunjukkan kesediaan untuk berkomunikasi, seperti yang ditunjukkan dengan tidak melipat tangan atau kaki dan
 
-# **KOMUNIKASI TERAPEUTIK DALAM KEPERAWATAN JIWA 4** 
+menjaga tangan tetap di samping atau dalam posisi terbuka lainnya.
 
-###### **Sulaiman, S.Ag., SST., M.A** 
+5. Nadanya tetap santai untuk menumbuhkan suasana nyaman, melindungi privasi klien, dan membuat mereka merasa cukup nyaman untuk berbicara. Isyarat nonverbal juga dapat digunakan untuk mengenali sikap terapeutik. Ada lima
 
-###### **A. Pendahuluan** 
+(lima) bentuk komunikasi nonverbal menurut Stuart dan Sundeen (1999) dalam Agustina dan Isti (2022). Ini adalah:
 
-Dalam kehidupan manusia sehari-hari, seluruh aspek hidup manusia tidak terlepas dari komunikasi. Komunikasi merupakan bagian terpenting dalam kehidupan manusia sejak lahir sampai dengan berakhirnya kehidupan dan komunikasi terus dijalankan. Sukses atau gagalnya suatu komunikasi baik antara individu maupun kelompok dipengaruhi oleh berbagai faktor. Sering ditemukan individu yang tidak dapat berkomunikasi dengan baik karena ada hambatanhambatan di dalam komunikasi. 
+- a. Isyarat vokal, atau isyarat paralinguistik termasuk tekanan suara, kualitas suara, tawa, ritme, dan kecepatan bicara.
 
-Komunikasi adalah suatu proses pengiriman pesan atau informasi antara dua orang atau lebih yang mana terkandung maksud dan tujuan yang jelas agar mudah dipahami. Komunikasi merupakan kunci utama yang memiliki peranan penting dalm melaksanakan proses keperawatan. Terlaksananya komunikasi antara perawat dan pasien di dalam asuhan keperawatan lebih dikenal dengan komunikasi terapeutik. Komunikasi terapeutik merupakan suatu proses komunikasi dalam memberikan hubungan terapeutik perawat dan pasien dengan maksud 
+- b. Isyarat tindakan, yang mencakup semua gerakan tubuh, termasuk postur dan ekspresi wajah.
 
-116 
+- c. Isyarat objek, yaitu benda seperti pakaian dan barang pribadi lainnya yang mungkin digunakan seseorang secara sengaja atau tidak sengaja.
 
-dapat menyembuhkan pasien atau menjadi terapi bagi pasien. Komunikasi terapeutik berpusat pada pengalaman bersama antara perawat dengan pasien agar dapat menyelesaikan masalah yang dihadapi pasien dengan harapan dapat mempengaruhi perilaku pasien kearah yang lebih baik. 
+- d. Menurut standar sosial budaya masing-masing, ruang menyampaikan informasi tentang seberapa dekat sepasang orang satu sama lain.
 
-117 
+- e. Sentuhan, yaitu interaksi fisik antara dua individu dan, bergantung pada jenis hubungan, konteks budaya, ekspektasi, jenis kelamin, usia, dan latar belakang, merupakan komunikasi non-verbal yang paling intim.
 
-Karena komunikasi sangatlah berperan dalam dalam menentukan sukses atau tidaknya suatu proses keperawatan. Proses keperawatan yang dilakukan tidaklah mudah. Dalam hal ini pelaksanaan proses keperawatan dengan gangguan jiwa benar-benar komunikasi terapeutik sebagai instrument bagi perawat di dalam menjalankan tugasnya. 
+###### H. Teknik Komunikasi Terapeutik
 
-###### **B. Pengertian Komunikasi Terapeutik** 
+Teknik **/** strategi berbeda digunakan oleh perawat untuk membangun hubungan baik dengan pasien. Pemilihan metode ini terutama bergantung pada tujuan hubungan dan kapasitas pasien untuk komunikasi verbal. Untuk memilih strategi yang tepat yang akan meningkatkan komunikasi dan memperkuat ikatan perawat-pasien, perawat harus mahir dalam setiap strategi tersebut (Sherko, Eugjen and Erinda, 2013). Beberapa teknik komunikasi terapeutik (Agustina and Isti, 2022; George, 2022) adalah :
 
-Komunikasi terapeutik merupakan suatu komunikasi yang dirancang atau direncakan secara sadar dan memiliki tujuan serta kegiatan mengarah pada kesembuhan pasien. oleh karena itu, perawat sangat dibutuhkan pengetahuan yang memadai dalam meningkatkan kompetensi mengenai komunikasi terapeutik yang mengutamakan kesembuhan pasiennya secara terpenuhi. berdasarkan pengertian komunikasi terapeutik menurut northouse dalam suryani (2005) merupakan kemampuan seorang perawat yang bertujuan untuk membantu pasien dalam penyesuaian saat stress, mengatasi gangguan mental (psikis), dan belajar berhubungan dengan orang lain. 
+1. Mendengarkan dengan penuh perhatian
 
-Hubungan terapeutik berdasarkan pengalaman dari Stuart dan Laraia dalam Suryani (2005) menjelaskan bahwa hubungan perawat dan pasien pada dasaranya merupakan hubungan interpersonal yang saling memperoleh keuntungan bahkan perawat dan pasien mendapatkan pengalaman belajar dalam rangka memperbaiki pengalaman emosional dari pasien. Dalam hubungan terapeutik juga merupakan hubungan yang memiliki sifat kerja sama dengan ditandai adanya pertukaran perilaku, perasaan, pikiran serta pengalaman ketika penyembuhan atau pemulihan pasien. Komunikasi terapeutik merupakan komunikasi profesional bagi 
+Kemampuan observasi dan mendengarkan dengan penuh perhatian
 
-118 
+2. _Broad openings_ Mendorong klien untuk memilih topik diskusi.
 
-perawat (Indrawati, 2003). Komunikasi terapeutik termasuk komunikasi interpersonal dengan titik saling memberikan pengertian antar perawat dengan pasien. Persoalan mendasar dan komunikasi ini adalah adanya saling membutuhkan antara perawat dan pasien, sehingga dapat dikategorikan ke dalam komunikasi pribadi di 
+Misalnya: Apa yang sedang kamu pikirkan?
 
-119 
+3. Menunjukkan penerimaan
 
-antara perawat dan pasien, perawat membantu dan pasien menerima bantuan (Indrawati dan Tatik 2003). 
+Untuk membangun kepercayaan dan menumbuhkan rasa percaya diri, perawat harus menyadari bahasa tubuh seperti menggelengkan kepala atau mengerutkan kening yang menunjukkan ketidaksetujuan. Sikap perawat adalah mendengarkan dengan seksama tanpa menyela, memberikan umpan balik verbal tanpa menyela, dan menghindari perdebatan, menyatakan skeptis, atau jangan mencoba membujuk klien untuk mengubah pandangannya. Contoh; Klien: “saya merasa kaki saya yang terluka itu bau” perawat: “iya saya akan melakukan perawatan luka sehingga luka akan segera sembuh sehingga tidak bau lagi”
 
-###### **C. Tujuan Komunikasi Terapeutik** 
+4. Menanyakan pertanyaan yang berkaitan
 
-Dalam komunikasi terapeutik memiliki beberapa tujuan untuk meningkatkan diri pasien ke arah yang lebih positif. Berdasarkan (Sumakul dkk 2019) menjelaskan tujuan komunikasi terapeutik ialah terjadi perubahan diri dari pasien dengan membentuk kesadaran diri dan penerimaan diri serta penghormatan diri yang membuat pasien dijauhkan dari segala penyakit, seperti stress dan depresi terhadap resiko penyakit kronis yang diderita. Pasien belajar dalam hal menerima dan diterima orang lain, maka pasien harus mampu membina hubungan interpersonal yang tidak superficial dan saling bergantung. Pasien memiliki kemampuan dalam meningkatkan fungsi untuk mencapai tujuan yang efisien sesuai dengan kemampuannya. Meningkatnya karakter diri pasien yang biasanya mengalami identitas diri. 
+Pertanyaan yang berkaitan dilakukan guna mendapatkan informasi yang tepat mengenai permasalahan yang diajukan klien. Misalnya: “Tadi anda katakan sering lupa minum obat, obat yang mana yang sering dilupakan?”.
 
-Menurut Risal dkk dalam Wahyuni, L dkk (2024) Tujuan komunikasi terapeutik pada klien dengan gangguan jiwa dapat diuraikan sebagai berikut : 
+5. Mengulang ucapan pasien dengan kata-kata sendiri/ _restating_ .
 
-1. Mengidentifikasi kebutuhan klien terkait dengan masalah kesehatan yang dihadapi 
+Perawat memberikan umpan balik bahwa ia mengerti pesan pasien dan berharap komunikasi dilanjutkan. Misalnya: Klien: “saya diasuh ayah sejak usia 5 tahun, ibu saya meninggal”. Perawat: Kamu katakana ibumu meninggalkanmu saat kamu berumur 5 tahun.
 
-2. Membina hubungan terapeutik antara perawat dan klien. 
+6. Mengklarifikasi
 
-3. Membantu mengatasi masalah keperawatan klien 
+Mencoba mengungkapkan pemikiran klien yang tidak jelas ke dalam kata-kata untuk meningkatkan pemahaman perawat atau meminta klien menjelaskan apa yang dia maksud. Bertujuan untuk menyamakan persepsi. Misalnya; “Saya tidak yakin dengan maksud
 
-4. Membantu perawat dalam proses melaksanakan intervensi/strategi pelaksanaan yang harus dilakukan kepada klien dengan gangguan jiwa. 
+yang anda katakan; bisakah kamu memberitahuku lagi”?
 
-5. Mencapai tingkat terapeutik yang diharapkan sesuai kriteria hasil 
+7. Memfokuskan
 
-Stuart Sundeen menyatakan bahwa tujuan hubungan terapeutik adalah pertumbuhan klien dalam Agustina dan Isti (2022) adalah : 
+Mencoba untuk membatasi topik diskusi agar perdebatan lebih terfokus dan dapat dipahami. Ketika klien mengemukakan suatu masalah yang signifikan, perawat berusaha untuk melanjutkan pembicaraan. Misalnya: "Mari
 
-120 
+kita bicarakan hal ini lebih lanjut; sepertinya ini penting." “Apa yang telah kita sepakati untuk didiskusikan.” “Menurutku kita harus membicarakan lebih banyak tentang hubunganmu dengan ayahmu.”
 
-1. Rasa kesadaran diri, penerimaan, dan rasa hormatyang lebih besar dan meningkatkan integritas diri 
+8. Humor
 
-121 
+Pelepasan energi melalui kondisi santai atas situasi yang dihadapi. Hal ini memberi arti baru pada kata'gugup', yang diucapkan sambil bercanda antara perawat dan pasien.
 
-2. Kapasitas untuk menciptakan ikatan interpersonal yang erat dan saling bergantung serta kemampuan untuk mencintai dan dicintai. 
+9. Menyatakan hasil observasi
 
-3. Peningkatan fungsionalitas dan kapasitas untuk memenuhi permintaan dan mencapai tujuan pribadi yang masuk akal. 
+Perawat harus memberikan umpan balik kepada klien dengan merangkum temuan observasinya, dan klien dapat menjelaskan apakah pesan tersebut dipahami atau tidak. Sebagai ilustrasi, “Kamu tampak tegang.” "Kamu tampak gugup saat..."
 
-4. Membantu klien dalam memahami emosi dan pikiran mereka dan, jika mereka merasa perlu, memberdayakan mereka untuk mengambil tindakan yang tepat untuk mengubah keadaan saat ini. 
+10.Refleksi / _Reflection_ .
 
-5. Menghilangkan ketidakpastian, memfasilitasi pengambilan keputusan yang dapat ditindaklanjuti, dan menjaga kekuatan ego. 
+Mengarahkan kembali pikiran, emosi, pertanyaan klien. Misal : Anda merasa cemas dan tegang dan ini ada hubungannya dengan percakapan Anda dengan suami tadi malam?
 
-6. Memberikan dampak pada diri sendiri, orang lain, dan fisik sekitar 
+11. _Informing_
 
-Manfaat lain komunikasi terapeutik bagi perawat menurut Vinitha (2022) adalah mampu menumbuhkan penampilan profesional dengan kemampuan untuk: 
+Keterampilan berbagi informasi. Misalnya: “Saya pikir Anda perlu tahu lebih banyak tentang pengobatan Anda. ”
 
-1. Tampil percaya diri, penuh kasih sayang, dan berkomitmen 
+12.Diam
 
-2. Postur tubuh yang baik dan kontak mata 
+Memberikan kesempatan kepada perawat dan pasien untuk menyusun idenya. Sebagai ilustrasi klien : “Saya kesal!” Perawat: (diam) atau Duduklah bersama klien dan gunakan isyarat non-verbal untuk mengungkapkan perhatian dan keterlibatan perawat.
 
-3. Kepribadian yang menyenangkan 
+13.Meringkas
 
-4. Kemampuan berpikir kritis 
+Untuk membantu mengingat subjek yang dibahas sebelum memulai diskusi berikutnya. Misalnya: "tadi kita telah berdiskusi tentang….."
 
-5. Mendengarkan dengan sabar 
+###### 14.Memberikan penghargaan,
 
-6. Menggunakan bahasa yang tepat dan ringkas 
+Memberikan apresiasi atas keberhasilan, kemajuan atau situasi perbaikan dalam perawatan pasien Misalnya: “balutan luka dikaki ibu tampak bersih tidak kotor karena
 
-7. Kemampuan focus sepenuhnya pada klien dan mempertahankan rasa tanggung jawab terhadap aspek kemanusiaan dan menganggap memandang klien secara holistik. 
+dipakai berjalan tanpa alas kaki, ibu telah menjaga luka di kaki dengan baik”.
 
-###### **D. Prinsip-Prinsip Komunikasi Terapeutik** 
+15.Menawarkan diri
 
-Berdasarkan Carl Rogers dalam Sarfika (2018) ada beberapa prinsip dalam komunikasi terapeutik diantaranya sebagai berikut : 
+Menyiapkan diri perawat tanpa respon bersyarat atau respon yang diharapkan. Misalnya: Klien: “balutan lukanya rembes” perawat: “Saya akan mengganti balutan luka sekarang ”.
 
-1. Seorang perawat wajib mengenal dirinya sendiri, dalam 
+16.Kesempatan untuk memulai diskusi.
 
-122 
+Klien didorong untuk memulai diskusi dan percaya bahwa klien diharapkan melakukan hal tersebut oleh perawat. “Apakah ada sesuatu yang ingin kamu bicarakan?” adalah salah satu contohnya. "Apakah ada yang sedang kamu pertimbangkan?.
 
-arti harus mampu menafsirkan nilai-nilai diyakini. 
+17.Mendorong klien untuk melanjutkan diskusi.
 
-2. Komunikasi yang ditandai wajib memiliki sikap saling menerima, percaya, dan saling menghargai. 
+Memungkinkan klien untuk mengarahkan sebagian besar diskusi. Sebagai ilustrasi: “.. Lanjutkan.. Lalu..”. "Sepertinya ini topik yang menarik. Coba kita bahas lebih lanjut".
 
-123 
+18.Berbagi persepsi
 
-3. Seorang perawat perlu mengingat pentingnya kebutuhan pasien baik itu secara fisik maupun mental. 
+Meminta klien untuk memverifikasi pemahaman perawat tentang apa yang dipikirkan atau dirasakan klien. Misalnya: “Kamu tersenyum, tapi menurutku kamu sangat marah padaku.”
 
-4. Seorang perawat tentunya memperhatikan kondisi yang membuat pasien terus berkembang tanpa adanya rasa takut 
+19.Mengatur waktu dan peristiwa secara berurutan.
 
-5. Seorang perawat fokus memperhatikan kondisi yang memungkinkan pasien memiliki keinginan untuk mengubah sikap dan tingkah lakunya, maka dari itu mampu dalam memecahkan permasalahan yang ada. 
+Mencoba membantu pelanggan dan perawat dalam menempatkan segala sesuatunya dalam perspektif. 'Saat kuku kaki dipotong, apakah terasa ada luka hingga terlihat darah?' adalah salah satu contohnya.
 
-6. Seorang perawat harus bisa mengawasi perasaan emosional seperti perasaan sedih, marah, gembira maupun kekcewaan 
+20.Menganjurkan klien untuk menguraikan persepsi.
 
-7. Seorang perawat dapat memastikan batasan waktu yang setara serta mampu menjaga konsistensinya. 
+Perawat perlu mempertimbangkan situasi dari sudut pandang klien. Perawat perlu mewaspadai potensi tanda-tanda kecemasan. Misalnya: “Coba jelaskan bagaimana luka ini bisa terjadi”.
 
-8. Seorang perawat diharapkan mampu menguasai arti empati yang disertai dengan tindakan terapeutik, dan mampu menguasai arti simpati yang bukan disertai dengan tindakan terapeutik. 
+21. _Reflection_
 
-9. Seorang perawat harus bisa mengerti atas ke Jujuran dan komunikasi terbuka karena pada dasarnya merupakan suatu hubungan terapeutik. 
+Memberikan klien kesempatan untuk berkomunikasi dan menerima pikiran dan emosi mereka sebagai bagian alami dari diri mereka.
 
-- 10.Seorang perawat diharapkan mampu menjadi teladan _(role model)_ supya meyakinkan kepada orang lain mengenai perilaku yang sehat. 
+- **I. Hubungan Perawat dengan Klien (_The Helping Relationship_ ) dalam Komunikasi Terapeutik**
 
-- 11.Seorang perawat harus bisa mengutarakan perasaan dan sikap yang jelas. 
+   **1. Pengertian**
 
-- 12.Seorang perawat harus memiliki sifat menolong dan membantu pasien ketika terjadinya permasalahan secara ikhlas atau tanpa imbalan. 
+Terdapat beberapa hubungan yang perlu dibedakan dengan hubungan terapeutik (George, 2022) yaitu:
 
-- 13.Seorang perawat mampu menentukan prinsip kesejahteraan manusia. 
+- a. Hubungan sosial adalah hubungan yang terutama dimulai dengan tujuan persahabatan, sosialisasi, kesenangan atau menyelesaikan suatu tugas. Kebutuhan timbal balik terpenuhi selama interaksi sosial. Tidak ada tujuan atau fokus yang telah ditentukan sebelumnya dalam suatu hubungan, dan kelanjutan hubungan tidak ditentukan sejak awal.
 
-- 14.Seorang perawat dapat bertanggung jawab terhadap sikap dan tindakan yang dilakukan. 
+- b. _Intimate relationship_ adalah sebuah hubungan antara dua individu yang berkomitmen satu sama lain, saling memperhatikan dan menghormati, terjadi antara dua individu yang memiliki komitmen emosional satu sama lain, hubungan ini menjadi fokus dasar pernikahan dan hubungan tipe pasangan lainnya.
 
-124 
+c. _Therapeutic relationship_ . Berbeda dengan hubungan sosial dan romantis, hubungan terapeutik melibatkan perawat memanfaatkan keterampilan komunikasinya, pemahaman tentang perilaku manusia, dan kekuatan pribadi untuk mendukung kemajuan berpusat pada pikiran, perasaan, dan pengalaman pasien. Interaksi sengaja dibangun, dipelihara, dan dilaksanakan dengan tujuan membantu pasien memperoleh keterampilan
 
-###### **E. Tahapan Komunikasi Terapeutik** 
+koping adaptasi. _The helping relationship_ adalah hubungan yang saling menguntungkan antara perawat dan klien dikenal sebagai komunikasi terapeutik, dan ini berpusat pada membantu pasien mencapai tujuan penyembuhan mereka dengan memperhatikan kebutuhan mereka dan
 
-Tahapan-tahapan komunikasi terapeutik menurut Stuart dan Sundeen (2017) adalah sebagai berikut: 
+meningkatkan kemandirian, rasa nilai, dan kesejahteraan umum.
 
-###### **1. Tahap persiapan/pra-interaksi** 
+**2. Prinsip dasar_the helping relationship_** Hubungan saling percaya antara perawat dan
 
-Pada tahap pra interaksi, perawat sebagai komunikator yang melaksanakan komunikasi terapeutik dengan mempersiapkan dirinya untuk bertemu dengan pasien. Sebelum bertemu pasien, perawat haruslah mengetahui beberapa informasi mengenai pasien, baik berupa nama, umur, jenis kelamin, keluhan penyakit dan sebagainya. 
+klien adalah kunci dari komunikasi terapeutik. Agustina dan Isti (2022) menyebutkan prinsip hubungan perawat-pasien adalah:
 
-Apabila perawat telah dapat mempersiapkan diri dengan baik sebelum bertemu dengan pasien, maka ia akan bisa menyesuaikan cara yang paling tepat dalam menyampaikan komunikasi terapeutik kepada pasien, sehingga pasien dapat dengan nyaman berkonsultasi dengan perawat. 
+   - a. Hubungan perawat dengan klien adalah hubungan terapeutik yang saling menguntungkan. “ _humanity of nurse and clients_ ” adalah landasan interaksi ini. Selain sebagai hubungan antara perawat dan pasiennya, hubungan perawat-klien juga merupakan hubungan antar manusia yang terhormat.
 
-###### **2. Tahap perkenalan/orientasi** 
+   - b. Perawat menghargai individualitas klien. Karena setiap orang mempunyai kepribadian yang berbeda, perawat harus mempertimbangkan variasi latar belakang budaya, riwayat keluarga, dan karakteristik individu untuk memahami emosi dan perilaku klien.
 
-Tahap perkenalan dilaksanakan setiap pertemuan dengan pasien. Tujuan dalam tahap ini adalah memvalidasi keakuratan data dan rencana yang telah dibuat sesuai dengan keadaan pasien saat ini serta mengevaluasi hasil tindakan yang telah lalu. Tahap perkenalan adalah ketika perawat bertemu dengan pasien. Persiapan yang dilakukan perawat pada tahap pra-interaksi diaplikasikan pada tahap ini dengan baik karena tahapan ini. Sangat penting bagi perawat untuk melaksanakan tahapan ini dengan baik karena tahapan ini merupakan dasar bagi hubungan terapeutik antara perawat dan pasien 
+   - c. Setiap komunikasi harus mampu menjunjung harga diri baik pengirim maupun penerimanya; dalam hal ini, perawat harus mampu mempertahankan dirinya dan dirinya sendiri.
 
-###### **3. Tahap kerja** 
+   - d. Mengembangkan hubungan saling percaya antara perawat dan pasien merupakan prasyarat untuk pemecahan masalah dan menawarkan solusi alternatif.
 
-Tahap kerja merupakan inti dari keseluruhan proses komunikasi terapeutik. Tahap kerja merupakan tahap yang terpanjang dalam komunikasi terapeutik 
+**3. Karakteristik perawat yang dapat memfasilitasi tumbuhnya hubungan yang Terapeutik.**
 
-125 
+Untuk mendorong pengembangan hubungan terapeutik, perawat perlu memiliki kualitas berikut: Kejujuran; Kejelasan; Ekspresi; bersifat konstruktif; Simpati tidak sama dengan empati. mampu melihat
 
-karena di dalamnya perawat dituntut untuk membantu dan mendukung pasien untuk menyampaikan perasaan dan pikirannya, kemudian menganalisis respons ataupun pesan komunikasi verbal dan 
+permasalahan dari sudut pandang klien; mampu menerima klien apa adanya; peka terhadap emosi klien; Tidak mudah terpengaruh oleh riwayat klien atau perawat (Agustina dan Isti, 2022).
 
-126 
+- a. Kejujuran: ketika seseorang terbuka dan merespons dengan tulus, mereka mendapatkan kepercayaan dari orang lain.
 
-nonverbal yang disampaikan oleh pasien. Dalam tahap ini pula perawat mendengarkan secara aktif dan dengan penuh perhatian sehingga mampu membantu pasien untuk mendefinisikan masalah yang sedang dihadapi oleh pasien, mencari penyelesaian masalah dan mengevaluasinya. 
+- b. Tidak membingungkan dan ekspresif, menggunakan bahasa yang dapat dipahami klien dan dilengkapi dengan isyarat nonverbal yang sesuai dari perawat bersikap positif dalam memandang masalah klien dan membangun hubungan saling percaya, bersifat hangat, penuh perhatian dan penghargaan terhadap klien.
 
-###### **4. Tahap Terminasi** 
+- c. Sikap empati, perawat mampu merasakan permasalahan klien dan mencarikan solusi pemecahan masalah.
 
-Tahap terminasi merupakan akhir dari pertemuan perawat dan pasien. Tahap terminasi dibagi dua, yaitu terminasi sementara dan terminasi akhir. Terminasi sementara adalah akhir dari tiap pertemuan perawat dan pasien, setelah hal ini dilakukan perawat dan pasien masih akan bertemu kembali pada waktu yang berbeda sesuai kontrak waktu yang telah disepakati bersama. Sedangkan terminasi akhir dilakukan oleh perawat setelah menyelesaikan seluruh proses keperawatan. 
+- d. Orientasi pada klien, memandang klien dari sudut pandang klien dan fokus intervensi dan komunikasi berdasarkan masalah klien, mendengarkan penuh perhatian dengan berlandaskan sikap _caring_
 
-###### **F. Hambatan-Hambatan dalam Komunikasi Terapeutik** 
+- e. Menerima apa adanya, perawat sebagai _helper_ menerima pasien apa adanya, menerima menghargai nilai yang dipegang klien.
 
-Berbagai hambatan dalam komunikasi terapeutik dapat mempersulit perawat dan pasien dalam membina hubungan terapeutik. Berikut ini adalah hambatan dalam komunikasi terapeutik menurut Berman dkk dalam Wahyuni L (2024) : 
+- f. Sensitif terhadap permasalahan klien, perawat mampu mengenali perasaan klien dan menghormati serta menghargai harkat dan martabat klien.
 
-1. Stereotip 
+- g. Tidak terpengaruh dalam situasi dan kondisi masa lalu perawat dan pasien.
 
-Perawat menilai pasien dan cepat menyimpulkan pasien berdasarkan karakteristik yang ada pada kebanyakan orang, seperti ras, jenis kelamin, suku bangsa dan karakteristik lainnya yang melekat pada individu. Respons ini mengkategorikan dan menghilangkan keunikan klien sebagai makhluk individu. 
+###### DAFTAR PUSTAKA
 
-2. Pengungkapan persetujuan dan ketidaksetujuan 
+- Indrawati dan Tatik (2023) Komunikasi dalam keperawatan. Jakarta
 
-   - Perawat yang mengungkapkan setuju dan tidak 
+   - : EGC
 
-127 
+- Sarfika riska, estika, & windy. (2018). _Buku Ajar eperawatan Dasar_ .
 
-setuju menyiratkan bahwa pasien dinilai benar atau salah. Hal ini akan menghambat klien untuk mempertimbangkan pendapatnya sendiri dan memungkinkan pasien merasa perlu membela diri 
+Andalas University Press.
 
-128 
+- Sherko, E., Eugjen, S. and Erinda, L. (2013) ‘Therapeutic communication.’, _Jahr – European Journal of Bioethics_ , 4(7), pp.457–466. Available at: https://doi.org/10.5005/jp/ books/10266_9.
 
-###### 3. Bersikap Defensif 
+- Stuart dan Sundeen. (2017). _Buku Saku Keperawatan Jiwa_ . Jakarta: EGC.
 
-Perawat berupaya melindungi individu atau layanan kesehatan dari komentar negatif untuk menyembunyikan kelemahan individu atau layanan kesehatan. Hal ini menghalangi pasien untuk mengungkapkan kekhawatiran yang seharusnya dengan sengaja melalui komunikasi verbal dan nonverbal agar terciptanya hubungan saling percaya sehingga mempercepat tercapainya tujuan perawatan dan proses penyembuhan. Tujuan dari komunikasi terapeutik adalah adalah mengidentifikasi kebutuhan pasien, mengembangkan hubungan terapeutik perawat pasien, membantu pasien mengatasi masalah pada pasien, membantu perawat melaksanakan intervensi, dan mencapai tingkat terapeutik sesuai tujuan. 
+- Sumakul, E., Mingkid, E., & Randang, J. (2019), Peranan Komunikasi Terapeutik Perawat pada Anak Penderita Kanker di Yayasan Kasih Anak Kanker Indonesia Rsup Prof. Kandouw Manado, Acta Diurna Komunikasi, _Vol 1, No, 1-14._
 
-###### **G. Sikap Komunikasi Terapeutik** 
+- Suryani, (2005). _Komunikasi Terapeutik Teori dan Praktik_ . Jakarta: Penerbit Buku Kedokteran EGC.
 
-Merupakan sikap/cara menghadirkan diri secara fisik, ada beberapa sikap menghadirkan diri secara fisik menurut Herbert (1982) dalam Agustina and Isti, (2022) adalah: 
+- Walyuni, L, (2024) Buku Ajar keperawatan jiwa. PT. Sonpedia Publising Indonesia
 
-1. Sikap berhadapan yang menunjukkan bahwa perawat siap untuk klien. 
+## BAB
 
-2. Sikap perawat dalam menjaga kontak mata menunjukkan bahwa dia mendengarkan klien, memberikan perhatian kepada klien, menghormati klien, dan ingin berbicara dengan klien. 
+# ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN KONSEP DIRI 5
 
-3. Perawat merespons klien dan memberikan perhatian kepada mereka, menunjukkan keinginan membantu mereka. Membungkuk ke arah klien menyampaikan keinginan ini. 
+**Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J**
 
-4. Mempertahankan sikap terbuka, menunjukkan kesediaan untuk berkomunikasi, seperti yang ditunjukkan dengan tidak melipat tangan atau kaki dan 
+###### A. Konsep Diri
 
-129 
+Konsep diri adalah semua pikiran, keyakinan, dan kepercayaan yang merupakan pengetahuan individu tentang dirinya dan memengaruhi hubungannya dengan orang lain. Konsep diri tidak terbentuk waktu lahir, tetapi dipelajari sebagai hasil pengalaman unik seseorang dalam dirinya sendiri, dengan orang terdekat, dan dengan realitas dunia (Stuart, 2012).
 
-menjaga tangan tetap di samping atau dalam posisi terbuka lainnya. 
+Konsep diri merujuk pada pandangan, pemahaman, dan perasaan seseorang tentang dirinya sendiri. Ini mencakup bagaimana seseorang melihat dirinya dalam berbagai aspek, seperti kepribadian, kemampuan, nilai, dan peran sosial yang dimiliki. Konsep diri berkembang melalui interaksi sosial dan pengalaman hidup, serta dipengaruhi oleh faktor internal (seperti keyakinan dan perasaan pribadi) dan eksternal (seperti penilaian orang lain atau norma sosial). Konsep diri yang positif biasanya dikaitkan dengan rasa percaya diri dan kesehatan mental yang baik, sedangkan konsep diri yang negatif dapat mempengaruhi kesejahteraan emosional dan hubungan sosial seseorang.
 
-5. Nadanya tetap santai untuk menumbuhkan suasana nyaman, melindungi privasi klien, dan membuat mereka merasa cukup nyaman untuk berbicara. Isyarat nonverbal juga dapat digunakan untuk mengenali sikap terapeutik. Ada lima 
+Konsep diri adalah persepsi keseluruhan yang dimiliki seseorang mengenai dirinya sendiri. Menurut Desmita konsep diri adalah gagasan tentang diri sendiri yang mencakup keyakinan, pandangan dan penilaian seseorang terhadap dirinya sendiri. Konsep diri dapat diartikan sebagai persepsi,
 
-130 
+keyakinan, prasaan atau sikap seseorang tentang dirinya (Muhammad Hamdi, 2016).Senada dengan pendapat di atas, Mohamad Surya menjelaskan bahwa konsep diri merupakan pandangan mengenai diri sendiri yang bersumber dari satu perangkat keyakinan dan sikap terhadap dirinya sendiri (Muhammad Surya, 2014).
 
-(lima) bentuk komunikasi nonverbal menurut Stuart dan Sundeen (1999) dalam Agustina dan Isti (2022). Ini adalah: 
+Konsep diri dapat diartikan sebagai suatu sikap memandang diri sendiri sebagaimana adanya dan memperlakukannya secara baik disertai rasa senang serta bangga sambil terus mengusahakan kemajuannya. Selanjutnya, dijelaskan bahwa menerima diri sendiri perlu kesadaran dan kemauan melihat fakta yang ada pada diri, baik fisik maupun psikis, sekaligus kekurangan dan ketidak sempurnaan, tanpa ada kekecewaan. Tujuannya untuk merubah diri lebih baik.
 
-- a. Isyarat vokal, atau isyarat paralinguistik termasuk tekanan suara, kualitas suara, tawa, ritme, dan kecepatan bicara. 
+Konsep diri adalah sikap yang pada dasarnya merasa puas dengan diri sendiri, kualitas-kualitas dan bakat-bakat sendiri, serta pengetahuan-pengetahuan akan keterbatasan-keterbatasan sendiri. Konsep diri ini mengandaikan adanya kemampuan diri dalam psikologis seseorang, yang menunjukkan kualitas diri. Hal ini berarti bahwa tinjauan tersebut akan diarahkan pada seluruh kemampuan diri yang mendukung. Kesadaran diri akan segala kelebihan dan kekurangan diri haruslah seimbang dan diusahakan untuk saling melengkapi satu sama lain, sehingga dapat menumbuhkan kepribadian yang sehat (Chaplin J.P, 2015).
 
-- b. Isyarat tindakan, yang mencakup semua gerakan tubuh, termasuk postur dan ekspresi wajah. 
+Hurlock menambahkan bila individu hanya melihat dari satu sisi saja maka tidak mustahil akan timbul kepribadian yang timpang, semakin individu menyukai dirinya maka ia akan mampu menerima dirinya dan ia akan semakin diterima oleh orang lain yang mengatakan bahwa individu dengan penerimaan diri yang baik akan mampu menerima karakter-karakter alamiah dan tidak
 
-- c. Isyarat objek, yaitu benda seperti pakaian dan barang pribadi lainnya yang mungkin digunakan seseorang secara sengaja atau tidak sengaja. 
+mengkritik sesuatu yang tidak bisa diubah lagi (Elisabeth Hurlock, 1997).
 
-- d. Menurut standar sosial budaya masing-masing, ruang menyampaikan informasi tentang seberapa dekat sepasang orang satu sama lain. 
+Dijelaskan pula oleh Handayani, Ratnawati, dan Helmi, konsep diri adalah sejauh mana seseorang dapat menyadari dan mengakui karakteristik menyalahkan orang lain, serta
 
-- e. Sentuhan, yaitu interaksi fisik antara dua individu dan, bergantung pada jenis hubungan, konteks budaya, ekspektasi, jenis kelamin, usia, dan latar belakang, merupakan komunikasi non-verbal yang paling intim. 
+mempunyai keinginan yang terus menerus untuk mengembangkan diri. Konsep diri mengacu pada kepuasan individu atau kebahagiaan terhadap diri, dan dianggap perlu untuk kesehatan mental.
 
-###### **H. Teknik Komunikasi Terapeutik** 
+Konsep diri melibatkan pemahaman diri, kesadaran yang realistis, memahami kekuatan dan kelemahan seseorang. Sehingga menghasilkan perasaan individu tentang dirinya, bahwa ia bernilai unik. Calhoun dan Acocella menjelaskan bahwa konsep diri berhubungan dengan konsep diri yang positif, dimana dengan konsep diri yang positif, seseorang dapat menerima dan memahami fakta-fakta yang begitu berbeda dengan dirinya.
 
-Teknik **/** strategi berbeda digunakan oleh perawat untuk membangun hubungan baik dengan pasien. Pemilihan metode ini terutama bergantung pada tujuan hubungan dan kapasitas pasien untuk komunikasi verbal. Untuk memilih strategi yang tepat yang akan meningkatkan komunikasi dan memperkuat ikatan perawat-pasien, perawat harus mahir dalam setiap strategi tersebut (Sherko, Eugjen and Erinda, 2013). Beberapa teknik komunikasi terapeutik (Agustina and Isti, 2022; George, 2022) adalah : 
+Cara seseorang melihat dan berperilaku terhadap dirinya sendiri disebut konsep diri. Konsep diri merupakan inti dari kepribadian seseorang dan sangat penting untuk menentukan dan mengarahkan perkembangan kepribadian dan perilaku seseorang di lingkungannya (Iriastuti, 2022).
 
-1. Mendengarkan dengan penuh perhatian 
+Menurut Fitts (dalam Sari, 2023), dimensi konsep diri membagi konsep diri mrnjadi dua dimensi utama. Dimensi internal, atau kerangka acuan internal, adalah penilaian seseorag terhadap dirinya sendiri berdasarkan dunia di dalam dirinya. Dimensi ini terdiri dari tiga jenis, yaitu : Diri identitas, atau identitas diri, adalah aspek paling mendasar dari dimensi konsep diri dan mengacu pada pertanyaan “siapakah saya?” dalam pertanyaan tersebut tercakup symbol-simbol yang diberikan pada diri oleh individu yang bersangkutan untuk menggambarkan dirinya dan membangun identitasnya.
 
-Kemampuan observasi dan mendengarkan dengan penuh perhatian 
+Diri perilaku ( _Behaviour sef_ ) merupakan persepsi individu tentang tingkah lakunya, yang berisikan segala kesadaran mengenai “Apa yang dilakukan oleh diri”. Bagian ini berkaitan erat dengan identitas. Diri penerima
 
-131 
+atau penilaian ( _judging self_ ) diri penilai berfungsi sebagai pengamat, penentu standar, dan evaluator. Kedudukannya adalah sebagai perantara (mediator) antara diri sendiri dan diri perilaku. Manusiacenderung memberikan penilaian terhadap apa yang dipersepsikannya.
 
-2. _Broad openings_ Mendorong klien untuk memilih topik diskusi. 
+Penilaian ini lebih berperan daam menentukan tindakan apa yang akan ditampilkannya (Sari, 2021).
 
-Misalnya: Apa yang sedang kamu pikirkan? 
+Pada dimensi eksternal, individu menilai dirinya melalui hubungan dan aktivitas sosialnya, nilai-nilai yang dianutnya, serta hal-hal lain diluar dirinya. Dimensi ini merupakan suatu hal yang luas, misalnya diri yang berkaitan dengan sekolah, organisasi, agama,dan lain sebagainya. Dimensi ini dibedakan atas 5 bentuk, yaitu : diri fisik menyangkut persepsi seseorang terhadap kadaan dirinya secara fisik. Dalam hal ini terlihat persepsi seseorang mengenai kesehatan dirinya, penampilan dirinya (Cantik, jelek, menarik, tidak menarik) dan keadaan tubuhnya (Tinggi, pendek, gemuk, kurus) (Dewi, 2021).
 
-132 
+Diri etik-moral merupakan persepsi seseorang terhadapdirinya dilihat dari standart pertimbangan nilai moral dan etika. Hal ini menyangkut persepsi seseorang akan kehidupan agamanya, yang meliputi Batasan baik dan buruk. Diri pribadi merupakan perasaan atau persepsi seseorang tentang keadaan pribadinya. Hal ini tidak dipengaruhi oleh kondisi fisik atau hubungan dengan orang lain, tetapi dipengaruhi oleh sejauh mana individu merasa puas terhadap pribadinya atau merasa dirinya sebagai pribadi yang tepat (Pitoy _et al._ , 2023).
 
-3. Menunjukkan penerimaan 
+Diri keluarga menunjukkan perasaan dan harga diri seseorang dala keududkannya sebagai anggota keluarg. Bagian mennunjukkan seberapa jauh seseorang merasa kuat terhadap dirinya sebagai anggota keluarga, serta terhadap peran maupun fungsi yang dijalankannya sebagai anggota dari suatu keluarga. Diri sosial merupakan penilaian individu terhadap interaksi dirinya dengan orang lain maupun lingkungan disekitarnya (Radjak _et al._ , 2024).
 
-Untuk membangun kepercayaan dan menumbuhkan rasa percaya diri, perawat harus menyadari bahasa tubuh seperti menggelengkan kepala atau mengerutkan kening yang menunjukkan ketidaksetujuan. Sikap perawat adalah mendengarkan dengan seksama tanpa menyela, memberikan umpan balik verbal tanpa menyela, dan menghindari perdebatan, menyatakan skeptis, atau jangan mencoba membujuk klien untuk mengubah pandangannya. Contoh; Klien: “saya merasa kaki saya yang terluka itu bau” perawat: “iya saya akan melakukan perawatan luka sehingga luka akan segera sembuh sehingga tidak bau lagi” 
+###### B. Ciri-Ciri Konsep Diri
 
-4. Menanyakan pertanyaan yang berkaitan 
+Konsep diri pada setiap individu terhadap dirinya sendiri cenderung tidak sama antara yang satu dengan yang lainnya. Menurut Johnson David ciri-ciri orang yang menerima dirinya adalah sebagi berikut:
 
-Pertanyaan yang berkaitan dilakukan guna mendapatkan informasi yang tepat mengenai permasalahan yang diajukan klien. Misalnya: “Tadi anda katakan sering lupa minum obat, obat yang mana yang sering dilupakan?”. 
+###### 1. Menerima diri sendiri apa adanya
 
-5. Mengulang ucapan pasien dengan kata-kata sendiri/ _restating_ . 
+Memahami diri ditandai dengan perasaan tulus, nyata, dan jujur menilai diri sendiri. Kemampuan seseorang untuk memahami dirinya tergantung pada kapasitas intelektualnya dan kesempatan menemukan dirinya. Individu tidak hanya mengenal dirinya tapi juga menyadari kenyataan dirinya. Konsep diri tersebut berjalan beriringan, semakin menerima dirinya. Jika seorang individu mau menerima dirinya apa adanya, maka individu tersebut bisa akan lebih menghargai dirinya sendiri, dan memberitahu orang lain bahwa mereka seharusnya mau menerima dan menghormati dirinya apa adanya. Individu tersebut juga mampu untuk menerima orang lain dan tidak menuntut bahwa mereka harus mencoba untuk menyamai dirinya. Menerima diri sendiri berarti merasa senang terhadap apa dan siapa dirinya sesungguhnya (Matthews D. Wayne, 1993).
 
-Perawat memberikan umpan balik bahwa ia mengerti pesan pasien dan berharap komunikasi dilanjutkan. Misalnya: Klien: “saya diasuh ayah sejak usia 5 tahun, ibu saya meninggal”. Perawat: Kamu katakana ibumu meninggalkanmu saat kamu berumur 5 tahun. 
+###### 2. Tidak menolak dirinya sendiri, apabila memiliki kelemahan dan kekurangan
 
-6. Mengklarifikasi 
+Sikap atau respon dari lingkungan membentuk sikap terhadap diri seseorang. Individu yang mendapat sikap yang sesuai dan menyenangkan dari lingkungannya, cenderung akan menerima dirinya. Tidak menolak diri adalah suatu sikap menerima kenyataan diri sendiri, tidak menyesali diri sendiri, siapakah kita dulu maupun sekarang, tidak membenci diri sendiri, dan jujur pada diri sendiri. Kelebihan adalah suatu kemampuan karakteristik atau ciri tentang diri kita yang kita anggap lebih baik dari pada kemampuan-kemampuan atau aspek-aspek lain dalam diri kita. Jadi salah satu penyebab kenapa kita sulit menerima kelebihan kita, kadang kala karena memang
 
-Mencoba mengungkapkan pemikiran klien yang tidak jelas ke dalam kata-kata untuk meningkatkan pemahaman perawat atau meminta klien menjelaskan apa yang dia maksud. Bertujuan untuk menyamakan persepsi. Misalnya; “Saya tidak yakin dengan maksud 
+kita menginginkan bisa mendapatkan lebih dalam hal itu, maunya lebih dalam hal yang lain.
 
-133 
+Kekurangan adalah kemampuan yang sebenarnya diharapkan untuk lebih baik dari kondisi sesungguhnya namun ternyata tidak. Jadi yang kita anggap kurang, biasanya adalah hal yang kita inginkan lebih baik.
 
-yang anda katakan; bisakah kamu memberitahuku lagi”? 
+Kekurangan ini biasanya melahirkan rasa malu dan rasa minder.
 
-7. Memfokuskan 
+**3. Memiliki keyakinan bahwa untuk mencintai diri sendiri, maka seseorang tidak harus dicintai oleh orang lain dan dihargai oleh orang lain.**
 
-Mencoba untuk membatasi topik diskusi agar perdebatan lebih terfokus dan dapat dipahami. Ketika klien mengemukakan suatu masalah yang signifikan, perawat berusaha untuk melanjutkan pembicaraan. Misalnya: "Mari 
+Yakni seseorang yang dapat mengidentifikasi dirinya sendiri atau pun dengan orang lain serta memiliki penyesuaian diri yang baik, maka cenderung dapat menerima dirinya dan dapat melihat dirinya sama dengan apa yang dilihat orang lain pada dirinya. Individu tersebut cenderung memahami diri dan menerima dirinya, karena sesungguhnya seorang individu membutuhkan dirinya sendiri untuk dicintai. Mencintai diri sendiri dengan menerima segala kekurangan yang ada pada diri sendiri, memaafkan kesalahan-kesalahan yang telah diperbuat, dan menghargai setiap apa yang ada dan telah dicapai, adalah merupakan sebuah kekuatan besar untuk membangun diri dan berarti memiliki penghormatan tertinggi bagi pikiran, tubuh, dan jiwa. Menghargai diri sebagai ciptaan Tuhan membuat kita tetap rendah hati walaupun telah diberi kesempatan menikmati banyak kesuksesan.
 
-134 
+Menghargai diri sebagai ciptaan Tuhan juga dapat membuat kita lebih tegar dalam menyikapi kelemahan kita. Semua ciptaan Tuhan adalah sempurna menurut fungsi dan tanggung jawab yang kita emban dalam hidup ini. Kita tidak perlu meratapi diri dalam menghadapi kelemahan yang tidak bisa diperbaiki (Supratiknya A, 2017). Kelemahan ini membuat kita mendapat kesempatan melihat hal-hal lain yang bisa kita lakukan bukan terpaku pada hal-hal yang tidak bisa kita lakukan lagi.
 
-kita bicarakan hal ini lebih lanjut; sepertinya ini penting." “Apa yang telah kita sepakati untuk didiskusikan.” “Menurutku kita harus membicarakan lebih banyak tentang hubunganmu dengan ayahmu.” 
+**4. Untuk merasa berharga, maka seseorang tidak perlu merasa benar-benar sempurna**
 
-8. Humor 
+Individu yang mempunyai konsep diri yang stabil akan melihat dirinya dari waktu secara konstan dan tidak mudah berubah-ubah. Konsep diri yang tidak stabil, yaitu individu yang pada waktu tertentu memandang dirinya
 
-Pelepasan energi melalui kondisi santai atas situasi yang dihadapi. Hal ini memberi arti baru pada kata'gugup', yang diucapkan sambil bercanda antara perawat dan pasien. 
+secara positif dan pada waktu yang lain secara negatif akan gagal mendapatkan gambaran yang jelas tentang dirinya yang seharusnya. Memandang diri secara positif merupakan sikap mental yang melibatkan proses memasukan pikiran-pikiran, katakata, dan gambarangambaran yang konstrucktive (membangun) bagi perkembangan pikiran anda. Pikiran positif menghadirkan kebahagiaan, suka cita, kesehatan, serta kesuksesan dalam setiap situasi dan tindakan. Apapun yang pikiran anda harapkan, pikiran positif akan mewujudkannya, berpikir positif juga merupakan sikap mental yang mengharapkan hasil yang baik serta menguntungkan (Alin Riwayati, 2010).
 
-9. Menyatakan hasil observasi 
+Menurut Brooks dan Emmart, orang yang memiliki konsep diri positif menunjukkan karakteristik sebagai berikut:
 
-Perawat harus memberikan umpan balik kepada klien dengan merangkum temuan observasinya, dan klien dapat menjelaskan apakah pesan tersebut dipahami atau tidak. Sebagai ilustrasi, “Kamu tampak tegang.” "Kamu tampak gugup saat..." 
+1. Merasa mampu mengatasi masalah. Pemahaman diri terhadap kemampuan subyektif untuk mengatasi persoalan-persoalan objektif yang dihadapi.
 
-10.Refleksi / _Reflection_ . 
+2. Merasa setara dengan orang lain. Pemahaman bahwa manusia dilahirkan tidak dengan membawa pengetahuan dan kekayaan. Pengetahuan dan kekayaan didapatkan dari proses belajar dan bekerja sepanjang hidup. Pemahaman tersebut menyebabkan individu tidak merasa lebih atau kurang terhadap orang lain
 
-Mengarahkan kembali pikiran, emosi, pertanyaan klien. Misal : Anda merasa cemas dan tegang dan ini ada hubungannya dengan percakapan Anda dengan suami tadi malam? 
+3. Menerima pujian tanpa rasa malu. Pemahaman terhadap pujian, atau penghargaan layak diberikan terhadap individu berdasarkan dari hasil apa yang telah dikerjakan sebelumnya.
 
-11. _Informing_ 
+4. Merasa mampu memperbaiki diri. Kemampuan untuk melakukan proses refleksi diri untuk memperbaiki perilaku yang dianggap kurang.
 
-Keterampilan berbagi informasi. Misalnya: “Saya pikir Anda perlu tahu lebih banyak tentang pengobatan Anda. ” 
+5. Memiliki keyakinan bahwa dia mampu untuk
 
-12.Diam 
+menghasilkan kerja yang berguna.
 
-Memberikan kesempatan kepada perawat dan pasien untuk menyusun idenya. Sebagai ilustrasi klien : “Saya kesal!” Perawat: (diam) atau Duduklah bersama klien dan gunakan isyarat non-verbal untuk mengungkapkan perhatian dan keterlibatan perawat. 
+###### C. Tahap-Tahap Perkembangan Konsep Diri
 
-13.Meringkas 
+Konsep diri terbentuk dalam waktu yang relatif lama, dan pembentukan ini tidak bisa diartikan bahwa reaksi yang tidak biasa dari seseorang dapat mengubah konsep diri. Konsep diri terbentuk berdasarkan persepsi seseorang tentang sikap orang lain terhadap dirinya. Konsep diri padadasarnya tersusun atas berbagai tahapan. Yang paling dasar adalah konsep diri primer, yaitu konsep diri yang terbentuk atas dasar pengalamannya terhadap lingkungan terdekatnya, yaitu lingkungan rumahnya sendiri.
 
-Untuk membantu mengingat subjek yang dibahas sebelum memulai diskusi berikutnya. Misalnya: "tadi kita telah berdiskusi tentang….." 
+Dalam kaitan ini, konsep diri menurut Erikson sebagaimana yang dikutip oleh Djaali berkembang melalui lima tahap, yaitu sebagai berikut:
 
-135 
+1. Perkembangan dari sense of trust vs sense of mistrust, pada anak usia 1½-2 tahun. Melalui hubungan dengan orang tuanya anak akan mendapat kesan dasar apakah orang tuanya merupakan pihak yang dapat dipercaya atau tidak. Apakah ia yakin dan merasa bahwa orang tuanya dapat memberi perlindungan dan rasa aman bagi dirinya pada diri anak akan timbul rasa percaya terhadap orang dewasa, yang nantinya akan berkembang menjadi berbagai perasaan yang sifatnya positif.
 
-###### 14.Memberikan penghargaan, 
+2. Perkembangan dari sense of anatomy vs shame and doubt, pada anak usia 2- 4 tahun. Yang terutama berkembang pesat pada usia ini adalah kemampuan motorik dan berbahasa, yang keduanya memungkinkan anak menjadi lebih mandiri (autonomy). Apabila anak diberi kesempatan untuk melakukan sesuatu menurut kemampuannya, sekalipun kemam-puannya terbatas, tanpa terlalu banyak ditolong apalagi dicela, maka kemandirian pun akan terbentuk. Sebaliknya ia sering merasa malu dan ragu-ragu bila tidak memperoleh
 
-Memberikan apresiasi atas keberhasilan, kemajuan atau situasi perbaikan dalam perawatan pasien Misalnya: “balutan luka dikaki ibu tampak bersih tidak kotor karena 
+   - kesempatan membuktikan kemampuannya.
 
-136 
+3. Perkembangan dari sense of initiative vs sense of guilt, pada anak usia 4-7 tahun. Anak usia 4-7 tahun selalu menunjukkan perasaan ingin tahu, begitu juga sikap ingiin menjelajah, mencoba-coba. Apabila anak terlalu sering mendapat
 
-dipakai berjalan tanpa alas kaki, ibu telah menjaga luka di kaki dengan baik”. 
+hukuman karena perbuatan tertentu yang didorong oleh perasaan 38 ingin tahu dan menjelajah tadi, keberaniannya untuk mengambil inisiatif akan berkurang. Yang nantinya berkembang justru adalah perasaan takut- takut dan perasaan bersalah.
 
-15.Menawarkan diri 
+4. Perkembangan dari sense of industry vs inferiority, pada usia 7-11 atau 12 tahun. Ini masa anak ingin membuktikan keberhasilan dari usahanya. Mereka berkompetisi dan berusaha untuk bisa menunjukkan prestasi. Kegagalan yang berulang-ulang dapat mematahkan semangat dan menimbulkan perasaan rendah diri.
 
-Menyiapkan diri perawat tanpa respon bersyarat atau respon yang diharapkan. Misalnya: Klien: “balutan lukanya rembes” perawat: “Saya akan mengganti balutan luka sekarang ”. 
+5. Perkembangan dari sense of identity diffusion, pada remaja. Remaja biasanya sangat besar minatnya terhadap dirinya sendiri. Biasanya mereka ingin memperoleh jawaban tentang siapa dan bagaimana dia. Dalam meneruskan jawabannya mereka akan mengumpulkan berbagai informasi yang berhubungan dengan konsep dirinya pada masa lalu. Apabila informasi kenyataan perasaan, dan pengalaman yang dimiliki mengenai diri sendiri tidak dapat diitegrasi hingga membentuk suatu konsep diri yang utuh, pada remaja akan terus-menerus bimbang dan tidak mengerti tentang dirinya sendiri (Suryani, n.d.).
 
-16.Kesempatan untuk memulai diskusi. 
+###### D. Indikator Konsep Diri
 
-Klien didorong untuk memulai diskusi dan percaya bahwa klien diharapkan melakukan hal tersebut oleh perawat. “Apakah ada sesuatu yang ingin kamu bicarakan?” adalah salah satu contohnya. "Apakah ada yang sedang kamu pertimbangkan?. 
+Konsep diri diantaranya yaitu fisiologis, psikologis, psiko-sosiologis, serta psiko-spiritual (Muhammad Surya, 2014).
 
-17.Mendorong klien untuk melanjutkan diskusi. 
+1. Fisiologis
 
-Memungkinkan klien untuk mengarahkan sebagian besar diskusi. Sebagai ilustrasi: “.. Lanjutkan.. Lalu..”. "Sepertinya ini topik yang menarik. Coba kita bahas lebih lanjut". 
+Aspek fisiologis dalam diri berkaitan dengan unsur-unsur, seperti warna kulit, bentuk, berat atau tinggi badan, raut muka, memiliki kondisi badan yang sehat, normal/ cacat dan lain sebagainya. Karakteristik
 
-18.Berbagi persepsi 
+mempengaruhi bagaimana seseorang menilai diri sendiri, demikian pula tak dipungkiri orang lain pun menilai seseorang diawali dengan penilaian terhadap hal-hal yang bersifat fisiologis. Walaupun belum tentu benar masyarakat sering kali melakukan penilaian awal terhadap penilaian fisik untuk dijadikan
 
-Meminta klien untuk memverifikasi pemahaman perawat tentang apa yang dipikirkan atau dirasakan klien. Misalnya: “Kamu tersenyum, tapi menurutku kamu sangat marah padaku.” 
+sebagian besar respon perilaku seseorang terhadap orang lain.
 
-19.Mengatur waktu dan peristiwa secara berurutan. 
+2. Psikologis
 
-Mencoba membantu pelanggan dan perawat dalam menempatkan segala sesuatunya dalam perspektif. 'Saat kuku kaki dipotong, apakah terasa ada luka hingga terlihat darah?' adalah salah satu contohnya. 
+Aspek-aspek psikologis meliputi tiga hal yaitu:
 
-20.Menganjurkan klien untuk menguraikan persepsi. 
+   - a. Kognitif (kecerdasan, minat, dan bakat, kreativitas, kemampuan konsentrasi).
 
-Perawat perlu mempertimbangkan situasi dari sudut pandang klien. Perawat perlu mewaspadai potensi tanda-tanda kecemasan. Misalnya: “Coba jelaskan bagaimana luka ini bisa terjadi”. 
+   - b. Afeksi (ketahanan, ketekunan, keuletan kerja, motivasi berprestasi, toleransi stress)
 
-137 
+   - c. Konasi (kecepatan dan ketelitian kerja, coping stress, resilliensi).
 
-21. _Reflection_ 
+3. Psiko-Sosiologis
 
-Memberikan klien kesempatan untuk berkomunikasi dan menerima pikiran dan emosi mereka sebagai bagian alami dari diri mereka. 
+Konsep diri sosial, yaitu persepsi pikiran, perasaan, dan evaluasi seseorang terhadap kecenderungan sosial yang ada pada dirinya sendiri, berkaitan dengan kapasitasnya dalam berhubungan dengan dunia di luar dirinya, perasaan mampu dan berharga dalam lingkup interaksi sosialnya. Konsep diri dapat dianggap positif apabila individu merasa sebagai pribadi yang hangat, penuh keramahan, memiliki minat terhadap orang lain, memiliki sikap empati, supel, merasa diperhatikan, memiliki sikap tenggang rasa, peduli akan nasib orang lain, dan aktif dalam berbagai kegiatan sosial di lingkungannya.
 
-- **I. Hubungan Perawat dengan Klien (** **_The Helping Relationship_ ) dalam Komunikasi Terapeutik** 
+4. Psiko-Spiritual
 
-   **1. Pengertian** 
+Aspek spiritual meliputi tiga unsur yaitu ketaatan beribadah, kesetiaan berdo’a, dan berpuasa serta kesetiaan menjalankan ajaran agama. Diri yang berhubungan dengan aspek spiritual ini bersifat vertikal yang artinya keberadaan individu masih berhubungan erat dengan Tuhan.
 
-Terdapat beberapa hubungan yang perlu dibedakan dengan hubungan terapeutik (George, 2022) yaitu: 
+Lebih lanjut dapat dijelaskan bahwa konsep diri terdiri beberapa aspek yang meliputi:
 
-- a. Hubungan sosial adalah hubungan yang terutama dimulai dengan tujuan persahabatan, sosialisasi, kesenangan atau menyelesaikan suatu tugas. Kebutuhan timbal balik terpenuhi selama interaksi sosial. Tidak ada tujuan atau fokus yang telah ditentukan sebelumnya dalam suatu hubungan, dan kelanjutan hubungan tidak ditentukan sejak awal. 
+1. Pemahaman
 
-- b. _Intimate relationship_ adalah sebuah hubungan antara dua individu yang berkomitmen satu sama lain, saling memperhatikan dan menghormati, terjadi antara dua individu yang memiliki komitmen emosional satu sama lain, hubungan ini menjadi fokus dasar pernikahan dan hubungan tipe pasangan lainnya. 
+Pemahaman individu terhadap kelebihan serta
 
-c. _Therapeutic relationship_ . Berbeda dengan hubungan sosial dan romantis, hubungan terapeutik melibatkan perawat memanfaatkan keterampilan komunikasinya, pemahaman tentang perilaku manusia, dan kekuatan pribadi untuk mendukung kemajuan berpusat pada pikiran, perasaan, dan pengalaman pasien. Interaksi sengaja dibangun, dipelihara, dan dilaksanakan dengan tujuan membantu pasien memperoleh keterampilan 
+kekurangan yang dimilikinya. Pemahaman tersebut juga berkaitan dengan apa yang diketahui mengenai diri, termasuk dalam hal ini jenis kelamin, suku bangsa,
 
-138 
+pekerjaan, usia, dan sebagainya. Individu saling memberikan julukan tertentu pada dirinya.
 
-koping adaptasi. _The helping relationship_ adalah hubungan yang saling menguntungkan antara perawat dan klien dikenal sebagai komunikasi terapeutik, dan ini berpusat pada membantu pasien mencapai tujuan penyembuhan mereka dengan memperhatikan kebutuhan mereka dan 
+2. Penghargaan
 
-139 
+Pemahaman individu terhadap kelebihan serta kekurangan yang dimilikinya. Pemahaman tersebut juga berkaitan dengan apa yang diketahui mengenai diri, termasuk dalam hal ini jenis kelamin, suku bangsa, pekerjaan, usia, dan sebagainya. Individu saling memberikan julukan tertentu pada dirinya.
 
-meningkatkan kemandirian, rasa nilai, dan kesejahteraan umum. 
+3. Penilaian
 
-**2. Prinsip dasar** **_the helping relationship_** Hubungan saling percaya antara perawat dan 
+Penilaian mencakup unsur evaluasi, seberapa besar individu menyukai diri sendiri. Semakin besar ketidak-sesuaian antara gambaran tentang diri yang ideal dan yang aktual maka akan semakin rendah harga diri individu. Sebaliknya, orang yang punya harga diri tinggi akan menyukai siapa dirinya, apa yang dikerjakannya dan sebagainya. Dapat dikatakan dalam hal ini bahwa dimensi penilaian merupakan komponen pembentukan konsep diri yang cukup signifikan.
 
-klien adalah kunci dari komunikasi terapeutik. Agustina dan Isti (2022) menyebutkan prinsip hubungan perawat-pasien adalah: 
+4. Keyakinan Diri
 
-   - a. Hubungan perawat dengan klien adalah hubungan terapeutik yang saling menguntungkan. “ _humanity of nurse and clients_ ” adalah landasan interaksi ini. Selain sebagai hubungan antara perawat dan pasiennya, hubungan perawat-klien juga merupakan hubungan antar manusia yang terhormat. 
+Keyakinan diri yaitu enggambarkan sejauhmana keyakinan individu dalam menilai diri sendiri (Muhammad Surya, 2014). Aspek yang digunakan untuk memahami konsep diri dalam penelitian ini adalah pemahaman, penilaian, keyakinan diri dan penghargaan.
 
-   - b. Perawat menghargai individualitas klien. Karena setiap orang mempunyai kepribadian yang berbeda, perawat harus mempertimbangkan variasi latar belakang budaya, riwayat keluarga, dan karakteristik individu untuk memahami emosi dan perilaku klien. 
+###### E. Faktor yang Mempengaruhi Konsep Diri
 
-   - c. Setiap komunikasi harus mampu menjunjung harga diri baik pengirim maupun penerimanya; dalam hal ini, perawat harus mampu mempertahankan dirinya dan dirinya sendiri. 
+Hubungan atau interaksi remaja dalam proses perkembangan konsep diri tergantung oleh berbagai faktor. Hal-hal tersebut lah yang mendasari terbentuknya konsep diri seorang remaja baik itu cenderung positif atau negatif. Dengan berbagai pertimbangan, peneliti hanya mengambil tiga faktor yang sekiranya paling berpengaruh
 
-   - d. Mengembangkan hubungan saling percaya antara perawat dan pasien merupakan prasyarat untuk pemecahan masalah dan menawarkan solusi alternatif. 
+terhadap konsep diri seorang remaja. Faktor tersebut adalah keluarga, teman sebaya, dan sekolah.
 
-**3. Karakteristik perawat yang dapat memfasilitasi tumbuhnya hubungan yang Terapeutik.** 
+1. Faktor keluarga dipilih karena keluarga merupakan tempat pertama bagi individu melakukan kontak dan komunikasi pertamanya sebelum ia mengenal masyarakat. Calhoun dan Acocella mengungkapkan bahwa “keluarga merupakan salah satu faktor yang sangat mempengaruhi konsep diri remaja. Interaksi individu dengan orang tua dan keluarganya secara memadai akan memungkinkan individu mengembangkan pengalaman-pengalaman dan penyesuaian dirinya.
 
-Untuk mendorong pengembangan hubungan terapeutik, perawat perlu memiliki kualitas berikut: Kejujuran; Kejelasan; Ekspresi; bersifat konstruktif; Simpati tidak sama dengan empati. mampu melihat 
+2. Faktor teman sebaya. Kelompok teman sebaya merupakan lingkungan sosial pertama dimana remaja belajar untuk hidup bersama dengan orang lain yang bukan anggota keluarganya. Selain itu kelompok teman sebaya merupakan suatu kelompok yang memiliki ciri, norma, kebiasaan yang berbeda jauh dengan apa yang terdapat dalam keluarga, sehingga di dalam berinteraksi dengan orang lain, remaja diharapkan akan mendapatkan suatu perkembangan yang baik dalam pola berpikir menuju proses menemukan jati diri.
 
-140 
+3. Faktor sekolah. Sekolah merupakan salah satu sarana remaja dalam berinteraksi selain dengan keluarga dan teman sebaya. Remaja yang bersekolah memperoleh bermacam-macam pengalaman, di samping hal-hal yang diberikan oleh orang tuanya di rumahnya yang ruang lingkupnya tidak begitu luas. Hurlock menekankan bahwa “guru, kegiatan belajar mengajar, kegiatan ekstrakurikuler, dan pengaruh teman sebaya merupakan faktor yang menentukan penyesuaian diri yang baik di sekolah (Asti Rahmawati, 2018).
 
-permasalahan dari sudut pandang klien; mampu menerima klien apa adanya; peka terhadap emosi klien; Tidak mudah terpengaruh oleh riwayat klien atau perawat (Agustina dan Isti, 2022). 
+###### F. Rentang Respon Konsep Diri
 
-141 
+Berikut rentang respon harga diri rendah menurut Imelisa
 
-- a. Kejujuran: ketika seseorang terbuka dan merespons dengan tulus, mereka mendapatkan kepercayaan dari orang lain. 
+###### _et al_ ., (Imelisa, 2021):
 
-- b. Tidak membingungkan dan ekspresif, menggunakan bahasa yang dapat dipahami klien dan dilengkapi dengan isyarat nonverbal yang sesuai dari perawat bersikap positif dalam memandang masalah klien dan membangun hubungan saling percaya, bersifat hangat, penuh perhatian dan penghargaan terhadap klien. 
+1. Aktualisasi diri
 
-- c. Sikap empati, perawat mampu merasakan permasalahan klien dan mencarikan solusi pemecahan masalah. 
+Pernyataan diri yang dapat diterima tentang keyakinan diri yang positif dengan latar belakang pengalaman hidup yang sukses dan dapat di terima.
 
-- d. Orientasi pada klien, memandang klien dari sudut pandang klien dan fokus intervensi dan komunikasi berdasarkan masalah klien, mendengarkan penuh perhatian dengan berlandaskan sikap _caring_ 
+2. Konsep diri positif
 
-- e. Menerima apa adanya, perawat sebagai _helper_ menerima pasien apa adanya, menerima menghargai nilai yang dipegang klien. 
+Bagimana seseorang memandang apa yang ada pada dirinya meliputi citra dirinya, ideal dirinya, harga dirinya, penampilan peran, serta identitas dirinya secara positif.
 
-- f. Sensitif terhadap permasalahan klien, perawat mampu mengenali perasaan klien dan menghormati serta menghargai harkat dan martabat klien. 
+3. Harga diri rendah
 
-- g. Tidak terpengaruh dalam situasi dan kondisi masa lalu perawat dan pasien. 
+Indivisu tersebut cenderung memiliki penilaian diri yang negative dan menganggap dirinya lebih rendah daripada orang lain. Individu yang kurang harga diri sering mengkritik diri sendiri dan mengucapkan kata-kata negative seperti “saya bodoh”, “saya tidak bisa”, “saya lebih rendah daripada dia”, dan sebagainya.
 
-142 
+4. Kerancuan identitas
 
-###### **DAFTAR PUSTAKA** 
+Kegagalan individu dalam mengintegrasikan aspek-aspek identitas masa kanak-kanak ke dalam kematangan aspek psikososial kepribadian pada masa dewasa yang harmonis.
 
-- Indrawati dan Tatik (2023) Komunikasi dalam keperawatan. Jakarta 
+5. Depersonalisasi
 
-   - : EGC 
+Perasaan yang tidak realistis dan asing terhadap diri sendiri yang berhubungan dengan kecemasan, kepanikan serta tidak dapat membedakan dirinya dengan orang lain.
 
-- Sarfika riska, estika, & windy. (2018). _Buku Ajar eperawatan Dasar_ . 
+###### G. Aspek-Aspek Konsep Diri
 
-Andalas University Press. 
+- Konsep diri mrmiliki beberapa aspek yaitu (Marliana, 2021) : 1. Pengetahuan
 
-- Sherko, E., Eugjen, S. and Erinda, L. (2013) ‘Therapeutic communication.’, _Jahr – European Journal of Bioethics_ , 4(7), pp.457–466. Available at: https://doi.org/10.5005/jp/ books/10266_9. 
+Pengetahuan adalah apa yang kita ketahui tentang diri sendiri. Dalam benak kita ada satu daftar julukan yanh menggambarkan kita, usia, jenis kelamin,
 
-- Stuart dan Sundeen. (2017). _Buku Saku Keperawatan Jiwa_ . Jakarta: EGC. 
+kebangsaan, suku, dan pekerjaan.
 
-- Sumakul, E., Mingkid, E., & Randang, J. (2019), Peranan Komunikasi Terapeutik Perawat pada Anak Penderita Kanker di Yayasan Kasih Anak Kanker Indonesia Rsup Prof. Kandouw Manado, Acta Diurna Komunikasi, _Vol 1, No, 1-14._ 
+2. Harapan
 
-- Suryani, (2005). _Komunikasi Terapeutik Teori dan Praktik_ . Jakarta: Penerbit Buku Kedokteran EGC. 
+Harapan merupakan aspek Dimana individu mempunyai berbagai pandangan ke depan tentang siapa dirina, menjadi apa di masa mendatang, maka individu
 
-- Walyuni, L, (2024) Buku Ajar keperawatan jiwa. PT. Sonpedia Publising Indonesia 
+mempunyai harapan erhadap dirinya sendiri. Indivisu mempunyai harapan bagi dirinya sendiri untuk menjadi diri yang ideal.
 
-143 
+3. Penilaian
 
-## **BAB** 
+Individu berkedudukan sebagai penilai terhadap dirinya sendiri setiap hari. Penilai terhadap diri sendiri adalah pengukuran individu tentang keadaannya saat ini denga napa yang menurutnya dapat terjadi pada dirinya.
 
-# **ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN KONSEP DIRI 5** 
+###### H. Komponen Konsep Diri
 
-**Ira Ocktavia Siagian, M.Kep., Ns., Sp.Kep.J** 
+Komponen konsep diri menurut (Sunaryo, 2019) yaitu sebagai berikut :
 
-###### **A. Konsep Diri** 
+1. Citra tubuh
 
-Konsep diri adalah semua pikiran, keyakinan, dan kepercayaan yang merupakan pengetahuan individu tentang dirinya dan memengaruhi hubungannya dengan orang lain. Konsep diri tidak terbentuk waktu lahir, tetapi dipelajari sebagai hasil pengalaman unik seseorang dalam dirinya sendiri, dengan orang terdekat, dan dengan realitas dunia (Stuart, 2012). 
+Citra tubuh adalah sikap, persepsi, keyakinan dan pengetahuan individu secara sadar atau tidak sadar terhadap tubuhnya yaitu ukuran, bentuk, struktur, fungsi, keterbatasan, makna dan objek yang kontak secara terus menerus baik masa lalu maupun sekarang.
 
-Konsep diri merujuk pada pandangan, pemahaman, dan perasaan seseorang tentang dirinya sendiri. Ini mencakup bagaimana seseorang melihat dirinya dalam berbagai aspek, seperti kepribadian, kemampuan, nilai, dan peran sosial yang dimiliki. Konsep diri berkembang melalui interaksi sosial dan pengalaman hidup, serta dipengaruhi oleh faktor internal (seperti keyakinan dan perasaan pribadi) dan eksternal (seperti penilaian orang lain atau norma sosial). Konsep diri yang positif biasanya dikaitkan dengan rasa percaya diri dan kesehatan mental yang baik, sedangkan konsep diri yang negatif dapat mempengaruhi kesejahteraan emosional dan hubungan sosial seseorang. 
+2. Identitas Diri
 
-144 
+Identitas diri adalah kesadaran akan keunikan diri sendiri yang bersumber dari penilaian dan observasi diri sendiri. Identitas ditandai dengan kemampuan memandang diri sendiri berbeda dengan orang lain, mempunyai percaya diri, dapat mengontrol diri dan mempunyai persepsi tentang peran serta citra diri.
 
-Konsep diri adalah persepsi keseluruhan yang dimiliki seseorang mengenai dirinya sendiri. Menurut Desmita konsep diri adalah gagasan tentang diri sendiri yang mencakup keyakinan, pandangan dan penilaian seseorang terhadap dirinya sendiri. Konsep diri dapat diartikan sebagai persepsi, 
+3. Peran Diri
 
-145 
+Peran diri adalah seperangkat perilaku yang diharapkan secara sosial yang berhubungan dengan fungsi individu pada berbagai kelompok sosial, tiap individu mempunyai berbagai peran yang terintegrasi dalam pola individu.
 
-keyakinan, prasaan atau sikap seseorang tentang dirinya (Muhammad Hamdi, 2016).Senada dengan pendapat di atas, Mohamad Surya menjelaskan bahwa konsep diri merupakan pandangan mengenai diri sendiri yang bersumber dari satu perangkat keyakinan dan sikap terhadap dirinya sendiri (Muhammad Surya, 2014). 
+4. Ideal diri
 
-Konsep diri dapat diartikan sebagai suatu sikap memandang diri sendiri sebagaimana adanya dan memperlakukannya secara baik disertai rasa senang serta bangga sambil terus mengusahakan kemajuannya. Selanjutnya, dijelaskan bahwa menerima diri sendiri perlu kesadaran dan kemauan melihat fakta yang ada pada diri, baik fisik maupun psikis, sekaligus kekurangan dan ketidak sempurnaan, tanpa ada kekecewaan. Tujuannya untuk merubah diri lebih baik. 
+Persepsi individu tentang bagaimana dia harus berperilaku bedasarkan standar, tujuan, keinginan atau nilai pribadi tertentu. Sering disebut bahwa ideal diri sama dengan cita - cita, keinginan, harapan tentang diri sendiri.
 
-Konsep diri adalah sikap yang pada dasarnya merasa puas dengan diri sendiri, kualitas-kualitas dan bakat-bakat sendiri, serta pengetahuan-pengetahuan akan keterbatasan-keterbatasan sendiri. Konsep diri ini mengandaikan adanya kemampuan diri dalam psikologis seseorang, yang menunjukkan kualitas diri. Hal ini berarti bahwa tinjauan tersebut akan diarahkan pada seluruh kemampuan diri yang mendukung. Kesadaran diri akan segala kelebihan dan kekurangan diri haruslah seimbang dan diusahakan untuk saling melengkapi satu sama lain, sehingga dapat menumbuhkan kepribadian yang sehat (Chaplin J.P, 2015). 
+5. Harga diri
 
-Hurlock menambahkan bila individu hanya melihat dari satu sisi saja maka tidak mustahil akan timbul kepribadian yang timpang, semakin individu menyukai dirinya maka ia akan mampu menerima dirinya dan ia akan semakin diterima oleh orang lain yang mengatakan bahwa individu dengan penerimaan diri yang baik akan mampu menerima karakter-karakter alamiah dan tidak 
+Harga diri merupakan penilaian individu tentang pencapaian diri dengan menganalisa seberapa jauh perilaku sesuai ideal diri. Pencapaian ideal diri atau cita-cita atau harapan langsung menghasilkan perasaan berharga.
 
-146 
+- **I. Asuhan Keperawatan pada Harga Diri Rendah**
 
-mengkritik sesuatu yang tidak bisa diubah lagi (Elisabeth Hurlock, 1997). 
+   1. Pengkajian : Kaji tanda dan gejala serta penyebab harga diri rendah
 
-Dijelaskan pula oleh Handayani, Ratnawati, dan Helmi, konsep diri adalah sejauh mana seseorang dapat menyadari dan mengakui  karakteristik  menyalahkan orang  lain,  serta 
+   2. Diagnosis : Jelaskan proses terjadinya harga diri rendah
 
-147 
+   3. Tindakan keperawatan :
 
-mempunyai keinginan yang terus menerus untuk mengembangkan diri. Konsep diri mengacu pada kepuasan individu atau kebahagiaan terhadap diri, dan dianggap perlu untuk kesehatan mental. 
+      - a. Diskusikan kepada klien aspek positif dan kemampuan yang pernah dan masih dimiliki.
 
-Konsep diri melibatkan pemahaman diri, kesadaran yang realistis, memahami kekuatan dan kelemahan seseorang. Sehingga menghasilkan perasaan individu tentang dirinya, bahwa ia bernilai unik. Calhoun dan Acocella menjelaskan bahwa konsep diri berhubungan dengan konsep diri yang positif, dimana dengan konsep diri yang positif, seseorang dapat menerima dan memahami fakta-fakta yang begitu berbeda dengan dirinya. 
+      - b. Bantu menilai aspek positif dan kemampuan yang masih dimiliki dan dapat digunakan atau dilakukan klien
 
-Cara seseorang melihat dan berperilaku terhadap dirinya sendiri disebut konsep diri. Konsep diri merupakan inti dari kepribadian seseorang dan sangat penting untuk menentukan dan mengarahkan perkembangan kepribadian dan perilaku seseorang di lingkungannya (Iriastuti, 2022). 
+      - c. Bantu klien memilih aspek positif atau kemampuan yang akan dilatih.
 
-Menurut Fitts (dalam Sari, 2023), dimensi konsep diri membagi konsep diri mrnjadi dua dimensi utama. Dimensi internal, atau kerangka acuan internal, adalah penilaian seseorag terhadap dirinya sendiri berdasarkan dunia di dalam dirinya. Dimensi ini terdiri dari tiga jenis, yaitu : Diri identitas, atau identitas diri, adalah aspek paling mendasar dari dimensi konsep diri dan mengacu pada pertanyaan “siapakah saya?” dalam pertanyaan tersebut tercakup symbol-simbol yang diberikan pada diri oleh individu yang bersangkutan untuk menggambarkan dirinya dan membangun identitasnya. 
+      - d. Latih klien dalam aspek positif atau kemampuan yang dipilih dengan motivasi yang positif
 
-Diri perilaku ( _Behaviour sef_ ) merupakan persepsi individu tentang tingkah lakunya, yang berisikan segala kesadaran mengenai “Apa yang dilakukan oleh diri”. Bagian ini berkaitan erat dengan identitas. Diri penerima 
+      - e. Berikan pujian untuk setiap kegiatan yang dilakukan dengan baik
 
-148 
+      - f. Fasilitasi klien untuk dapat bercerita tentang keberhasilannya
 
-atau penilaian ( _judging self_ ) diri penilai berfungsi sebagai pengamat, penentu standar, dan evaluator. Kedudukannya adalah sebagai perantara (mediator) antara diri sendiri dan diri perilaku. Manusiacenderung memberikan penilaian terhadap apa yang dipersepsikannya. 
+      - g. Bantu klien untuk membuat jadwal latihan
 
-149 
+      - h. Bantu klien menilai manfaat latihan yang dilakukan
 
-Penilaian ini lebih berperan daam menentukan tindakan apa yang akan ditampilkannya (Sari, 2021). 
+###### DAFTAR PUSTAKA
 
-Pada dimensi eksternal, individu menilai dirinya melalui hubungan dan aktivitas sosialnya, nilai-nilai yang dianutnya, serta hal-hal lain diluar dirinya. Dimensi ini merupakan suatu hal yang luas, misalnya diri yang berkaitan dengan sekolah, organisasi, agama,dan lain sebagainya. Dimensi ini dibedakan atas 5 bentuk, yaitu : diri fisik menyangkut persepsi seseorang terhadap kadaan dirinya secara fisik. Dalam hal ini terlihat persepsi seseorang mengenai kesehatan dirinya, penampilan dirinya (Cantik, jelek, menarik, tidak menarik) dan keadaan tubuhnya (Tinggi, pendek, gemuk, kurus) (Dewi, 2021). 
+- Alin Riwayati. (2010) _Hubungan Kebermaknaan Hidup Dengan Penerimaan Diri Pada Orang Tua Yang Memasuki Lansia_ . UIN Malang.
 
-Diri etik-moral merupakan persepsi seseorang terhadapdirinya dilihat dari standart pertimbangan nilai moral dan etika. Hal ini menyangkut persepsi seseorang akan kehidupan agamanya, yang meliputi Batasan baik dan buruk. Diri pribadi merupakan perasaan atau persepsi seseorang tentang keadaan pribadinya. Hal ini tidak dipengaruhi oleh kondisi fisik atau hubungan dengan orang lain, tetapi dipengaruhi oleh sejauh mana individu merasa puas terhadap pribadinya atau merasa dirinya sebagai pribadi yang tepat (Pitoy _et al._ , 2023). 
+- Asti Rahmawati. (2018). _“Faktor Determinan Konsep Diri Siswa Kelas VIII SMP Se Kota Semarang.”_ Universitas Negeri Semarang.
 
-Diri keluarga menunjukkan perasaan dan harga diri seseorang dala keududkannya sebagai anggota keluarg. Bagian mennunjukkan seberapa jauh seseorang merasa kuat terhadap dirinya sebagai anggota keluarga, serta terhadap peran maupun fungsi yang dijalankannya sebagai anggota dari suatu keluarga. Diri sosial merupakan penilaian individu terhadap interaksi dirinya dengan orang lain maupun lingkungan disekitarnya (Radjak _et al._ , 2024). 
+- Budi Anna Keliat, dkk (2019) Asuhan Keperawatan Jiwa. Jakarta. EGC
 
-150 
+- Chaplin J.P. (2015). _Kamus Lengkap Psikologi_ . Raja Grafindo
 
-###### **B. Ciri-Ciri Konsep Diri** 
+Persada. Elisabeth Hurlock. (1997). _Adolecent Development_ . International
 
-Konsep diri pada setiap individu terhadap dirinya sendiri cenderung tidak sama antara yang satu dengan yang lainnya. Menurut Johnson David ciri-ciri orang yang menerima dirinya adalah sebagi berikut: 
+   - Student.
 
-151 
+- Imelisa, R. et al. (2021). _Keperawatan Kesehatan Jiwa Psikososial_ . Edu Publisher.
 
-###### **1. Menerima diri sendiri apa adanya** 
+- Marliana, A. (2021). _Gambaran Konsep Diri Pada Gay Dengan HIV_ . Angewandte Chemie International Edition.
 
-Memahami diri ditandai dengan perasaan tulus, nyata, dan jujur menilai diri sendiri. Kemampuan seseorang untuk memahami dirinya tergantung pada kapasitas intelektualnya dan kesempatan menemukan dirinya. Individu tidak hanya mengenal dirinya tapi juga menyadari kenyataan dirinya. Konsep diri tersebut berjalan beriringan, semakin menerima dirinya. Jika seorang individu mau menerima dirinya apa adanya, maka individu tersebut bisa akan lebih menghargai dirinya sendiri, dan memberitahu orang lain bahwa mereka seharusnya mau menerima dan menghormati dirinya apa adanya. Individu tersebut juga mampu untuk menerima orang lain dan tidak menuntut bahwa mereka harus mencoba untuk menyamai dirinya. Menerima diri sendiri berarti merasa senang terhadap apa dan siapa dirinya sesungguhnya (Matthews D. Wayne, 1993). 
+- Matthews D. Wayne. (1993). _Aceptance Of Self And Others_ . Extension Service.
 
-###### **2. Tidak menolak dirinya sendiri, apabila memiliki kelemahan dan kekurangan** 
+- Muhammad Hamdi. (2016). _Teori Kepribadian_ . Alfabeta.
 
-Sikap atau respon dari lingkungan membentuk sikap terhadap diri seseorang. Individu yang mendapat sikap yang sesuai dan menyenangkan dari lingkungannya, cenderung akan menerima dirinya. Tidak menolak diri adalah suatu sikap menerima kenyataan diri sendiri, tidak menyesali diri sendiri, siapakah kita dulu maupun sekarang, tidak membenci diri sendiri, dan jujur pada diri sendiri. Kelebihan adalah suatu kemampuan karakteristik atau ciri tentang diri kita yang kita anggap lebih baik dari pada kemampuan-kemampuan atau aspek-aspek lain dalam diri kita. Jadi salah satu penyebab kenapa kita sulit menerima kelebihan kita, kadang kala karena memang 
+Muhammad Surya. (2014). _Psikologi Guru Konsep Dan Aplikasi_ .
 
-152 
+Alfabeta.
 
-kita menginginkan bisa mendapatkan lebih dalam hal itu, maunya lebih dalam hal yang lain. 
+- Sunaryo. (2019). _Studi Kasus Pasien Gangguan Konsep Diri : Harga Diri Rendah Situasional diruang melati RSUD Bangil_ .
 
-Kekurangan adalah kemampuan yang sebenarnya diharapkan untuk lebih baik dari kondisi sesungguhnya namun ternyata tidak. Jadi yang kita anggap kurang, biasanya  adalah  hal  yang  kita  inginkan  lebih baik. 
+Supratiknya A. (2017). _Komunikasi Antar Pribadi_ .
 
-153 
+Kanisius. Suryani. (n.d.). _Konsep Diri Siswa Di MAN 3_
 
-Kekurangan ini biasanya melahirkan rasa malu dan rasa minder. 
+_Medan_ .
 
-**3. Memiliki keyakinan bahwa untuk mencintai diri sendiri, maka seseorang tidak harus dicintai oleh orang lain dan dihargai oleh orang lain.** 
+## BAB
 
-Yakni seseorang yang dapat mengidentifikasi dirinya sendiri atau pun dengan orang lain serta memiliki penyesuaian diri yang baik, maka cenderung dapat menerima dirinya dan dapat melihat dirinya sama dengan apa yang dilihat orang lain pada dirinya. Individu tersebut cenderung memahami diri dan menerima dirinya, karena sesungguhnya seorang individu membutuhkan dirinya sendiri untuk dicintai. Mencintai diri sendiri dengan menerima segala kekurangan yang ada pada diri sendiri, memaafkan kesalahan-kesalahan yang telah diperbuat, dan menghargai setiap apa yang ada dan telah dicapai, adalah merupakan sebuah kekuatan besar untuk membangun diri dan berarti memiliki penghormatan tertinggi bagi pikiran, tubuh, dan jiwa. Menghargai diri sebagai ciptaan Tuhan membuat kita tetap rendah hati walaupun telah diberi kesempatan menikmati banyak kesuksesan. 
+# ASUHAN KEPERAWATAN PADA PASIEN DENGAN KEHILANGAN 6
 
-Menghargai diri sebagai ciptaan Tuhan juga dapat membuat kita lebih tegar dalam menyikapi kelemahan kita. Semua ciptaan Tuhan adalah sempurna menurut fungsi dan tanggung jawab yang kita emban dalam hidup ini. Kita tidak perlu meratapi diri dalam menghadapi kelemahan yang tidak bisa diperbaiki (Supratiknya A, 2017). Kelemahan ini membuat kita mendapat kesempatan melihat hal-hal lain yang bisa kita lakukan bukan terpaku pada hal-hal yang tidak bisa kita lakukan lagi. 
+###### Rista Islamarida, S.Kep., Ns., M.Kep.
 
-154 
+###### A. Kehilangan
 
-**4. Untuk merasa berharga, maka seseorang tidak perlu merasa benar-benar sempurna** 
+###### 1. Definisi Kehilangan
 
-Individu yang mempunyai konsep diri yang stabil akan melihat dirinya dari waktu secara konstan dan tidak mudah berubah-ubah. Konsep diri yang tidak stabil, yaitu individu yang pada waktu tertentu memandang dirinya 
+Kehilangan merupakan keadaan individu yang berpisah dengan sesuatu yang sebelumnya ada atau dimiliki, baik Sebagian maupun keseluruhan. Kehilangan juga diartikan sebagai pengalaman yang pernah dan akan dialami setiap individu selama rentang kehidupannya baik sementara waktu maupun selamanya, dapat terjadi secara bertahap maupun tibatiba. Kehilangan dapat terjadi karena objek yang bersifat aktual, dipersepsikan, atau sesuatu yang diantisipasi. Objek tersebut dapat berupa objek eksternal, orang yang berarti, lingkungan, aspek diri atau aspek kehidupan (Suteja, 2017).
 
-155 
+Kehilangan merupakan situasi aktual maupun potensial yang bisa dialami oleh setiap individu ketika berpisah dari sesuatu yang sebelumnya ada menjadi tidak ada. Kehilangan merupakan pengalaman yang pasti dialami oleh setiap individu dalam rentang kehidupannya. Sejak lahir, individu pasti memiliki pengalaman kehilangan dan akan mengalaminya
 
-secara positif dan pada waktu yang lain secara negatif akan gagal mendapatkan gambaran yang jelas tentang dirinya yang seharusnya. Memandang diri secara positif merupakan sikap mental yang melibatkan proses memasukan pikiran-pikiran, katakata, dan gambarangambaran yang konstrucktive (membangun) bagi perkembangan pikiran anda. Pikiran positif menghadirkan kebahagiaan, suka cita, kesehatan, serta kesuksesan dalam setiap situasi dan tindakan. Apapun yang pikiran anda harapkan, pikiran positif akan mewujudkannya, berpikir positif juga merupakan sikap mental yang mengharapkan hasil yang baik serta menguntungkan (Alin Riwayati, 2010). 
+kembali dalam bentuk yang berbeda. Setiap individu akan bereaksi terhadap pengalaman atau proses kehilangan yang dialaminya. Respon kehilangan selanjutnya yang dihadapi akan dipengaruhi respon individu
 
-Menurut Brooks dan Emmart, orang yang memiliki konsep diri positif menunjukkan karakteristik sebagai berikut: 
+terhadap kehilangan sebelumnya (Yusuf, Fitriasari and Nihayati, 2015)
 
-1. Merasa mampu mengatasi masalah. Pemahaman diri terhadap kemampuan subyektif untuk mengatasi persoalan-persoalan objektif yang dihadapi. 
+###### 2. Tanda dan Gejala Kehilangan
 
-2. Merasa setara dengan orang lain. Pemahaman bahwa manusia dilahirkan tidak dengan membawa pengetahuan dan kekayaan. Pengetahuan dan kekayaan didapatkan dari proses belajar dan bekerja sepanjang hidup. Pemahaman tersebut menyebabkan individu tidak merasa lebih atau kurang terhadap orang lain 
+Menurut Yusuf, Fitryasari dan Nihayati (2015) yaitu :
 
-3. Menerima pujian tanpa rasa malu. Pemahaman terhadap pujian, atau penghargaan layak diberikan terhadap individu berdasarkan dari hasil apa yang telah dikerjakan sebelumnya. 
+- a. Ungkapan kehilangan
 
-4. Merasa mampu memperbaiki diri. Kemampuan untuk melakukan proses refleksi diri untuk memperbaiki perilaku yang dianggap kurang. 
+- b. Menangis
 
-5. Memiliki keyakinan bahwa dia mampu untuk 
+- c. Gangguan tidur
 
-156 
+- d. Kehilangan nafsu makan
 
-menghasilkan kerja yang berguna. 
+- e. Sulit berkonsentrasi
 
-157 
+- f. Karakteristik kehilangan yang berkepanjangan :
 
-###### **C. Tahap-Tahap Perkembangan Konsep Diri** 
+   - 1) Mengingkari kenyataan kehilangan terjadi dalam waktu yang lama
 
-Konsep diri terbentuk dalam waktu yang relatif lama, dan pembentukan ini tidak bisa diartikan bahwa reaksi yang tidak biasa dari seseorang dapat mengubah konsep diri. Konsep diri terbentuk berdasarkan persepsi seseorang tentang sikap orang lain terhadap dirinya. Konsep diri padadasarnya tersusun atas berbagai tahapan. Yang paling dasar adalah konsep diri primer, yaitu konsep diri yang terbentuk atas dasar pengalamannya terhadap lingkungan terdekatnya, yaitu lingkungan rumahnya sendiri. 
+   - 2) Sedih berkepanjangan
 
-Dalam kaitan ini, konsep diri menurut Erikson sebagaimana yang dikutip oleh Djaali berkembang melalui lima tahap, yaitu sebagai berikut: 
+   - 3) Adanya gejala fisik yang berat
 
-1. Perkembangan dari sense of trust vs sense of mistrust, pada anak usia 1½-2 tahun. Melalui hubungan dengan orang tuanya anak akan mendapat kesan dasar apakah orang tuanya merupakan pihak yang dapat dipercaya atau tidak. Apakah ia yakin dan merasa bahwa orang tuanya dapat memberi perlindungan dan rasa aman bagi dirinya pada diri anak akan timbul rasa percaya terhadap orang dewasa, yang nantinya akan berkembang menjadi berbagai perasaan yang sifatnya positif. 
+   - 4) Keinginan untuk bunuh diri
 
-2. Perkembangan dari sense of anatomy vs shame and doubt, pada anak usia 2- 4 tahun. Yang terutama berkembang pesat pada usia ini adalah kemampuan motorik dan berbahasa, yang keduanya memungkinkan anak menjadi lebih mandiri (autonomy). Apabila anak diberi kesempatan untuk melakukan sesuatu menurut kemampuannya, sekalipun kemam-puannya terbatas, tanpa terlalu banyak ditolong apalagi dicela, maka kemandirian pun akan terbentuk. Sebaliknya ia sering merasa malu dan ragu-ragu bila tidak memperoleh 
+###### 3. Tipe Kehilangan
 
-158 
+Menurut Prabowo (2014), tipe kehilangan dibagi menjadi 1, yaitu :
 
-   - kesempatan membuktikan kemampuannya. 
+- a. Aktual/Nyata, tipe kehilangan ini merupakan kehilahan yang mudah diidentifikasi oleh orang lain. Contoh dari tipe kehilangan ini adalah amputasi, kematian orang yang dicintai
 
-3. Perkembangan dari sense of initiative vs sense of guilt, pada anak usia 4-7 tahun. Anak usia 4-7 tahun selalu menunjukkan perasaan ingin tahu, begitu juga sikap ingiin menjelajah, mencoba-coba. Apabila anak terlalu sering mendapat 
+- b. Persepsi, tipe kehilangan ini adalah tipe kehilangan yang hanya dialami oleh seseorang dan sulit untuk dibuktikan. Contoh tipe kehilangan ini adalah seseorang yang berhenti bekerja/PHK yang menyebabkan perasaan kemandirian atau kebebasan dalam kerja menjadi menurun **.**
 
-159 
+###### 4. Jenis Kehilangan
 
-hukuman karena perbuatan tertentu yang didorong oleh perasaan 38 ingin tahu dan menjelajah tadi, keberaniannya untuk mengambil inisiatif akan berkurang. Yang nantinya berkembang justru adalah perasaan takut- takut dan perasaan bersalah. 
+Jenis kehilangan dibagi menjadi beberapa yaitu (Riyadi and Purwanto, 2015) :
 
-4. Perkembangan dari sense of industry vs inferiority, pada usia 7-11 atau 12 tahun. Ini masa anak ingin membuktikan keberhasilan dari usahanya. Mereka berkompetisi dan berusaha untuk bisa menunjukkan prestasi. Kegagalan yang berulang-ulang dapat mematahkan semangat dan menimbulkan perasaan rendah diri. 
+- a. Kehilangan orang yang dicintai. Kehilangan orang merupakan salah satu jenis kehilangan yang paling
 
-5. Perkembangan dari sense of identity diffusion, pada remaja. Remaja biasanya sangat besar minatnya terhadap dirinya sendiri. Biasanya mereka ingin memperoleh jawaban tentang siapa dan bagaimana dia. Dalam meneruskan jawabannya mereka akan mengumpulkan berbagai informasi yang berhubungan dengan konsep dirinya pada masa lalu. Apabila informasi kenyataan perasaan, dan pengalaman yang dimiliki mengenai diri sendiri tidak dapat diitegrasi hingga membentuk suatu konsep diri yang utuh, pada remaja akan terus-menerus bimbang dan tidak mengerti tentang dirinya sendiri (Suryani, n.d.). 
+membuat seseorang merasa stress. Kehilangan seseorang atau lebih spesifik terkait dengan kematian akan
 
-###### **D. Indikator Konsep Diri** 
+berdampak pada seseorang karena bentuk intensitas, keterikatan maupun jalinan yang sudah ada akan memberikan dampak emosional yang luar biasa pada individu tersebut.
 
-Konsep diri diantaranya yaitu fisiologis, psikologis, psiko-sosiologis, serta psiko-spiritual (Muhammad Surya, 2014). 
+- b. Kehilangan yang ada pada diri sendiri ( _loss of self_ ). Bentuk lain dari kehilangan diri adalah anggapan yang berkaitan dengan Kesehatan mental seseorang. Anggapan ini dapat meliputi perasaan terhadap keatraktidak, diri sendiri, fisik dan mental, peran diri dalam kehidupan serta dampaknya. Kehilangan aspek diri bisa bersifat sementara maupun menetap, bisa Sebagian maupun komplit. Contoh dari aspek yang dapat hilang dari diri seseorang adalah kehilangan pendengaran, penglihatan, ingatan maupun fungsi tubuh.
 
-1. Fisiologis 
+- c. Kehilangan objek eksternal. Kehilangan ini dapat berupa kehilangan milik sendiri maupun milik Bersama seperti uang, barang, bahkan pekerjaan. Perasaan kehilangan yang dialami individu terhadap benda tersebut bergantung pada arti dan kegunaan dari benda tersebut.
 
-Aspek fisiologis dalam diri berkaitan dengan unsur-unsur, seperti warna kulit, bentuk, berat atau tinggi badan, raut muka, memiliki kondisi badan yang sehat, normal/ cacat dan lain sebagainya. Karakteristik 
+- d. Kehilangan lingkungan yang dikenal. Bentuk kehilangan ini dapat diartikan sebagai terpisahnya individu dengan lingkungan yang sudah dikenal baik dari latar belakang keluarga dalam periode tertentu. Contoh dari kehilangan ini adalah pindah rumah.
 
-160 
+###### 5. Fase Kehilangan
 
-mempengaruhi bagaimana seseorang menilai diri sendiri, demikian pula tak dipungkiri orang lain pun menilai seseorang diawali dengan penilaian terhadap hal-hal yang bersifat fisiologis. Walaupun belum tentu benar masyarakat sering kali melakukan penilaian awal terhadap penilaian fisik untuk dijadikan 
+Fase kehilangan dapat dijelaskan sebagai berikut (Stuart, 2014) :
 
-161 
-
-sebagian besar respon perilaku seseorang terhadap orang lain. 
-
-2. Psikologis 
-
-Aspek-aspek psikologis meliputi tiga hal yaitu: 
-
-   - a. Kognitif (kecerdasan, minat, dan bakat, kreativitas, kemampuan konsentrasi). 
-
-   - b. Afeksi (ketahanan, ketekunan, keuletan kerja, motivasi berprestasi, toleransi stress) 
-
-   - c. Konasi (kecepatan dan ketelitian kerja, coping stress, resilliensi). 
-
-3. Psiko-Sosiologis 
-
-Konsep diri sosial, yaitu persepsi pikiran, perasaan, dan evaluasi seseorang terhadap kecenderungan sosial yang ada pada dirinya sendiri, berkaitan dengan kapasitasnya dalam berhubungan dengan dunia di luar dirinya, perasaan mampu dan berharga dalam lingkup interaksi sosialnya. Konsep diri dapat dianggap positif apabila individu merasa sebagai pribadi yang hangat, penuh keramahan, memiliki minat terhadap orang lain, memiliki sikap empati, supel, merasa diperhatikan, memiliki sikap tenggang rasa, peduli akan nasib orang lain, dan aktif dalam berbagai kegiatan sosial di lingkungannya. 
-
-4. Psiko-Spiritual 
-
-Aspek spiritual meliputi tiga unsur yaitu ketaatan beribadah, kesetiaan berdo’a, dan berpuasa serta kesetiaan menjalankan ajaran agama. Diri yang berhubungan dengan aspek spiritual ini bersifat vertikal yang artinya keberadaan individu masih berhubungan erat dengan Tuhan. 
-
-Lebih lanjut dapat dijelaskan bahwa konsep diri terdiri beberapa aspek yang meliputi: 
-
-1. Pemahaman 
-
-Pemahaman individu terhadap kelebihan serta 
-
-162 
-
-kekurangan yang dimilikinya. Pemahaman tersebut juga berkaitan dengan apa yang diketahui mengenai diri, termasuk  dalam  hal  ini  jenis  kelamin,  suku bangsa, 
-
-163 
-
-pekerjaan, usia, dan sebagainya. Individu saling memberikan julukan tertentu pada dirinya. 
-
-2. Penghargaan 
-
-Pemahaman individu terhadap kelebihan serta kekurangan yang dimilikinya. Pemahaman tersebut juga berkaitan dengan apa yang diketahui mengenai diri, termasuk dalam hal ini jenis kelamin, suku bangsa, pekerjaan, usia, dan sebagainya. Individu saling memberikan julukan tertentu pada dirinya. 
-
-3. Penilaian 
-
-Penilaian mencakup unsur evaluasi, seberapa besar individu menyukai diri sendiri. Semakin besar ketidak-sesuaian antara gambaran tentang diri yang ideal dan yang aktual maka akan semakin rendah harga diri individu. Sebaliknya, orang yang punya harga diri tinggi akan menyukai siapa dirinya, apa yang dikerjakannya dan sebagainya. Dapat dikatakan dalam hal ini bahwa dimensi penilaian merupakan komponen pembentukan konsep diri yang cukup signifikan. 
-
-4. Keyakinan Diri 
-
-Keyakinan diri yaitu enggambarkan sejauhmana keyakinan individu dalam menilai diri sendiri (Muhammad Surya, 2014). Aspek yang digunakan untuk memahami konsep diri dalam penelitian ini adalah pemahaman, penilaian, keyakinan diri dan penghargaan. 
-
-###### **E. Faktor yang Mempengaruhi Konsep Diri** 
-
-Hubungan atau interaksi remaja dalam proses perkembangan konsep diri tergantung oleh berbagai faktor. Hal-hal tersebut lah yang mendasari terbentuknya konsep diri seorang remaja baik itu cenderung positif atau negatif. Dengan berbagai pertimbangan, peneliti hanya mengambil tiga faktor yang sekiranya paling berpengaruh 
-
-164 
-
-terhadap konsep diri seorang remaja. Faktor tersebut adalah keluarga, teman sebaya, dan sekolah. 
-
-165 
-
-1. Faktor keluarga dipilih karena keluarga merupakan tempat pertama bagi individu melakukan kontak dan komunikasi pertamanya sebelum ia mengenal masyarakat. Calhoun dan Acocella mengungkapkan bahwa “keluarga merupakan salah satu faktor yang sangat mempengaruhi konsep diri remaja. Interaksi individu dengan orang tua dan keluarganya secara memadai akan memungkinkan individu mengembangkan pengalaman-pengalaman dan penyesuaian dirinya. 
-
-2. Faktor teman sebaya. Kelompok teman sebaya merupakan lingkungan sosial pertama dimana remaja belajar untuk hidup bersama dengan orang lain yang bukan anggota keluarganya. Selain itu kelompok teman sebaya merupakan suatu kelompok yang memiliki ciri, norma, kebiasaan yang berbeda jauh dengan apa yang terdapat dalam keluarga, sehingga di dalam berinteraksi dengan orang lain, remaja diharapkan akan mendapatkan suatu perkembangan yang baik dalam pola berpikir menuju proses menemukan jati diri. 
-
-3. Faktor sekolah. Sekolah merupakan salah satu sarana remaja dalam berinteraksi selain dengan keluarga dan teman sebaya. Remaja yang bersekolah memperoleh bermacam-macam pengalaman, di samping hal-hal yang diberikan oleh orang tuanya di rumahnya yang ruang lingkupnya tidak begitu luas. Hurlock menekankan bahwa “guru, kegiatan belajar mengajar, kegiatan ekstrakurikuler, dan pengaruh teman sebaya merupakan faktor yang menentukan penyesuaian diri yang baik di sekolah (Asti Rahmawati, 2018). 
-
-###### **F. Rentang Respon Konsep Diri** 
-
-Berikut rentang respon harga diri rendah menurut Imelisa 
-
-166 
-
-###### _et al_ ., (Imelisa, 2021): 
-
-
-
-<!-- Start of picture text -->
-Respon Adaptif,§—| ><< __Respon maladptif<br>Aktualisasi_ Konsep Diri Harga DiriKeracunan —_depersonalisasi<br>Dir positif Rendah Tdentitas<br><!-- End of picture text -->
-
-167 
-
-1. Aktualisasi diri 
-
-Pernyataan diri yang dapat diterima tentang keyakinan diri yang positif dengan latar belakang pengalaman hidup yang sukses dan dapat di terima. 
-
-2. Konsep diri positif 
-
-Bagimana seseorang memandang apa yang ada pada dirinya meliputi citra dirinya, ideal dirinya, harga dirinya, penampilan peran, serta identitas dirinya secara positif. 
-
-3. Harga diri rendah 
-
-Indivisu tersebut cenderung memiliki penilaian diri yang negative dan menganggap dirinya lebih rendah daripada orang lain. Individu yang kurang harga diri sering mengkritik diri sendiri dan mengucapkan kata-kata negative seperti “saya bodoh”, “saya tidak bisa”, “saya lebih rendah daripada dia”, dan sebagainya. 
-
-4. Kerancuan identitas 
-
-Kegagalan individu dalam mengintegrasikan aspek-aspek identitas masa kanak-kanak ke dalam kematangan aspek psikososial kepribadian pada masa dewasa yang harmonis. 
-
-5. Depersonalisasi 
-
-Perasaan yang tidak realistis dan asing terhadap diri sendiri yang berhubungan dengan kecemasan, kepanikan serta tidak dapat membedakan dirinya dengan orang lain. 
-
-###### **G. Aspek-Aspek Konsep Diri** 
-
-- Konsep diri mrmiliki beberapa aspek yaitu (Marliana, 2021) : 1. Pengetahuan 
-
-Pengetahuan adalah apa yang kita ketahui tentang diri sendiri. Dalam benak kita ada satu daftar julukan yanh menggambarkan kita, usia, jenis kelamin, 
-
-168 
-
-kebangsaan, suku, dan pekerjaan. 
-
-2. Harapan 
-
-Harapan merupakan aspek Dimana individu mempunyai berbagai pandangan ke depan tentang siapa dirina, menjadi apa di masa mendatang, maka individu 
-
-169 
-
-mempunyai harapan erhadap dirinya sendiri. Indivisu mempunyai harapan bagi dirinya sendiri untuk menjadi diri yang ideal. 
-
-3. Penilaian 
-
-Individu berkedudukan sebagai penilai terhadap dirinya sendiri setiap hari. Penilai terhadap diri sendiri adalah pengukuran individu tentang keadaannya saat ini denga napa yang menurutnya dapat terjadi pada dirinya. 
-
-###### **H. Komponen Konsep Diri** 
-
-Komponen konsep diri menurut (Sunaryo, 2019) yaitu sebagai berikut : 
-
-1. Citra tubuh 
-
-Citra tubuh adalah sikap, persepsi, keyakinan dan pengetahuan individu secara sadar atau tidak sadar terhadap tubuhnya yaitu ukuran, bentuk, struktur, fungsi, keterbatasan, makna dan objek yang kontak secara terus menerus baik masa lalu maupun sekarang. 
-
-2. Identitas Diri 
-
-Identitas diri adalah kesadaran akan keunikan diri sendiri yang bersumber dari penilaian dan observasi diri sendiri. Identitas ditandai dengan kemampuan memandang diri sendiri berbeda dengan orang lain, mempunyai percaya diri, dapat mengontrol diri dan mempunyai persepsi tentang peran serta citra diri. 
-
-3. Peran Diri 
-
-Peran diri adalah seperangkat perilaku yang diharapkan secara sosial yang berhubungan dengan fungsi individu pada berbagai kelompok sosial, tiap individu mempunyai berbagai peran yang terintegrasi dalam pola individu. 
-
-4. Ideal diri 
-
-170 
-
-Persepsi individu tentang bagaimana dia harus berperilaku bedasarkan standar, tujuan, keinginan atau nilai pribadi tertentu. Sering disebut bahwa ideal diri sama dengan cita - cita, keinginan, harapan tentang diri sendiri. 
-
-171 
-
-5. Harga diri 
-
-Harga diri merupakan penilaian individu tentang pencapaian diri dengan menganalisa seberapa jauh perilaku sesuai ideal diri. Pencapaian ideal diri atau cita-cita atau harapan langsung menghasilkan perasaan berharga. 
-
-- **I. Asuhan Keperawatan pada Harga Diri Rendah** 
-
-   1. Pengkajian : Kaji tanda dan gejala serta penyebab harga diri rendah 
-
-   2. Diagnosis : Jelaskan proses terjadinya harga diri rendah 
-
-   3. Tindakan keperawatan : 
-
-      - a. Diskusikan kepada klien aspek positif dan kemampuan yang pernah dan masih dimiliki. 
-
-      - b. Bantu menilai aspek positif dan kemampuan yang masih dimiliki dan dapat digunakan atau dilakukan klien 
-
-      - c. Bantu klien memilih aspek positif atau kemampuan yang akan dilatih. 
-
-      - d. Latih klien dalam aspek positif atau kemampuan yang dipilih dengan motivasi yang positif 
-
-      - e. Berikan pujian untuk setiap kegiatan yang dilakukan dengan baik 
-
-      - f. Fasilitasi klien untuk dapat bercerita tentang keberhasilannya 
-
-      - g. Bantu klien untuk membuat jadwal latihan 
-
-      - h. Bantu klien menilai manfaat latihan yang dilakukan 
-
-172 
-
-###### **DAFTAR PUSTAKA** 
-
-- Alin Riwayati. (2010) _Hubungan Kebermaknaan Hidup Dengan Penerimaan Diri Pada Orang Tua Yang Memasuki Lansia_ . UIN Malang. 
-
-- Asti Rahmawati. (2018). _“Faktor Determinan Konsep Diri Siswa Kelas VIII SMP Se Kota Semarang.”_ Universitas Negeri Semarang. 
-
-- Budi Anna Keliat, dkk (2019) Asuhan Keperawatan Jiwa. Jakarta. EGC 
-
-- Chaplin J.P. (2015). _Kamus Lengkap Psikologi_ . Raja Grafindo 
-
-Persada. Elisabeth Hurlock. (1997). _Adolecent Development_ . International 
-
-   - Student. 
-
-- Imelisa, R. et al. (2021). _Keperawatan Kesehatan Jiwa Psikososial_ . Edu Publisher. 
-
-- Marliana, A. (2021). _Gambaran Konsep Diri Pada Gay Dengan HIV_ . Angewandte Chemie International Edition. 
-
-- Matthews D. Wayne. (1993). _Aceptance Of Self And Others_ . Extension Service. 
-
-- Muhammad Hamdi. (2016). _Teori Kepribadian_ . Alfabeta. 
-
-Muhammad Surya. (2014). _Psikologi Guru Konsep Dan Aplikasi_ . 
-
-Alfabeta. 
-
-- Sunaryo. (2019). _Studi Kasus Pasien Gangguan Konsep Diri : Harga Diri Rendah Situasional diruang melati RSUD Bangil_ . 
-
-Supratiknya A. (2017). _Komunikasi Antar Pribadi_ . 
-
-Kanisius. Suryani. (n.d.). _Konsep Diri Siswa Di MAN 3_ 
-
-_Medan_ . 
-
-173 
-
-## **BAB** 
-
-# **ASUHAN KEPERAWATAN PADA PASIEN DENGAN KEHILANGAN 6** 
-
-###### **Rista Islamarida, S.Kep., Ns., M.Kep.** 
-
-###### **A. Kehilangan** 
-
-###### **1. Definisi Kehilangan** 
-
-Kehilangan merupakan keadaan individu yang berpisah dengan sesuatu yang sebelumnya ada atau dimiliki, baik Sebagian maupun keseluruhan. Kehilangan juga diartikan sebagai pengalaman yang pernah dan akan dialami setiap individu selama rentang kehidupannya baik sementara waktu maupun selamanya, dapat terjadi secara bertahap maupun tibatiba. Kehilangan dapat terjadi karena objek yang bersifat aktual, dipersepsikan, atau sesuatu yang diantisipasi. Objek tersebut dapat berupa objek eksternal, orang yang berarti, lingkungan, aspek diri atau aspek kehidupan (Suteja, 2017). 
-
-Kehilangan merupakan situasi aktual maupun potensial yang bisa dialami oleh setiap individu ketika berpisah dari sesuatu yang sebelumnya ada menjadi tidak ada. Kehilangan merupakan pengalaman yang pasti dialami oleh setiap individu dalam rentang kehidupannya. Sejak lahir, individu pasti memiliki pengalaman kehilangan dan akan mengalaminya 
-
-174 
-
-kembali dalam bentuk yang berbeda. Setiap individu akan bereaksi terhadap pengalaman atau proses kehilangan yang dialaminya. Respon kehilangan selanjutnya yang dihadapi akan dipengaruhi respon individu 
-
-175 
-
-terhadap kehilangan sebelumnya (Yusuf, Fitriasari and Nihayati, 2015) 
-
-###### **2. Tanda dan Gejala Kehilangan** 
-
-Menurut Yusuf, Fitryasari dan Nihayati (2015) yaitu : 
-
-- a. Ungkapan kehilangan 
-
-- b. Menangis 
-
-- c. Gangguan tidur 
-
-- d. Kehilangan nafsu makan 
-
-- e. Sulit berkonsentrasi 
-
-- f. Karakteristik kehilangan yang berkepanjangan : 
-
-   - 1) Mengingkari kenyataan kehilangan terjadi dalam waktu yang lama 
-
-   - 2) Sedih berkepanjangan 
-
-   - 3) Adanya gejala fisik yang berat 
-
-   - 4) Keinginan untuk bunuh diri 
-
-###### **3. Tipe Kehilangan** 
-
-Menurut Prabowo (2014), tipe kehilangan dibagi menjadi 1, yaitu : 
-
-- a. Aktual/Nyata, tipe kehilangan ini merupakan kehilahan yang mudah diidentifikasi oleh orang lain. Contoh dari tipe kehilangan ini adalah amputasi, kematian orang yang dicintai 
-
-- b. Persepsi, tipe kehilangan ini adalah tipe kehilangan yang hanya dialami oleh seseorang dan sulit untuk dibuktikan. Contoh tipe kehilangan ini adalah seseorang yang berhenti bekerja/PHK yang menyebabkan perasaan kemandirian atau kebebasan dalam kerja menjadi menurun **.** 
-
-###### **4. Jenis Kehilangan** 
-
-Jenis kehilangan dibagi menjadi beberapa yaitu (Riyadi and Purwanto, 2015) : 
-
-- a. Kehilangan orang yang dicintai. Kehilangan orang merupakan salah satu jenis kehilangan yang paling 
-
-176 
-
-membuat seseorang merasa stress. Kehilangan seseorang atau lebih spesifik terkait dengan kematian akan 
-
-177 
-
-berdampak pada seseorang karena bentuk intensitas, keterikatan maupun jalinan yang sudah ada akan memberikan dampak emosional yang luar biasa pada individu tersebut. 
-
-- b. Kehilangan yang ada pada diri sendiri ( _loss of self_ ). Bentuk lain dari kehilangan diri adalah anggapan yang berkaitan dengan Kesehatan mental seseorang. Anggapan ini dapat meliputi perasaan terhadap keatraktidak, diri sendiri, fisik dan mental, peran diri dalam kehidupan serta dampaknya. Kehilangan aspek diri bisa bersifat sementara maupun menetap, bisa Sebagian maupun komplit. Contoh dari aspek yang dapat hilang dari diri seseorang adalah kehilangan pendengaran, penglihatan, ingatan maupun fungsi tubuh. 
-
-- c. Kehilangan objek eksternal. Kehilangan ini dapat berupa kehilangan milik sendiri maupun milik Bersama seperti uang, barang, bahkan pekerjaan. Perasaan kehilangan yang dialami individu terhadap benda tersebut bergantung pada arti dan kegunaan dari benda tersebut. 
-
-- d. Kehilangan lingkungan yang dikenal. Bentuk kehilangan ini dapat diartikan sebagai terpisahnya individu dengan lingkungan yang sudah dikenal baik dari latar belakang keluarga dalam periode tertentu. Contoh dari kehilangan ini adalah pindah rumah. 
-
-###### **5. Fase Kehilangan** 
-
-Fase kehilangan dapat dijelaskan sebagai berikut (Stuart, 2014) : 
-
-**Tabel 6.1** Fase Kehilangan 
+**Tabel 6.1** Fase Kehilangan
 
 |**Fase Kehilangan**|**Keterangan**|
 |---|---|
 
-
-
-178 
-
-|Fase Akut|●Terjadi pada kurun waktu 4<br>– 8 minggu setelah<br>kehilangan<br>●Proses yang terjadi : syok, tidak<br>percaya, perkembangan<br>kesadaran, memahami yang<br>terjadi|
+|Fase Akut|●Terjadi pada kurun waktu 4 – 8 minggu setelah kehilangan ●Proses yang terjadi : syok, tidak percaya, perkembangan kesadaran, memahami yang terjadi|
 |---|---|
 |**Fase Kehilangan**|**Keterangan**|
-|Fase<br>Jangka<br>Panjang|●Terjadi pada kurun waktu 2<br>tahun atau lebih lama dari<br>waktu kehilangan<br>●Reaksi berduka tidak<br>terselesaikan<br>●Muncul manifestasi pada<br>gejala-gejala fisik dan bisa<br>saja mengabaikan diri|
+|Fase Jangka Panjang|●Terjadi pada kurun waktu 2 tahun atau lebih lama dari waktu kehilangan ●Reaksi berduka tidak terselesaikan ●Muncul manifestasi pada gejala-gejala fisik dan bisa saja mengabaikan diri|
 
-
-
-**Tabel 6.2** Fase Kehilangan 
+**Tabel 6.2** Fase Kehilangan
 
 |**Fase Kehilangan**|**Keterangan**|
 |---|---|
-|Fase Awal|●Reaksi syok, tidak yakin,<br>tidak percaya, bingung<br>●Berlangsung beberapa hari<br>sampai beberapa minggu<br>●Berduka berlebihan akan<br>muncul<br>reaksi menangis dan ketakutan|
-||●Biasanya dimulai minggu<br>kedua atau ketiga ditandai|
-|Fase Pertengahan|perilaku obsesif<br>●Perilaku terus menerus<br>mengulang<br>peristiwa kehilangan|
+|Fase Awal|●Reaksi syok, tidak yakin, tidak percaya, bingung ●Berlangsung beberapa hari sampai beberapa minggu ●Berduka berlebihan akan muncul reaksi menangis dan ketakutan|
+||●Biasanya dimulai minggu kedua atau ketiga ditandai|
+|Fase Pertengahan|perilaku obsesif ●Perilaku terus menerus mengulang peristiwa kehilangan|
 
-
-
-179 
-
-||●Setelah<br>tahun<br>kehilangan|pertama|
+||●Setelah tahun kehilangan|pertama|
 |---|---|---|
 |Fase Pemulihan|●Individu memutus|kan untuk|
 ||tidak mengenang|masa lalu,|
-||melanjutkan kehidu<br>●Mulai berpartisipasi|pan<br>sosial|
+||melanjutkan kehidu ●Mulai berpartisipasi|pan sosial|
 
+(Direja, 2011)
 
+###### B. Berduka
 
-(Direja, 2011) 
+###### 1. Definisi
 
-###### **B. Berduka** 
+Berduka ( _Grief_ ) merupakan reaksi psikologis sebagai respon kehilangan yang berpengaruh terhadap perilaku, emosi, fisik, spiritual, sosial maupun intelektual seseorang (Wayne, 2024). Proses berduka dapat diwujudkan dalam berbagai cara yang unik pada setiap individu dan dapat
 
-###### **1. Definisi** 
+berdasarkan pengalaman pribadi, budaya maupun keyakinan spiritual yang dianut. Istilah kehilangan erat kaitannya dengan berduka dan berkabung dimana perasaan yang muncul berasal dari dalam diri dan reaksi yang ditunjukkan akibat kehilangan sesuatu (Yuvita and Santoso, 2023).
 
-Berduka ( _Grief_ ) merupakan reaksi psikologis sebagai respon kehilangan yang berpengaruh terhadap perilaku, emosi, fisik, spiritual, sosial maupun intelektual seseorang (Wayne, 2024). Proses berduka dapat diwujudkan dalam berbagai cara yang unik pada setiap individu dan dapat 
+Berduka juga didefinisikan sebagai reaksi emosional dari kehilangan dan dapat terjadi bersamaan dengan kehilangan akibat perpisahan, perceraian, maupun kematian. Sedangkan istilah kehilangan ( _bereavement_ ) merupakan keadaan berduka yang ditunjukkan seorang individu melewati reaksi masa berkabung ( _mourning_ ) (Solehudin, Herliana and Yeni Koto, 2022).
 
-180 
+**2. Klasifikasi** Klasifikasi berduka antara lain (Videbeck, 2010) :
 
-berdasarkan pengalaman pribadi, budaya maupun keyakinan spiritual yang dianut. Istilah kehilangan erat kaitannya dengan berduka dan berkabung dimana perasaan yang muncul berasal dari dalam diri dan reaksi yang ditunjukkan akibat kehilangan sesuatu (Yuvita and Santoso, 2023). 
+   - a. Berduka normal. Proses ini terdiri dari perasaan, perilaku dan reaksi normal terhadap kehilangan yang dirasakan. Bentuk reaksi nya antara lain kesedihan, kemarahan, menangis, kesepian dan menarik diri dari aktivitas untuk sementara
 
-Berduka juga didefinisikan sebagai reaksi emosional dari kehilangan dan dapat terjadi bersamaan dengan kehilangan akibat perpisahan, perceraian, maupun kematian. Sedangkan istilah kehilangan ( _bereavement_ ) merupakan keadaan berduka yang ditunjukkan seorang individu melewati reaksi masa berkabung ( _mourning_ ) (Solehudin, Herliana and Yeni Koto, 2022). 
+   - b. Berduka antisipatif, merupakan proses individu melepaskan diri yang muncul sebelum kehilangan atau kematian benar-benar terjadi. Salah satu contohnya yaitu Ketika seseorang menerima diagnosis terminal, individu tersebut akan melalui proses perpisahan dan berusaha untuk menyesuaikan berbagai urusan di dunia sebelum dirinya meninggal
 
-**2. Klasifikasi** Klasifikasi berduka antara lain (Videbeck, 2010) : 
+   - c. Berduka disfungsional/berkompilasi. Berduka ini dialami oleh individu yang sulit maju ke depan atau tahap berikutnya yaitu tahap kedukaan normal. Pada berduka ini, masa berkabung seolah tidak
 
-   - a. Berduka normal. Proses ini terdiri dari perasaan, perilaku dan reaksi normal terhadap kehilangan yang dirasakan. Bentuk reaksi nya antara lain kesedihan, kemarahan, menangis, kesepian dan menarik diri dari aktivitas untuk sementara 
+kunjung berakhir dan dapat mengancam hubungan individu tersebut dengan orang lain atau sekitarnya.
 
-   - b. Berduka antisipatif, merupakan proses individu melepaskan diri yang muncul sebelum kehilangan atau kematian benar-benar terjadi. Salah satu contohnya yaitu Ketika seseorang menerima diagnosis terminal, individu tersebut akan melalui proses perpisahan dan berusaha untuk menyesuaikan berbagai urusan di dunia sebelum dirinya meninggal 
+- d. Berduka tertutup. Berduka ini dikenal juga sebagai berduka marginal atau tidak didukung. Proses ini terjadi Ketika hubungan yang terjalin dengan objek kehilangan tidak disetujui secara sosial atau tidak dapat diakui secara terbuka. Contoh dari bersuka ini adalah kehilangan pasangan karena AIDS, mengalami kehilangan akibat kematian orang tua tiri atau seorang ibu yang kehilangan anaknya Ketika di kandungan.
 
-   - c. Berduka disfungsional/berkompilasi. Berduka ini dialami oleh individu yang sulit maju ke depan atau tahap berikutnya yaitu tahap kedukaan normal. Pada berduka ini, masa berkabung seolah tidak 
+###### 3. Penyebab
 
-181 
+Menurut (Keliat, 2016), penyebab berduka antara lain :
 
-kunjung berakhir dan dapat mengancam hubungan individu tersebut dengan orang lain atau sekitarnya. 
+- a. Kematian anggota keluarga atau orang yang berarti
 
-182 
+- b. Antisipasi kematian keluarga atau orang yang berarti
 
-- d. Berduka tertutup. Berduka ini dikenal juga sebagai berduka marginal atau tidak didukung. Proses ini terjadi Ketika hubungan yang terjalin dengan objek kehilangan tidak disetujui secara sosial atau tidak dapat diakui secara terbuka. Contoh dari bersuka ini adalah kehilangan pasangan karena AIDS, mengalami kehilangan akibat kematian orang tua tiri atau seorang ibu yang kehilangan anaknya Ketika di kandungan. 
+- c. Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, dan hubungan sosial)
 
-###### **3. Penyebab** 
+###### 4. Tanda Gejala
 
-Menurut (Keliat, 2016), penyebab berduka antara lain : 
+Menurut (Fadhilah, 2019) tanda dan gejala berduka antara lain :
 
-- a. Kematian anggota keluarga atau orang yang berarti 
+- a. Tidak mau menerima kehilangan
 
-- b. Antisipasi kematian keluarga atau orang yang berarti 
+- b. Menyalahkan diri sendiri maupun orang lain
 
-- c. Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, dan hubungan sosial) 
+- c. Merasa sedih dan bersalah
 
-###### **4. Tanda Gejala** 
+- d. Merasa tidak ada harapan dan tidak berguna
 
-Menurut (Fadhilah, 2019) tanda dan gejala berduka antara lain : 
+- e. Marah
 
-- a. Tidak mau menerima kehilangan 
+- f. Menangis
 
-- b. Menyalahkan diri sendiri maupun orang lain 
+- g. Perubahan pola tidur dan mimpi buruk
 
-- c. Merasa sedih dan bersalah 
+- h. Tidak mampu berkonsentrasi
 
-- d. Merasa tidak ada harapan dan tidak berguna 
+- i. Menarik diri dari lingkungan
 
-- e. Marah 
+- j. Imunitas menurun
 
-- f. Menangis 
+###### C. Faktor yang Mempengaruhi Kehilangan dan Berduka
 
-- g. Perubahan pola tidur dan mimpi buruk 
+Berbagai faktor berkontribusi terhadap cara individu mengalami dan merespon kehilangan. Faktor ini meliputi tahap perkembangan, hubungan pribadi,
 
-- h. Tidak mampu berkonsentrasi 
+karakteristik kehilangan dan pengobatan, keadaan ekonomi, latar belakang sosial dan keyakinan atau pengaruh spiritual budaya (Wayne, 2024).
 
-- i. Menarik diri dari lingkungan 
+1. Perkembangan manusia
 
-- j. Imunitas menurun 
+Keadaan emosi individu saat mengalami kesedihan atau kehilangan dapat bergantung pada usia maupun tahap perkembangannya. Anak-anak sering tidak menyadari kehilangan atau kematian yang dialami, tetapi sering takut kehilangan barang atau berpisah dari orang tuanya.
 
-###### **C. Faktor yang Mempengaruhi Kehilangan dan Berduka** 
+2. Hubungan Personal
 
-Berbagai faktor berkontribusi terhadap cara individu mengalami dan merespon kehilangan. Faktor ini meliputi tahap perkembangan, hubungan pribadi, 
+Respon berduka maupun kehilangan dapat dilihat juga dari kualitas hubungan dari apa yang hilang. Apabila hubungan dari objek kehilangan / kehilangan individu sangat erat terjalin, maka reaksi atau respon dari individu akan lebih sulit untuk beradaptasi atau melanjutkan hidup.
 
-183 
+3. Sifat dari Rasa Kehilangan
 
-karakteristik kehilangan dan pengobatan, keadaan ekonomi, latar belakang sosial dan keyakinan atau pengaruh spiritual budaya (Wayne, 2024). 
+Saat perawat memeriksa signifikansi atau sejauh mana respon kehilangan yang dialami seorang individu, perawat akan lebih memahami bagaimana respon tersebut mempengaruhi perilaku dan Kesehatan secara keseluruhan. Kadangkala, rasa kehilangan yang paling nyata akan mendorong orang lain untuk menawarkan bantuan atau hanya sekedar simpati.
 
-184 
+4. Strategi Koping
 
-1. Perkembangan manusia 
+Stress atau tekanan akibat kehilangan yang dialami oleh seseorang dapat dipengaruhi oleh pengalaman hidup setiap individu dengan cara yang berbeda-beda. Ketika seseorang dihadapkan pada kehilangan, mereka akan menggunakan mekanisme koping yang biasa dilakukan. Mekanisme atau strategi koping yang dilakukan oleh setiap individu tentu akan berbeda pada setiap orang yang merasa kehilangan.
 
-Keadaan emosi individu saat mengalami kesedihan atau kehilangan dapat bergantung pada usia maupun tahap perkembangannya. Anak-anak sering tidak menyadari kehilangan atau kematian yang dialami, tetapi sering takut kehilangan barang atau berpisah dari orang tuanya. 
+5. Status sosial ekonomi
 
-2. Hubungan Personal 
+Kemampuan individu dalam menggunakan dukungan dan sumber daya untuk untuk menghadapi
 
-Respon berduka maupun kehilangan dapat dilihat juga dari kualitas hubungan dari apa yang hilang. Apabila hubungan dari objek kehilangan / kehilangan individu sangat erat terjalin, maka reaksi atau respon dari individu akan lebih sulit untuk beradaptasi atau melanjutkan hidup. 
+kehilangan juga dipengaruhi oleh status sosial dan ekonomi. Beban yang dirasakan oleh individu yang kehilangan tentu akan terasa dua kali lebih berat Ketika seorang individu
 
-3. Sifat dari Rasa Kehilangan 
+kekurangan sumber daya ekonomi, Pendidikan maupun bentuk profesional lainnya.
 
-Saat perawat memeriksa signifikansi atau sejauh mana respon kehilangan yang dialami seorang individu, perawat akan lebih memahami bagaimana respon tersebut mempengaruhi perilaku dan Kesehatan secara keseluruhan. Kadangkala, rasa kehilangan yang paling nyata akan mendorong orang lain untuk menawarkan bantuan atau hanya sekedar simpati. 
+6. Budaya dan etnik
 
-4. Strategi Koping 
+Cara seseorang mengalami kehilangan dan berespon pada kehilangan juga dipengaruhi oleh struktur budaya sosial yang dianutnya. Misalnya keyakinan, adat istiadat yang dianut oleh keluarga secara turun temurun dapat memberikan stabilitas dan kemampuan individu dalam menghadapi kekacauan maupun kehilangan yang dialami.
 
-Stress atau tekanan akibat kehilangan yang dialami oleh seseorang dapat dipengaruhi oleh pengalaman hidup setiap individu dengan cara yang berbeda-beda. Ketika seseorang dihadapkan pada kehilangan, mereka akan menggunakan mekanisme koping yang biasa dilakukan. Mekanisme atau strategi koping yang dilakukan oleh setiap individu tentu akan berbeda pada setiap orang yang merasa kehilangan. 
+7. Kepercayaan spiritual dan keagamaan
 
-5. Status sosial ekonomi 
+Kepercayaan spiritual maupun agama yang dianut oleh seseorang dalam proses kehilangan dapat mempengaruhi kemampuan seseorang untuk menghadapi kehilangan. Keyakinan spiritual membantu seseorang untuk dapat menghadapi proses kehilangan dengan lebih kuat.
 
-Kemampuan individu dalam menggunakan dukungan dan sumber daya untuk untuk menghadapi 
+8. Harapan
 
-185 
+Spiritualitas merupakan entitas multidimensi yang menginspirasi harapan, memberikan kelegaan dan dukungan pribadi. Harapan memberi individu kemampuan untuk melihat kehidupan yang lebih baik, harapan juga dapat menjadi sumber motivasi dan dorongan bagi individu untuk lebih bersemangat.
 
-kehilangan juga dipengaruhi oleh status sosial dan ekonomi. Beban yang dirasakan oleh individu yang kehilangan tentu akan terasa dua kali lebih berat Ketika seorang individu 
+###### D. Rentang Respon Berduka dan Kehilangan
 
-186 
+Menurut Kubler and Ross, rentang respon berduka dan kehilangan adalah sebagai berikut (Yusuf, Fitryasari and Nihayati, 2015) :
 
-kekurangan sumber daya ekonomi, Pendidikan maupun bentuk profesional lainnya. 
+**Gambar 6.1** Rentang Respon Kehilangan dan Berduka
 
-6. Budaya dan etnik 
+###### 1. _Denial_ (Pengingkaran)
 
-Cara seseorang mengalami kehilangan dan berespon pada kehilangan juga dipengaruhi oleh struktur budaya sosial yang dianutnya. Misalnya keyakinan, adat istiadat yang dianut oleh keluarga secara turun temurun dapat memberikan stabilitas dan kemampuan individu dalam menghadapi kekacauan maupun kehilangan yang dialami. 
+Merupakan reaksi pertama dari individu saat mengalami kehilangan. Respon pada tahap ini dapat berupa syok, tidak percaya, tidak mau mengerti hal yang sedang terjadi, mengingkari kenyataan bahwa kehilangan benar-benar terjadi. Reaksi fisik yang mungkin muncul pada tahap ini dapat berupa menangis, gelisah, letih, lemah, pucat, mual, diare, gangguan pernapasan, detak jantung meningkat dan terkadang individu tidak tahu harus berbuat apa. Reaksi ini dapat berlangsung beberapa menit bahkan beberapa tahun.
 
-7. Kepercayaan spiritual dan keagamaan 
+2. _Anger_ (Marah)
 
-Kepercayaan spiritual maupun agama yang dianut oleh seseorang dalam proses kehilangan dapat mempengaruhi kemampuan seseorang untuk menghadapi kehilangan. Keyakinan spiritual membantu seseorang untuk dapat menghadapi proses kehilangan dengan lebih kuat. 
+Pada tahap ini, seseorang akan menolak kehilangan. Reaksi yang timbul dapat berupa kemarahan yang sering ditujukan pada orang lain maupun dirinya sendiri. orang yang mengalami kehilangan dapat berperilaku agresif, berbicara kasar, menyerang orang lain atau menyalahkan orang lain. Respon fisik yang mungkin muncul yaitu muka merah, nadi cepat, gelisah, susah tidur, tangan mengepal dan bicara keras atau kasar.
 
-8. Harapan 
+3. _Bargaining_ (Tawar Menawar)
 
-Spiritualitas merupakan entitas multidimensi yang menginspirasi harapan, memberikan kelegaan dan dukungan pribadi. Harapan memberi individu kemampuan untuk melihat kehidupan yang lebih baik, harapan juga dapat menjadi sumber motivasi dan dorongan bagi individu untuk lebih bersemangat. 
+Pada tahap ini terjadi penundaan kesadaran dari kenyataan yang terjadi akibat kehilangan. Seseorang yang kehilangan akan mencoba untuk membuat kesepakatan secara halus maupun terang-terangan seolah kehilangan tersebut dapat dicegah. Individu mungkin berupaya untuk melakukan tawar-menawar dengan memohon kemurahan pada Tuhan.
 
-###### **D. Rentang Respon Berduka dan Kehilangan** 
+4. _Depression_ (Depresi)
 
-Menurut Kubler and Ross, rentang respon berduka dan kehilangan adalah sebagai berikut (Yusuf, Fitryasari and Nihayati, 2015) : 
+Pada tahap ini, seseorang yang mengalami kehilangan akan menunjukkan sikap menarik diri dari lingkungannya. Terkadang individu akan bersikap
 
+penurut, tidak mau bicara, ada ungkapan keputusasaan, rasa tidak berharga bahkan bisa muncul keinginan untuk bunuh diri. Gejala fisik yang ditunjukkan antara lain menolak makan atau aktivitas lain, susah tidur, letih, menurunnya semangat dan motivasi hidup.
 
+###### 5. _Acceptance_ (Penerimaan)
 
-187 
+Tahap ini berkaitan dengan proses reorganisasi perasaan kehilangan seseorang. Pikiran yang berpusat pada objek yang hilang akan mulai berkurang atau hilang. Individu mulai menerima kenyataan akan kehilangan yang dialami dan mulai memandang ke depan. Bayangan terhadap objek kehilangan mulai dilepaskan dan perhatian beralih pada objek baru. Apabila individu mampu melalui tahap tersebut dan dapat menerima kehilangan dengan perasaan damai, maka individu dapat mengakhiri proses berduka serta dapat mengatasi perasaan kehilangan dengan tuntas. Kegagalan untuk masuk ke tahap penerimaan akan mempengaruhi kemampuan individu dalam mengatasi perasaan kehilangan selanjutnya.
 
-**Gambar 6.1** Rentang Respon Kehilangan dan Berduka 
+###### E. Konsep Keperawatan
 
-188 
+1. Pengkajian
 
-###### 1. _Denial_ (Pengingkaran) 
+   - Pada proses pengkajian dilakukan pengumpulan
 
-Merupakan reaksi pertama dari individu saat mengalami kehilangan. Respon pada tahap ini dapat berupa syok, tidak percaya, tidak mau mengerti hal yang sedang terjadi, mengingkari kenyataan bahwa kehilangan benar-benar terjadi. Reaksi fisik yang mungkin muncul pada tahap ini dapat berupa menangis, gelisah, letih, lemah, pucat, mual, diare, gangguan pernapasan, detak jantung meningkat dan terkadang individu tidak tahu harus berbuat apa. Reaksi ini dapat berlangsung beberapa menit bahkan beberapa tahun. 
+   - data dari pasien. Hal-hal yang perlu dikaji adalah : a. Faktor Predisposisi
 
-2. _Anger_ (Marah) 
+      - 1) Factor genetic. Individu yang lahir dan besar dalam keluarga yang memiliki Riwayat gangguan mental akan sulit mengembangkan sikap optimis dalam menghadapi suatu permasalahan, termasuk dalam menghadapi perasaan kehilangan.
 
-Pada tahap ini, seseorang akan menolak kehilangan. Reaksi yang timbul dapat berupa kemarahan yang sering ditujukan pada orang lain maupun dirinya sendiri. orang yang mengalami kehilangan dapat berperilaku agresif, berbicara kasar, menyerang orang lain atau menyalahkan orang lain. Respon fisik yang mungkin muncul yaitu muka merah, nadi cepat, gelisah, susah tidur, tangan mengepal dan bicara keras atau kasar. 
+      - 2) Faktor Fisik. Individu dengan fisik, mental serta pola hidup yang teratur akan memiliki kemampuan dalam menghadapi stress yang lebih tinggi dibandingkan dengan individu dengan masalah fisik.
 
-3. _Bargaining_ (Tawar Menawar) 
+      - 3) Faktor mental. Individu yang mengalami Riwayat gangguan mental seperti depresi akan selalu
 
-Pada tahap ini terjadi penundaan kesadaran dari kenyataan yang terjadi akibat kehilangan. Seseorang yang kehilangan akan mencoba untuk membuat kesepakatan secara halus maupun terang-terangan seolah kehilangan tersebut dapat dicegah. Individu mungkin berupaya untuk melakukan tawar-menawar dengan memohon kemurahan pada Tuhan. 
+dibayangi perasaan tidak nyaman sehingga mempengaruhi individu tersebut dalam menghadapi situasi kehilangan
 
-4. _Depression_ (Depresi) 
+      - 4) Pengalaman kehilangan di masa lalu. Kehilangan atau perpisahan dengan orang yang dicintai pada masa anak-anak akan mempengaruhi
 
-Pada tahap ini, seseorang yang mengalami kehilangan akan menunjukkan sikap menarik diri dari lingkungannya. Terkadang individu akan bersikap 
+      - 5) Struktur Kepribadian. Individu dengan konsep diri negatif dan perasaan rendah diri akan merasa rendah diri dan lebih tertekan Ketika menghadapi tekanan atau stress yang dihadapi.
 
-189 
+   - b. Faktor Presipitasi
 
-penurut, tidak mau bicara, ada ungkapan keputusasaan, rasa tidak berharga bahkan bisa muncul keinginan untuk bunuh diri. Gejala fisik yang ditunjukkan antara lain menolak makan atau aktivitas lain, susah tidur, letih, menurunnya semangat dan motivasi hidup. 
+      - 1) Perasaan stress yang nyata akibat kehilangan
 
-190 
+      - 2) Kehilangan Kesehatan (sakit), fungsi seksualitas
 
-###### 5. _Acceptance_ (Penerimaan) 
+      - 3) Kehilangan pekerjaan, peran dalam Masyarakat
 
-Tahap ini berkaitan dengan proses reorganisasi perasaan kehilangan seseorang. Pikiran yang berpusat pada objek yang hilang akan mulai berkurang atau hilang. Individu mulai menerima kenyataan akan kehilangan yang dialami dan mulai memandang ke depan. Bayangan terhadap objek kehilangan mulai dilepaskan dan perhatian beralih pada objek baru. Apabila individu mampu melalui tahap tersebut dan dapat menerima kehilangan dengan perasaan damai, maka individu dapat mengakhiri proses berduka serta dapat mengatasi perasaan kehilangan dengan tuntas. Kegagalan untuk masuk ke tahap penerimaan akan mempengaruhi kemampuan individu dalam mengatasi perasaan kehilangan selanjutnya. 
+      - 4) Kehilangan objek eksternal (harta benda)
 
-###### **E. Konsep Keperawatan** 
+   - c. Respon kehilangan
 
-1. Pengkajian 
+      - 1) Respon spiritual (kecewa pada Tuhan, marah pada Tuhan tidak memiliki harapan, merasa menderita)
 
-   - Pada proses pengkajian dilakukan pengumpulan 
+      - 2) Respon Fisiologis (sakit kepala, insomnia, gangguan nafsu makan, penurunan berat badan, gangguan pencernaan, perubahan sistem imun dan endokrin)
 
-   - data dari pasien. Hal-hal yang perlu dikaji adalah : a. Faktor Predisposisi 
+      - 3) Respon emosional (sedih dan cemas, kebencian, merasa bersalah, mati rasa, emosi labil, depresi, apatis, putus asa, saat fase pemulihan muncul rasa mandiri dan percaya diri)
 
-      - 1) Factor genetic. Individu yang lahir dan besar dalam keluarga yang memiliki Riwayat gangguan mental akan sulit mengembangkan sikap optimis dalam menghadapi suatu permasalahan, termasuk dalam menghadapi perasaan kehilangan. 
+      - 4) Respon Kognitif (gangguan asumsi dan keyakinan, mempertanyakan makna kehilangan, berupaya mempertahankan keberadaan orang yang meninggal, percaya pada kehidupan dan seolah orang yang meninggal menjadi pembimbing)
 
-      - 2) Faktor Fisik. Individu dengan fisik, mental serta pola hidup yang teratur akan memiliki kemampuan dalam menghadapi stress yang lebih tinggi dibandingkan dengan individu dengan masalah fisik. 
+   - d. Status Mental
 
-      - 3) Faktor mental. Individu yang mengalami Riwayat gangguan mental seperti depresi akan selalu 
+   - e. Mekanisme Koping yang digunakan
 
-191 
+2. Masalah Keperawatan
 
-dibayangi perasaan tidak nyaman sehingga mempengaruhi individu tersebut dalam menghadapi situasi kehilangan 
+Masalah keperawatan yang mungkin muncul
 
-192 
+pada individu dengan kehilangan dan berduka antara lain (Fadhilah, 2019) :
 
-      - 4) Pengalaman kehilangan di masa lalu. Kehilangan atau perpisahan dengan orang yang dicintai pada masa anak-anak akan mempengaruhi 
+**Tabel 6.3** Masalah Keperawatan
 
-      - 5) Struktur Kepribadian. Individu dengan konsep diri negatif dan perasaan rendah diri akan merasa rendah diri dan lebih tertekan Ketika menghadapi tekanan atau stress yang dihadapi. 
-
-   - b. Faktor Presipitasi 
-
-      - 1) Perasaan stress yang nyata akibat kehilangan 
-
-      - 2) Kehilangan Kesehatan (sakit), fungsi seksualitas 
-
-      - 3) Kehilangan pekerjaan, peran dalam Masyarakat 
-
-      - 4) Kehilangan objek eksternal (harta benda) 
-
-   - c. Respon kehilangan 
-
-      - 1) Respon spiritual (kecewa pada Tuhan, marah pada Tuhan tidak memiliki harapan, merasa menderita) 
-
-      - 2) Respon Fisiologis (sakit kepala, insomnia, gangguan nafsu makan, penurunan berat badan, gangguan pencernaan, perubahan sistem imun dan endokrin) 
-
-      - 3) Respon emosional (sedih dan cemas, kebencian, merasa bersalah, mati rasa, emosi labil, depresi, apatis, putus asa, saat fase pemulihan muncul rasa mandiri dan percaya diri) 
-
-      - 4) Respon Kognitif (gangguan asumsi dan keyakinan, mempertanyakan makna kehilangan, berupaya mempertahankan keberadaan orang yang meninggal, percaya pada kehidupan dan seolah orang yang meninggal menjadi pembimbing) 
-
-   - d. Status Mental 
-
-   - e. Mekanisme Koping yang digunakan 
-
-2. Masalah Keperawatan 
-
-Masalah keperawatan yang mungkin muncul 
-
-193 
-
-pada individu dengan kehilangan dan berduka antara lain (Fadhilah, 2019) : 
-
-194 
-
-**Tabel 6.3** Masalah Keperawatan 
-
-|**Masalah**<br>**Keperawatan**|**Penyebab**|**Tanda dan Gejala**|
+|**MasalahKeperawatan**|**Penyebab**|**Tanda dan Gejala**|
 |---|---|---|
-|Berduka|●Kematian<br>keluarga atau<br>orang yang<br>dicintai<br>●Antisipasi<br>kematian<br>keluarga atau<br>orang yang<br>berarti<br>●Kehilangan<br>(objek,<br>pekerjaan,<br>fungsi, status,<br>bagian tubuh,<br>hubungan sosial)<br>●Antisipasi<br>kehilangan<br>(objek,<br>pekerjaan,<br>fungsi, status,<br>bagian tubuh,<br>hubungan<br>sosial)|●Mayor : merasa<br>sedih, merasa<br>bersalah,<br>menyalahkan<br>orang lain, tidak<br>menerima<br>kehilangan,<br>merasa tidak ada<br>harapan,<br>menangis, pola<br>tidur berubah,<br>tidak mampu<br>berkonsentrasi<br>●Minor : pola<br>tidur berubah,<br>tidak mampu<br>berkonsentrasi|
-|Distress<br>Spiritua<br>l|●Menjelang ajal<br>●Penyakit kronis<br>●Kematian<br>orang terdekat<br>●Perubahan<br>pola hidup<br>●Kesepian<br>●Pengasingan diri|●Mayor : bertanya<br>makna/tujuan<br>hidup,<br>menyakitkan<br>hidup terasa<br>tidak/kurang<br>bermakna<br>●Merasa|
+|Berduka|●Kematian keluarga atau orang yang dicintai ●Antisipasi kematian keluarga atau orang yang berarti ●Kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial) ●Antisipasi kehilangan (objek, pekerjaan, fungsi, status, bagian tubuh, hubungan sosial)|●Mayor : merasa sedih, merasa bersalah, menyalahkan orang lain, tidak menerima kehilangan, merasa tidak ada harapan, menangis, pola tidur berubah, tidak mampu berkonsentrasi ●Minor : pola tidur berubah, tidak mampu berkonsentrasi|
+|Distress Spiritua l|●Menjelang ajal ●Penyakit kronis ●Kematian orang terdekat ●Perubahan pola hidup ●Kesepian ●Pengasingan diri|●Mayor : bertanya makna/tujuan hidup, menyakitkan hidup terasa tidak/kurang bermakna ●Merasa|
 
-
-
-195 
-
-|●<br>●<br>●|Gangguan<br>sosio kultural<br>Ketergangtunga<br>n pada orang<br>meningkat<br>Kejadian hidup<br>tidak diharapkan|menderita/tidak<br>berdaya, tidak<br>mampu<br>beribadah,<br>marah pada<br>Tuhan<br>●Minor :<br>mengatakan<br>hidup terasa<br>tidak/kurang<br>tenang,mengeluh|
+|● ● ●|Gangguan sosio kultural Ketergangtunga n pada orang meningkat Kejadian hidup tidak diharapkan|menderita/tidak berdaya, tidak mampu beribadah, marah pada Tuhan ●Minor : mengatakan hidup terasa tidak/kurang tenang,mengeluh|
 |---|---|---|
-|**Masalah**<br>**Keperawatan**|**Penyebab**|**Tanda dan Gejala**|
-|||tidak dapat<br>menerima/pasrah,<br>merasa bersalah,<br>merasa terasing,<br>menyatakan telah<br>diabaikan,<br>menolak interaksi<br>dengan pemimpin<br>spiritual, tidak<br>mampu<br>beraktivitas,<br>koping tidak<br>efektif, tidak<br>berminat pada<br>spiritual|
-
-
-
-196 
+|**MasalahKeperawatan**|**Penyebab**|**Tanda dan Gejala**|
+|||tidak dapat menerima/pasrah, merasa bersalah, merasa terasing, menyatakan telah diabaikan, menolak interaksi dengan pemimpin spiritual, tidak mampu beraktivitas, koping tidak efektif, tidak berminat pada spiritual|
 
 |Keputusasaan|●Stres|●Mayor :|
 |---|---|---|
@@ -2989,25 +2386,21 @@ pada individu dengan kehilangan dan berduka antara lain (Fadhilah, 2019) :
 ||Panjang|sebagai respon|
 ||●Pengasingan|pada lawan bicara|
 
+###### 3. Intervensi Keperawatan
 
+- Intervensi yang dapat dilakukan pada individu
 
-###### 3. Intervensi Keperawatan 
+- dengan masalah kehilangan dan berduka menurut standar intervensi keperawatan Indonesia adalah (Fadhillah, 2019):
 
-- Intervensi yang dapat dilakukan pada individu 
-
-- dengan masalah kehilangan dan berduka menurut standar intervensi keperawatan Indonesia adalah (Fadhillah, 2019): 
-
-197 
-
-|**Masalah**<br>**Keperawatan**|**Luaran dan**<br>**Kriteria**<br>**Hasil**|**Intervensi**<br>**Keperawatan**|
+|**MasalahKeperawatan**|**Luaran danKriteriaHasil**|**IntervensiKeperawatan**|
 |---|---|---|
-||**Luaran Utama**<br>: Tingkat<br>Berduka<br>**Luaran Tambahan**<br>: dukungan sosial,<br>harapan,<br>ketahanan<br>personal, resolusi<br>berduka, status<br>koping, status<br>spiritual, Tingkat<br>depresi<br>**Ekspektasi**:<br>Tingkat Berduka|<br>**Intervensi utama**<br>: Dukungan Proses<br>Berduka,<br>Dukungan<br>Emosional<br>**Intervensi Pendukung**<br>: dukungan kelompok,<br>dukungan keluarga,<br>dukungan keyakinan,<br>dukungan spiritual,<br>konseling, manajemen<br>mood, manajemen<br>pengendalian marah,<br>promosi koping, terapi<br>keluarga, terapi|
-|Berduka|Membaik<br>**Kriteria Hasil**:<br>●Meningkat|reminisens, terapi<br>sentuhan<br>**Intervensi :**|
+||**Luaran Utama** : Tingkat Berduka **Luaran Tambahan** : dukungan sosial, harapan, ketahanan personal, resolusi berduka, status koping, status spiritual, Tingkat depresi **Ekspektasi**: Tingkat Berduka| **Intervensi utama** : Dukungan Proses Berduka, Dukungan Emosional **Intervensi Pendukung** : dukungan kelompok, dukungan keluarga, dukungan keyakinan, dukungan spiritual, konseling, manajemen mood, manajemen pengendalian marah, promosi koping, terapi keluarga, terapi|
+|Berduka|Membaik **Kriteria Hasil**: ●Meningkat|reminisens, terapi sentuhan **Intervensi :**|
 ||:|**Dukungan Proses**|
 ||Verbalisasi|**Berduka**Observasi :|
 ||menerima|●Identifikasi|
 ||kehilangan|kehilangan|
-||,|yang dihadapi<br>i|
+||,|yang dihadapi i|
 ||verbalisasi|●Identifikasi proses|
 ||harapan,|berduka yang|
 ||verbalisasi|dialami|
@@ -3015,29 +2408,17 @@ pada individu dengan kehilangan dan berduka antara lain (Fadhilah, 2019) :
 ||berguna|keterikatan pada|
 ||●Menurun :|benda yang|
 
-
-
-198 
-
-||verbalisasi<br>perasaan<br>sedih,<br>verbalisasi<br>perasaan<br>bersalah atau<br>menyalahkan<br>orang lain,<br>menangis,<br>●<br>|hilang atau<br>orang yang<br>meninggal<br>Identifikasi reaksi<br>awal<br>terhadap<br>kehilangan|
+||verbalisasi perasaan sedih, verbalisasi perasaan bersalah atau menyalahkan orang lain, menangis, ● |hilang atau orang yang meninggal Identifikasi reaksi awal terhadap kehilangan|
 |---|---|---|
-|**Masalah**<br>**Keperawatan**|**Luaran dan**<br>**Kriteria**<br>**Hasil**|**Intervensi**<br>**Keperawatan**|
-||verbalisasi<br>mimpi<br>buruk, fobia,<br>marah,<br>panik<br>●Membaik :<br>pola tidur,<br>konsentrasi,<br>imunitas|Terapeutik<br>:<br>●Tunjukkan sikap<br>menerima dan<br>empati<br>●Motivasi untuk<br>mengungkapkan<br>perasaan<br>kehilangan<br>●Motivasi untuk<br>menguatkan<br>dukungan<br>keluarga atau<br>orang terdekat<br>●Fasilitasi<br>melakukan<br>kebiasaan sesuai<br>dengan budaya,<br>agama dan norma<br>sosial<br>●Fasilitasi<br>mengekspresikan|
+|**MasalahKeperawatan**|**Luaran danKriteriaHasil**|**IntervensiKeperawatan**|
+||verbalisasi mimpi buruk, fobia, marah, panik ●Membaik : pola tidur, konsentrasi, imunitas|Terapeutik : ●Tunjukkan sikap menerima dan empati ●Motivasi untuk mengungkapkan perasaan kehilangan ●Motivasi untuk menguatkan dukungan keluarga atau orang terdekat ●Fasilitasi melakukan kebiasaan sesuai dengan budaya, agama dan norma sosial ●Fasilitasi mengekspresikan|
 
-
-
-199 
-
-|||perasaan dengan<br>cara yang nyaman<br>(mis. Membaca<br>buku, menulis,<br>menggambar,<br>bermain)<br>●Diskusikan<br>|
+|||perasaan dengan cara yang nyaman (mis. Membaca buku, menulis, menggambar, bermain) ●Diskusikan |
 |---|---|---|
-|||strategi koping<br>yang<br>dapat<br>digunakan|
-|||Edukasi<br>:<br>●Jelaskan kepada<br>pada pasien dan<br>keluarga bahwa<br>sikap mengingkari,<br>marah, tawar<br>menawar,|
-|**Masalah**<br>**Keperawatan**|**Luaran dan**<br>**Kriteria**<br>**Hasil**|**Intervensi**<br>**Keperawatan**|
-|||depresi dan<br>menerima adalah<br>hal wajar dalam<br>menghadapi<br>kehilangan<br>●Anjurkan<br>mengidentifikasi<br>ketakutan<br>terbesar pada<br>kehilangan<br>●Anjurkan<br>mengekspresikan<br>tentang<br>kehilangan|
-
-
-
-200 
+|||strategi koping yang dapat digunakan|
+|||Edukasi : ●Jelaskan kepada pada pasien dan keluarga bahwa sikap mengingkari, marah, tawar menawar,|
+|**MasalahKeperawatan**|**Luaran danKriteriaHasil**|**IntervensiKeperawatan**|
+|||depresi dan menerima adalah hal wajar dalam menghadapi kehilangan ●Anjurkan mengidentifikasi ketakutan terbesar pada kehilangan ●Anjurkan mengekspresikan tentang kehilangan|
 
 |●Ajarkan melewati|
 |---|
@@ -3045,488 +2426,413 @@ pada individu dengan kehilangan dan berduka antara lain (Fadhilah, 2019) :
 |secara|
 |bertahap|
 
+###### DAFTAR PUSTAKA
 
+Direja, A.H.S. (2011) _Buku Ajar Asuhan Keperawatan Jiwa_ .
 
-201 
+Yogyakarta: Nuha Medika.
 
-###### **DAFTAR PUSTAKA** 
+- Fadhilah, H. (2019) _Standar Diagnosis Keperawatan Indonesia Edisi I_ . Jakarta: PPNI.
 
-Direja,  A.H.S.  (2011) _Buku  Ajar  Asuhan  Keperawatan Jiwa_ . 
+Fadhillah, H. (2019) _Standar Intervensi Keperawatan Indonesia Edisi I._
 
-Yogyakarta: Nuha Medika. 
+Jakarta: PPNI.
 
-- Fadhilah, H. (2019) _Standar Diagnosis Keperawatan Indonesia Edisi I_ . Jakarta: PPNI. 
+Keliat, B.A. (2016) _Model Praktik Keperawatan Profesional Jiwa_ . Jakarta: EGC.
 
-Fadhillah, H. (2019) _Standar Intervensi Keperawatan Indonesia Edisi I._ 
+Prabowo, E. (2014) _Konsep & Aplikasi Asuhan Keperawatan Jiwa_ .
 
-Jakarta: PPNI. 
+Yogyakarta: Nuha Medika.
 
-Keliat, B.A. (2016) _Model Praktik Keperawatan Profesional Jiwa_ . Jakarta: EGC. 
+Riyadi, S. and Purwanto, T. (2015) _Asuhan Keperawatan Jiwa_ .
 
-Prabowo, E. (2014) _Konsep & Aplikasi Asuhan Keperawatan Jiwa_ . 
+Yogyakarta: Pustaka Pelajar.
 
-Yogyakarta: Nuha Medika. 
+- Solehudin, Herliana, I. and Yeni Koto (2022) ‘Asuhan Keperawatan Pada Pasien Dengan Kehilangan’, _Open Access Jakarta Journal of Health Sciences_ , 1(4), pp. 142– 145. Available at: https://doi.org/10.53801/oajjhs.v1i4.27.
 
-Riyadi, S. and Purwanto, T. (2015) _Asuhan Keperawatan Jiwa_ . 
+- Stuart, G.W. (2014) _Buku Saku Keperawatan Jiwa_ . 5th edn. Jakarta: EGC.
 
-Yogyakarta: Pustaka Pelajar. 
+- Suteja (2017) _Keperawatan Jiwa Konsep dan Praktik Asuhan Keperawatan Kesehatan Jiwa: Gangguan Jiwa dan Psikososial_ . Yogyakarta: Pustaka Baru Press.
 
-- Solehudin, Herliana, I. and Yeni Koto (2022) ‘Asuhan Keperawatan Pada Pasien Dengan Kehilangan’, _Open Access Jakarta Journal of Health Sciences_ , 1(4), pp. 142– 145. Available at: https://doi.org/10.53801/oajjhs.v1i4.27. 
+- Videbeck, S.L. (2010) _Buku Ajar Keperawatan Jiwa_ . Jakarta: EGC.
 
-- Stuart, G.W. (2014) _Buku Saku Keperawatan Jiwa_ . 5th edn. Jakarta: EGC. 
+- Wayne, G. (2024) _Grieving & Loss Diagnosis and Care Plane_ , _NurseLab_ . Available at: https://nurseslabs.com/grieving/ (Accessed: 4 January 2025).
 
-- Suteja (2017) _Keperawatan Jiwa Konsep dan Praktik Asuhan Keperawatan Kesehatan Jiwa: Gangguan Jiwa dan Psikososial_ . Yogyakarta: Pustaka Baru Press. 
+Yusuf, A., Fitryasari, R. and Nihayati, H.E. (2015) _Buku Ajar Keperawatan Kesehatan Jiwa_ . Jakarta: Salemba Medika.
 
-- Videbeck, S.L. (2010) _Buku Ajar Keperawatan Jiwa_ . Jakarta: EGC. 
+Yuvita, L. and Santoso, B.R. (2023) ‘Ansietas berhubungan dengan depresi pada lansia yang ditinggal pasangan hidup’, _Jurnal Keperawatan_ , 15(3), pp. 987–974. Available at: http://journal.stikeskendal.ac.id/index.php/Keperawatan.
 
-- Wayne, G. (2024) _Grieving & Loss Diagnosis and Care Plane_ , _NurseLab_ . Available at: https://nurseslabs.com/grieving/ (Accessed: 4 January 2025). 
+## BAB
 
-202 
+# ASUHAN KEPERAWATAN PADA PASIEN DENGAN DEPRESI 7
 
-Yusuf, A., Fitryasari, R. and Nihayati, H.E. (2015) _Buku Ajar Keperawatan Kesehatan Jiwa_ . Jakarta: Salemba Medika. 
+###### Ns. Nadia Sintia Wardany, M.Kep
 
-203 
+###### A. Pendahuluan
 
-Yuvita, L. and Santoso, B.R. (2023) ‘Ansietas berhubungan dengan depresi pada lansia yang ditinggal pasangan hidup’, _Jurnal Keperawatan_ , 15(3), pp. 987–974. Available at: http://journal.stikeskendal.ac.id/index.php/Keperawatan. 
+Depresi adalah salah satu gangguan kesehatan mental yang paling umum dan menjadi penyebab utama disabilitas di seluruh dunia. Menurut data dari World Health Organization (WHO, 2023), lebih dari 280 juta orang di dunia mengalami depresi. Kondisi ini tidak hanya berdampak pada kesehatan mental pasien, tetapi juga mempengaruhi aspek fisik, sosial, dan ekonomi mereka. Depresi dapat menyebabkan penurunan kualitas hidup secara signifikan, peningkatan risiko penyakit kronis, dan, pada kasus yang berat, risiko bunuh diri. Dalam konteks keperawatan, pemahaman yang mendalam tentang depresi menjadi penting untuk memberikan asuhan keperawatan yang holistik, efektif, dan berbasis bukti.
 
-204 
+Gangguan ini dapat dialami oleh individu dari berbagai usia, jenis kelamin, dan latar belakang sosial, dengan prevalensi yang lebih tinggi pada wanita dibandingkan pria. Penelitian terbaru menunjukkan bahwa penyebab depresi bersifat multifaktorial, melibatkan faktor biologis, psikologis, sosial, dan lingkungan (Malhi & Mann, 2018). Dalam konteks
 
-## **BAB** 
+keperawatan, perawat memiliki peran penting dalam mendeteksi gejala awal depresi, memberikan dukungan emosional, serta membantu pasien menjalani rencana perawatan yang telah ditentukan. Asuhan keperawatan pada pasien dengan depresi tidak hanya berfokus pada pengelolaan gejala, tetapi juga mencakup
 
-# **ASUHAN KEPERAWATAN PADA PASIEN DENGAN DEPRESI 7** 
+pendekatan holistik untuk meningkatkan kualitas hidup pasien dan mencegah kekambuhan. Oleh karena itu, bab ini akan membahas secara mendalam mengenai konsep dasar asuhan keperawatan pada pasien dengan depresi, berdasarkan teori, penelitian, dan praktik klinis terbaru.
 
-###### **Ns. Nadia Sintia Wardany, M.Kep** 
+###### B. Sejarah Perkembangan Gangguan Depresi
 
-###### **A. Pendahuluan** 
+Depresi sebagai gangguan mental telah dikenal sejak zaman kuno, dengan deskripsi awal yang ditemukan dalam tulisan-tulisan Hippocrates pada abad ke-5 SM. Hippocrates menyebutkan istilah " _melancholia_ " yang digunakan untuk menggambarkan kondisi mental yang ditandai dengan kesedihan mendalam, ketakutan tanpa alasan yang jelas, dan kehilangan energi. Ia mengaitkan _melancholia_ dengan ketidakseimbangan cairan tubuh atau "humor," khususnya kelebihan empedu hitam ( _black bile_ ). Pendekatan ini mencerminkan pemahaman awal manusia tentang hubungan antara tubuh dan pikiran dalam konteks kesehatan mental (Kendler, 2020).
 
-Depresi adalah salah satu gangguan kesehatan mental yang paling umum dan menjadi penyebab utama disabilitas di seluruh dunia. Menurut data dari World Health Organization (WHO, 2023), lebih dari 280 juta orang di dunia mengalami depresi. Kondisi ini tidak hanya berdampak pada kesehatan mental pasien, tetapi juga mempengaruhi aspek fisik, sosial, dan ekonomi mereka. Depresi dapat menyebabkan penurunan kualitas hidup secara signifikan, peningkatan risiko penyakit kronis, dan, pada kasus yang berat, risiko bunuh diri. Dalam konteks keperawatan, pemahaman yang mendalam tentang depresi menjadi penting untuk memberikan asuhan keperawatan yang holistik, efektif, dan berbasis bukti. 
+Pada abad pertengahan, pemahaman tentang depresi mengalami kemunduran seiring dengan dominasi pandangan religius. Depresi sering kali dianggap sebagai akibat dari dosa atau gangguan spiritual. Namun, pada abad ke-17 dan ke-18, pemikiran ilmiah mulai berkembang, dan depresi mulai dipahami sebagai kondisi medis yang membutuhkan perhatian profesional. Salah satu tonggak penting dalam sejarah depresi adalah karya Robert Burton, _The Anatomy of Melancholy_ (1621), yang mencakup diskusi mendalam tentang faktor-faktor biologis, psikologis, dan sosial yang mempengaruhi kondisi ini (Stanford, 2020).
 
-Gangguan ini dapat dialami oleh individu dari berbagai usia, jenis kelamin, dan latar belakang sosial, dengan prevalensi yang lebih tinggi pada wanita dibandingkan pria. Penelitian terbaru menunjukkan bahwa penyebab depresi bersifat multifaktorial, melibatkan faktor biologis, psikologis, sosial, dan lingkungan (Malhi & Mann, 2018). Dalam konteks 
+Pada abad ke-20, pendekatan modern terhadap depresi mulai terbentuk seiring dengan berkembangnya ilmu psikologi dan psikiatri. Sigmund Freud, seorang tokoh
 
-205 
+penting dalam psikologi, mengaitkan depresi dengan konflik emosional yang tidak terselesaikan dan kehilangan yang mendalam. Kemudian, pada tahun 1960-an, perkembangan ilmu biologi menghasilkan
 
-keperawatan, perawat memiliki peran penting dalam mendeteksi gejala awal depresi, memberikan dukungan emosional, serta membantu pasien menjalani rencana perawatan yang telah ditentukan. Asuhan keperawatan pada pasien dengan depresi tidak hanya berfokus  pada pengelolaan  gejala,  tetapi  juga  mencakup 
+teori biokimia, yang menyatakan bahwa depresi berhubungan dengan ketidakseimbangan neurotransmitter seperti serotonin, norepinefrin, dan dopamin di otak (Malhi & Mann, 2018).
 
-206 
+Dalam konteks keperawatan, perhatian terhadap kesehatan mental pasien, termasuk depresi, mulai diintegrasikan ke dalam praktik keperawatan pada pertengahan abad ke-20. Pendekatan keperawatan holistik yang mencakup aspek biologis, psikologis, sosial, dan spiritual mulai diterapkan sebagai bagian dari perawatan pasien dengan depresi. Perawat tidak hanya bertugas untuk membantu pasien dalam menjalani pengobatan, tetapi juga berperan dalam memberikan dukungan emosional dan mempromosikan kesehatan mental melalui pendekatan berbasis empati (Barker, 2010).
 
-pendekatan holistik untuk meningkatkan kualitas hidup pasien dan mencegah kekambuhan. Oleh karena itu, bab ini akan membahas secara mendalam mengenai konsep dasar asuhan keperawatan pada pasien dengan depresi, berdasarkan teori, penelitian, dan praktik klinis terbaru. 
+###### C. Definisi Depresi
 
-###### **B. Sejarah Perkembangan Gangguan Depresi** 
+Disforia yang berarti gelisah atau tidak tenang, dan ketidakpuasan mendalam disertai dengan masalah tidur dan selera makan yang menurun dikenal sebagai Depresi (Saputri & Rahayu, 2020). Menurut Souery et al. (2011) depresi adalah suatu keadaan yang mempengaruhi perilaku, afektif, fisiologis, dan kognitif seseorang, menyebabkan perubahan pada pola dan respons yang biasa mereka lakukan.
 
-Depresi sebagai gangguan mental telah dikenal sejak zaman kuno, dengan deskripsi awal yang ditemukan dalam tulisan-tulisan Hippocrates pada abad ke-5 SM. Hippocrates menyebutkan istilah " _melancholia_ " yang digunakan untuk menggambarkan kondisi mental yang ditandai dengan kesedihan mendalam, ketakutan tanpa alasan yang jelas, dan kehilangan energi. Ia mengaitkan _melancholia_ dengan ketidakseimbangan cairan tubuh atau "humor," khususnya kelebihan empedu hitam ( _black bile_ ). Pendekatan ini mencerminkan pemahaman awal manusia tentang hubungan antara tubuh dan pikiran dalam konteks kesehatan mental (Kendler, 2020). 
+###### D. Rentang Respon Depresi
 
-Pada abad pertengahan, pemahaman tentang depresi mengalami kemunduran seiring dengan dominasi pandangan religius. Depresi sering kali dianggap sebagai akibat dari dosa atau gangguan spiritual. Namun, pada abad ke-17 dan ke-18, pemikiran ilmiah mulai berkembang, dan depresi mulai dipahami sebagai kondisi medis yang membutuhkan perhatian profesional. Salah satu tonggak penting dalam sejarah depresi adalah karya Robert Burton, _The Anatomy of Melancholy_ (1621), yang mencakup diskusi mendalam tentang faktor-faktor biologis, psikologis, dan sosial yang mempengaruhi kondisi ini (Stanford, 2020). 
+Towsend et al. (Townsend et al., 2010) membahas gejala depresi dalam rentang depresi berikut ini, berdasarkan intensitas gejalanya: rentang depresi dimulai dari depresi tidak menetap hingga depresi berat. Mengalami kekecewaan dalam kehidupan sehari-hari, seperti kehilangan orang yang disayangi atau kekalahan dalam pertandingan, dikenal sebagai depresi tidak
 
-Pada abad ke-20, pendekatan modern terhadap depresi mulai terbentuk seiring dengan berkembangnya ilmu psikologi dan psikiatri. Sigmund Freud, seorang tokoh 
+menetap. Depresi ringan dapat digambarkan dengan respon berduka normal, seperti proses berduka karena kehilangan orang yang disayangi atau penting, atau objek, seperti barang atau hewan kesayangan. Depresi sedang didefinisikan sebagai gangguan distimik di mana seseorang mengalami berduka yang berlebihan dan berkepanjangan,
 
-207 
+seperti gangguan distimik. Depresi berat adalah ketika gejala depresi lebih parah dari depresi sedang. Seseorang yang mengalami depresi berat menunjukkan bahwa mereka kehilangan kontak dengan dunia nyata karena tidak senang melakukan semua tugas harian mereka, dan khayalan bunuh diri adalah hal yang umum.
 
-penting dalam psikologi, mengaitkan depresi dengan konflik emosional yang tidak terselesaikan dan kehilangan yang mendalam. Kemudian, pada tahun 1960-an, perkembangan ilmu biologi menghasilkan 
+###### E. Patofisiologi Depresi
 
-208 
+Pada penelitian terbaru, patofisiologi gangguan depresi ditemukan bahwa orang dengan gangguan depresi memiliki kadar norepinefrin yang rendah. Selanjutnya, ditemukan bahwa terdapat disregulasi monoamine sentral serta defisiensi neurotransmiter yang dimediasi oleh serotonin, norepinefrin, dan dopamin. Neurotransmiter dianggap memainkan peran penting dalam penyebab depresi. Jika serotonin kurang, vertebrata dapat mengalami depresi, kecemasan, fobia, dan gangguan kesehatan mental lainnya. Ini karena serotonin tersebar luas di seluruh sistem saraf. Dopamin, prekursor epinefrin dan norepinefrin, adalah pemancar dominan di otak yang mengatur perilaku (Rauf et al., 2025)
 
-teori biokimia, yang menyatakan bahwa depresi berhubungan dengan ketidakseimbangan neurotransmitter seperti serotonin, norepinefrin, dan dopamin di otak (Malhi & Mann, 2018). 
+###### F. Etiologi Depresi
 
-Dalam konteks keperawatan, perhatian terhadap kesehatan mental pasien, termasuk depresi, mulai diintegrasikan ke dalam praktik keperawatan pada pertengahan abad ke-20. Pendekatan keperawatan holistik yang mencakup aspek biologis, psikologis, sosial, dan spiritual mulai diterapkan sebagai bagian dari perawatan pasien dengan depresi. Perawat tidak hanya bertugas untuk membantu pasien dalam menjalani pengobatan, tetapi juga berperan dalam memberikan dukungan emosional dan mempromosikan kesehatan mental melalui pendekatan berbasis empati (Barker, 2010). 
+Depresi adalah gangguan mental yang kompleks dengan etiologi multifaktorial yang melibatkan interaksi antara faktor biologis, psikologis, dan sosial. Pemahaman tentang penyebab depresi sangat penting untuk membantu dalam diagnosis, perencanaan intervensi, dan pengelolaan pasien secara holistic.
 
-###### **C. Definisi Depresi** 
+1. Faktor Biologis
 
-Disforia yang berarti gelisah atau tidak tenang, dan ketidakpuasan mendalam disertai dengan masalah tidur dan selera makan yang menurun dikenal sebagai Depresi (Saputri & Rahayu, 2020). Menurut Souery et al. (2011) depresi adalah suatu keadaan yang mempengaruhi perilaku, afektif, fisiologis, dan kognitif seseorang, menyebabkan perubahan pada pola dan respons yang biasa mereka lakukan. 
+   - a. Genetik: Risiko depresi lebih tinggi pada individu dengan riwayat keluarga depresi. Menurut penelitian, mereka yang memiliki riwayat depresi dalam keluarga mereka memiliki kemungkinan lebih
 
-###### **D. Rentang Respon Depresi** 
+besar untuk mengalami gangguan ini. _Twin studies_ memperkirakan bahwa heritabilitas depresi berkisar antara 40-50% (Sullivan et al., 2012). Namun, faktor genetik ini sering kali berinteraksi
 
-Towsend et al. (Townsend et al., 2010) membahas gejala depresi dalam rentang depresi berikut ini, berdasarkan intensitas gejalanya: rentang depresi dimulai dari depresi tidak menetap hingga depresi berat. Mengalami kekecewaan dalam kehidupan sehari-hari, seperti kehilangan orang yang disayangi atau kekalahan dalam pertandingan, dikenal sebagai depresi tidak 
+dengan faktor lingkungan, seperti trauma atau stres kronis.
 
-209 
+   - b. Ketidakseimbangan neurotransmitter: Gangguan serotonin dan norepinefrin. Secara biologis, depresi dikaitkan dengan ketidakseimbangan neurotransmitter, terutama serotonin, norepinefrin, dan dopamin, yang berperan penting dalam pengaturan suasana hati, tidur, dan nafsu makan. Penelitian menunjukkan bahwa gangguan pada sistem neurotransmiter ini dapat menyebabkan gejala-gejala depresi seperti anhedonia, insomnia, dan perasaan putus asa (Hasler, 2010). Selain itu, hiperaktivitas pada sumbu hipotalamus-pituitariadrenal (HPA) yang menyebabkan peningkatan kadar kortisol juga menjadi faktor penting. Kortisol yang tinggi secara kronis dapat merusak struktur otak seperti hipokampus, yang bertanggung jawab atas fungsi memori dan regulasi emosi (Pariante & Lightman, 2008).
 
-menetap. Depresi ringan dapat digambarkan dengan respon berduka normal, seperti proses berduka karena kehilangan orang yang disayangi atau penting, atau objek, seperti barang atau hewan kesayangan. Depresi sedang didefinisikan sebagai gangguan distimik di mana seseorang mengalami berduka yang berlebihan dan berkepanjangan, 
+   - c. Kondisi fisik: Penyakit kronis seperti diabetes dan kanker sering dikaitkan dengan depresi (Kendall et al., 2021).
 
-210 
+2. Faktor Psikologis
 
-seperti gangguan distimik. Depresi berat adalah ketika gejala depresi lebih parah dari depresi sedang. Seseorang yang mengalami depresi berat menunjukkan bahwa mereka kehilangan kontak dengan dunia nyata karena tidak senang melakukan semua tugas harian mereka, dan khayalan bunuh diri adalah hal yang umum. 
+   - a. Trauma masa kecil, seperti pelecehan atau kehilangan orang tua, juga dapat meningkatkan kerentanan psikologis terhadap depresi di kemudian hari (Hammen, 2015).
 
-###### **E. Patofisiologi Depresi** 
+   - b. Pola pikir negatif ( _negative cognitive triad_ ) yang melibatkan pandangan negatif terhadap : 1) merasa tidak berguna dan tidak dapat mencapai kebahagiaan; 2) adanya keyakinan negatif terhadap lingkungan, seperti terpapar terus menerus terhadap kegagalan dan kehilangan serta tuntutan dari
 
-Pada penelitian terbaru, patofisiologi gangguan depresi ditemukan bahwa orang dengan gangguan depresi memiliki kadar norepinefrin yang rendah. Selanjutnya, ditemukan bahwa terdapat disregulasi monoamine sentral serta defisiensi neurotransmiter yang dimediasi oleh serotonin, norepinefrin, dan dopamin. Neurotransmiter dianggap memainkan peran penting dalam penyebab depresi. Jika serotonin kurang, vertebrata dapat mengalami depresi, kecemasan, fobia, dan gangguan kesehatan mental lainnya. Ini karena serotonin tersebar luas di seluruh sistem saraf. Dopamin, prekursor epinefrin dan norepinefrin, adalah pemancar dominan di otak yang mengatur perilaku (Rauf et al., 2025) 
+lingkungan yang tidak mungkin untuk dicapai; dan 3) adanya keyakinan negatif terhadap masa depan, seperti merasa tidak berdaya dan percaya bahwa tidak ada yang bisa mengubah keadaan menjadi lebih baik (Beck, 2011).
 
-###### **F. Etiologi Depresi** 
+###### 3. Faktor Sosial
 
-Depresi adalah gangguan mental yang kompleks dengan etiologi multifaktorial yang melibatkan interaksi antara faktor biologis, psikologis, dan sosial. Pemahaman tentang penyebab depresi sangat penting untuk membantu dalam diagnosis, perencanaan intervensi, dan pengelolaan pasien secara holistic. 
+- a. Stres sosial, seperti konflik interpersonal, kemiskinan, pengangguran, atau isolasi sosial, dapat menjadi pemicu utama. Penelitian oleh Kessler et al. (2009) menunjukkan bahwa individu yang mengalami tekanan sosial kronis memiliki risiko lebih tinggi untuk mengembangkan depresi.
 
-1. Faktor Biologis 
+- b. Stigma terhadap masalah kesehatan mental seringkali menghambat individu untuk mencari bantuan, sehingga memperburuk kondisi mereka.
 
-   - a. Genetik: Risiko depresi lebih tinggi pada individu dengan riwayat keluarga depresi. Menurut penelitian, mereka yang memiliki riwayat depresi dalam keluarga mereka memiliki kemungkinan lebih 
+###### G. Gejala Klinis Depresi
 
-211 
+Menurut Diagnostic and Statistical Manual of Mental Disorders, edisi ke-5 (DSM-5), depresi mayor ( _Major Depressive Disorder/MDD_ ) didiagnosis jika terdapat lima atau lebih gejala berikut selama dua minggu atau lebih, dengan salah satu gejala utama berupa mood depresi atau kehilangan minat/kesenangan dan kehilangan energi seperti cepat lelah. Gejala depresi dapat dibagi menjadi tiga kategori utama:
 
-besar untuk mengalami gangguan ini. _Twin studies_ memperkirakan bahwa heritabilitas depresi berkisar antara 40-50% (Sullivan et al., 2012). Namun, faktor genetik ini sering kali berinteraksi 
+1. Gejala Emosional: Mood depresi hampir sepanjang hari, kehilangan minat atau kesenangan dalam aktivitas, perasaan tidak berharga atau bersalah berlebihan, mudah menangis, kecemasan, mudah tersinggung, tidak memiliki rasa percaya diri.
 
-212 
+2. Gejala Kognitif: Kesulitan berkonsentrasi, hilang ingatan, pesimisme, dan pikiran berulang tentang kematian atau bunuh diri.
 
-dengan faktor lingkungan, seperti trauma atau stres kronis. 
+3. Gejala Fisik: Kelelahan atau kehilangan energi, perubahan pola tidur (insomnia/hypersomnia), dan penurunan berat badan tanpa sebab jelas atau perubahan nafsu makan (APA, 2013). Gejala lainnya yang biasa ditemukan yaitu : tidak nafsu makan atau makan berlebihan, komplikasi pada sistem pencernaan,
 
-   - b. Ketidakseimbangan neurotransmitter: Gangguan serotonin dan norepinefrin. Secara biologis, depresi dikaitkan dengan ketidakseimbangan neurotransmitter, terutama serotonin, norepinefrin, dan dopamin, yang berperan penting dalam pengaturan suasana hati, tidur, dan nafsu makan. Penelitian menunjukkan bahwa gangguan pada sistem neurotransmiter ini dapat menyebabkan gejala-gejala depresi seperti anhedonia, insomnia, dan perasaan putus asa (Hasler, 2010). Selain itu, hiperaktivitas pada sumbu hipotalamus-pituitariadrenal (HPA) yang menyebabkan peningkatan kadar kortisol juga menjadi faktor penting. Kortisol yang tinggi secara kronis dapat merusak struktur otak seperti hipokampus, yang bertanggung jawab atas fungsi memori dan regulasi emosi (Pariante & Lightman, 2008). 
+merasakan kelelahan, nyeri dan pegal pada area kaki dan tangan (Oktavia, 2024)
 
-   - c. Kondisi fisik: Penyakit kronis seperti diabetes dan kanker sering dikaitkan dengan depresi (Kendall et al., 2021). 
+Tanpa memandang usia, jenis kelamin, atau latar belakang sosial, seseorang dapat mengalami depresi. World Health Organization (WHO, 2023) mengungkapkan penyebab utama disabilitas di seluruh dunia adalah depresi, yang lebih umum pada wanita dibandingkan pria.
 
-2. Faktor Psikologis 
+###### H. Klasifikasi Depresi
 
-   - a. Trauma masa kecil, seperti pelecehan atau kehilangan orang tua, juga dapat meningkatkan kerentanan psikologis terhadap depresi di kemudian hari (Hammen, 2015). 
+Menurut (Rauf et al., 2025) depresi dikategorikan menjadi:
 
-   - b. Pola pikir negatif ( _negative cognitive triad_ ) yang melibatkan pandangan negatif terhadap : 1) merasa tidak berguna dan tidak dapat mencapai kebahagiaan; 2) adanya keyakinan negatif terhadap lingkungan, seperti terpapar terus menerus terhadap kegagalan dan kehilangan serta tuntutan dari 
+1. Depresi ringan Pada depresi ringan minimal terdapat 2 dari 3 gejala utama dan terdapat 2 gejala lainnya serta durasi kurang dari 2 minggu.
 
-213 
+2. Depresi Sedang Depresi sedang sama dengan depresi ringan dengan terdapat 4 gejala lainnya serta terdapat kesulitan untuk beraktivitas.
 
-lingkungan yang tidak mungkin untuk dicapai; dan 3) adanya keyakinan negatif terhadap masa depan, seperti merasa tidak berdaya dan percaya bahwa tidak ada yang bisa mengubah keadaan menjadi lebih baik (Beck, 2011). 
+3. Depresi Berat Pada depresi berat diklasifikasikan menjadi tanpa gejala psikotik dan dengan gejala psikotik yaitu terdapat halusinasi baik auditorik maupun olfaktori.
 
-214 
+Sedangkan berdasarkan karakteristik, depresi diklasifikasikan menjadi :
 
-###### 3. Faktor Sosial 
+1. Gangguan Depresi Mayor : Seseorang tidak lagi tertarik pada aktivitas yang biasa mereka lakukan atau merasa sedih, putus asa, atau terpuruk selama minimal dua minggu. Tanda lainnya termasuk penurunan nafsu makan, penurunan atau penambahan berat badan yang mencolok, masalah tidur, gelisah, kesulitan berkonsentrasi, dan halusinasi, seperti mendengar suara yang dianggap sebagai pikiran negatif.
 
-- a. Stres sosial, seperti konflik interpersonal, kemiskinan, pengangguran, atau isolasi sosial, dapat menjadi pemicu utama. Penelitian oleh Kessler et al. (2009) menunjukkan bahwa individu yang mengalami tekanan sosial kronis memiliki risiko lebih tinggi untuk mengembangkan depresi. 
+2. Gangguan Distimik : Ini adalah jenis gangguan yang hampir sama dengan depresi mayor tetapi lebih ringan. Ditandai dengan suasana hati yang sedih atau terpuruk dalam tekanan tanpa gejala psikotik (Hadi et al., 2018).
 
-- b. Stigma terhadap masalah kesehatan mental seringkali menghambat individu untuk mencari bantuan, sehingga memperburuk kondisi mereka. 
+###### I. Penatalaksanaan Depresi
 
-###### **G. Gejala Klinis Depresi** 
+Penatalaksanaan depresi melibatkan pendekatan holistik yang mencakup terapi farmakologis, psikologis, dan non farmakologis:
 
-Menurut Diagnostic and Statistical Manual of Mental Disorders, edisi ke-5 (DSM-5), depresi mayor ( _Major Depressive Disorder/MDD_ ) didiagnosis jika terdapat lima atau lebih gejala berikut selama dua minggu atau lebih, dengan salah satu gejala utama berupa mood depresi atau kehilangan minat/kesenangan dan kehilangan energi seperti cepat lelah. Gejala depresi dapat dibagi menjadi tiga kategori utama: 
+1. Farmakologis:
 
-1. Gejala Emosional: Mood depresi hampir sepanjang hari, kehilangan minat atau kesenangan dalam aktivitas, perasaan tidak berharga atau bersalah berlebihan, mudah menangis, kecemasan, mudah tersinggung, tidak memiliki rasa percaya diri. 
+   - a. Antidepresan SSRI ( _Selective Serotonin Reuptake Inhibitors_ ) seperti fluoxetine dan sertraline.
 
-2. Gejala Kognitif: Kesulitan berkonsentrasi, hilang ingatan, pesimisme, dan pikiran berulang tentang kematian atau bunuh diri. 
+   - b. SNRI ( _Serotonin-Norepinephrine Reuptake Inhibitors_ ) seperti venlafaxine.
 
-3. Gejala Fisik: Kelelahan atau kehilangan energi, perubahan pola tidur (insomnia/hypersomnia), dan penurunan berat badan tanpa sebab jelas atau perubahan nafsu makan (APA, 2013). Gejala lainnya yang biasa ditemukan yaitu : tidak nafsu makan atau makan berlebihan, komplikasi pada sistem pencernaan, 
+   - c. Antidepresan adalah obat yang paling umum digunakan untuk mengobati depresi. Terdapat beberapa kelas antidepresan, termasuk _selective serotonin reuptake inhibitors_ (SSRIs), _serotoninnorepinephrine reuptake inhibitors_ (SNRIs), dan _tricyclic antidepressants_ (TCAs). Pemilihan jenis obat tergantung pada gejala, riwayat kesehatan, dan respons pasien terhadap pengobatan sebelumnya
 
-215 
+2. Psikologis:
 
-merasakan kelelahan, nyeri dan pegal pada area kaki dan tangan (Oktavia, 2024) 
+   - a. _Interpersonal Therapy_ (IPT): Dilakukan untuk memberikan dukungan psikoterapi jangka pendek yang berfokus pada interaksi antar individu dan gejala yang muncul (fokus pada perbaikan hubungan interpersonal).
 
-216 
+   - b. Terapi kognitif perilaku (CBT) adalah salah satu bentuk psikoterapi yang paling efektif untuk depresi. CBT membantu pasien mengidentifikasi dan mengubah pola pikir negatif yang berkontribusi terhadap depresi. Selain CBT, terapi interpersonal dan terapi perilaku juga dapat digunakan.
 
-Tanpa memandang usia, jenis kelamin, atau latar belakang sosial, seseorang dapat mengalami depresi. World Health Organization (WHO, 2023) mengungkapkan penyebab utama disabilitas di seluruh dunia adalah depresi, yang lebih umum pada wanita dibandingkan pria. 
+   - c. Menulis Ekspresif : suatu proses katarsis, karena menceritakan pengalaman (pahit) seseorang dalam sebuah buku akan mengubah cara orang berpikir tentang pengalaman itu dan memulihkan depresi yang dibuang ke dalam kata, kalimat, dan paragraf
 
-###### **H. Klasifikasi Depresi** 
+yang mereka tulis. (Pragallapati et al., 2021).
 
-Menurut (Rauf et al., 2025) depresi dikategorikan menjadi: 
+3. Nonfarmakologis:
 
-1. Depresi ringan Pada depresi ringan minimal terdapat 2 dari 3 gejala utama dan terdapat 2 gejala lainnya serta durasi kurang dari 2 minggu. 
+   - a. Aktivitas fisik: Penelitian menunjukkan bahwa olahraga dapat mengurangi gejala depresi (Schuch et al., 2016)
 
-2. Depresi Sedang Depresi sedang sama dengan depresi ringan dengan terdapat 4 gejala lainnya serta terdapat kesulitan untuk beraktivitas. 
+   - b. Terapi elektrokonvulsif (ECT): Untuk kasus depresi berat yang tidak responsif terhadap terapi lain.
 
-3. Depresi Berat Pada depresi berat diklasifikasikan menjadi tanpa gejala psikotik dan dengan gejala psikotik yaitu terdapat halusinasi baik auditorik maupun olfaktori. 
+   - c. Terapi cahaya juga digunakan untuk mengobati depresi musiman ( _Seasonal Affective Disorder - SAD_ ).
 
-Sedangkan berdasarkan karakteristik, depresi diklasifikasikan menjadi : 
+   - d. Dukungan emosional: Perawat dapat memberikan dukungan emosional dan membantu pasien memahami situasi mereka. Ini dapat mencakup memberikan dukungan moral, mengajarkan mereka cara mengelola stres, atau membantu mereka menemukan sumber dukungan tambahan di masyarakat.
 
-1. Gangguan Depresi Mayor : Seseorang tidak lagi tertarik pada aktivitas yang biasa mereka lakukan atau merasa sedih, putus asa, atau terpuruk selama minimal dua minggu. Tanda lainnya termasuk penurunan nafsu makan, penurunan atau penambahan berat badan yang mencolok, masalah tidur, gelisah, kesulitan berkonsentrasi, dan halusinasi, seperti mendengar suara yang dianggap sebagai pikiran negatif. 
+   - e. Konseling keluarga: Teman dan keluarga pasien juga dapat sangat membantu pemulihan pasien. Perawat dapat membantu mereka memahami depresi dan memberikan dukungan emosional
 
-2. Gangguan Distimik : Ini adalah jenis gangguan yang hampir sama dengan depresi mayor tetapi lebih ringan. Ditandai dengan suasana hati yang sedih atau terpuruk dalam tekanan tanpa gejala psikotik (Hadi et al., 2018). 
+   - f. Selain itu, perubahan gaya hidup seperti olahraga teratur, diet sehat, dan dukungan sosial dapat membantu mengurangi gejala depresi.
 
-   - 217 
+Banyak penelitian menunjukkan bahwa kombinasi medikasi dan psikoterapi dapat memberikan hasil yang lebih baik dibandingkan dengan salah satu metode saja. Terapi kombinasi seringkali direkomendasikan untuk pasien dengan depresi berat atau yang tidak merespons pengobatan tunggal.
 
-###### **I. Penatalaksanaan Depresi** 
+- **J. Asuhan Keperawatan pada Pasien dengan Depresi**
 
-Penatalaksanaan depresi melibatkan pendekatan holistik yang mencakup terapi farmakologis, psikologis, dan non farmakologis: 
+   1. Pengkajian
 
-1. Farmakologis: 
+      - a. Identitas
 
-   - a. Antidepresan SSRI ( _Selective Serotonin Reuptake Inhibitors_ ) seperti fluoxetine dan sertraline. 
+         - 1) Biodata Pasien : Nama, Usia, Jenis kelamin,
 
-   - b. SNRI ( _Serotonin-Norepinephrine Reuptake Inhibitors_ ) seperti venlafaxine. 
+Alamat, Suku/bangsa, Status pernikahan, Agama/ keyakinan, Pekerjaan, Diagnosa medik, No. medical record, Tanggal masuk, Tanggal pengkajian
 
-   - c. Antidepresan adalah obat yang paling umum digunakan untuk mengobati depresi. Terdapat beberapa kelas antidepresan, termasuk _selective serotonin reuptake inhibitors_ (SSRIs), _serotoninnorepinephrine reuptake inhibitors_ (SNRIs), dan _tricyclic antidepressants_ (TCAs). Pemilihan jenis obat tergantung pada gejala, riwayat kesehatan, dan respons pasien terhadap pengobatan sebelumnya 
+- 2) Biodata Penanggung jawab : Nama, Usia, Jenis kelamin, Pekerjaan, Hubungan dengan klien.
 
-2. Psikologis: 
+- b. Alasan Masuk
 
-   - a. _Interpersonal Therapy_ (IPT): Dilakukan untuk memberikan dukungan psikoterapi jangka pendek yang berfokus pada interaksi antar individu dan gejala yang muncul (fokus pada perbaikan hubungan interpersonal). 
+Keluhan utama dan riwayat penyakit klien. Keluhan utama mencakup alasan klien atau keluarga datang ke rumah sakit serta keluhan yang diajukan selama pengkajian.
 
-   - b. Terapi kognitif perilaku (CBT) adalah salah satu bentuk psikoterapi yang paling efektif untuk depresi. CBT membantu pasien mengidentifikasi dan mengubah pola pikir negatif yang berkontribusi terhadap depresi. Selain CBT, terapi interpersonal dan terapi perilaku juga dapat digunakan. 
+- c. Faktor Predisposisi
 
-   - c. Menulis Ekspresif : suatu proses katarsis, karena menceritakan pengalaman (pahit) seseorang dalam sebuah buku akan mengubah cara orang berpikir tentang pengalaman itu dan memulihkan depresi yang dibuang ke dalam kata, kalimat, dan paragraf 
+Depresi, gangguan mood, dianggap menggambarkan gangguan sistem limbik, hipotalamus, dan ganglia basalis, yang bertanggung jawab atas emosi manusia (Videbeck, 2008). (1) Teori biologis, seperti genetik, radiokimia, dan hormon, (2) teori psikodinamik, yang bermula dari mengabaikan bayi, (3) teori kognitif, dan (4) teori sosial, yang berkaitan dengan kehilangan peran atau hubungan hidup, dapat digunakan untuk mengidentifikasi penyebab depresi.
 
-218 
+- d. Faktor Presipitasi
 
-yang mereka tulis. (Pragallapati et al., 2021). 
+Faktor biologis, psikologis, dan sosial budaya dapat menyebabkan gangguan alam perasaan. Faktor biologis termasuk perubahan fisik yang disebabkan oleh obat-obatan atau berbagai penyakit fisik, seperti infeksi, neoplasma, dan ketidakseimbangan metabolisme. Faktor psikologis termasuk kehilangan kasih sayang, seperti kehilangan cinta, seseorang, dan harga diri. Faktor sosial budaya termasuk kehilangan peran, pekerjaan, atau hubungan.
 
-219 
+- e. Pemeriksaan Fisik
 
-3. Nonfarmakologis: 
+Menurut keluhan klien, pemeriksaan fisik meliputi pengukuran tanda vital seperti berat badan dan tinggi badan.
 
-   - a. Aktivitas fisik: Penelitian menunjukkan bahwa olahraga dapat mengurangi gejala depresi (Schuch et al., 2016) 
+- f. Psikososial
 
-   - b. Terapi elektrokonvulsif (ECT): Untuk kasus depresi berat yang tidak responsif terhadap terapi lain. 
+Psikososial mencakup genogram yang menunjukkan pola interaksi, faktor genetik dalam
 
-   - c. Terapi cahaya juga digunakan untuk mengobati depresi musiman ( _Seasonal Affective Disorder - SAD_ ). 
+keluarga yang dikaitkan dengan gangguan jiwa, dan studi tentang konsep diri, hubungan sosial dan spiritual. Data yang biasanya dikumpulkan dari klien yang mengalami
 
-   - d. Dukungan emosional: Perawat dapat memberikan dukungan emosional dan membantu pasien memahami situasi mereka. Ini dapat mencakup memberikan dukungan moral, mengajarkan mereka cara mengelola stres, atau membantu mereka menemukan sumber dukungan tambahan di masyarakat. 
+masalah interaksi sosial termasuk menarik diri, yang merupakan gangguan pada harga diri.
 
-   - e. Konseling keluarga: Teman dan keluarga pasien juga dapat sangat membantu pemulihan pasien. Perawat dapat membantu mereka memahami depresi dan memberikan dukungan emosional 
+- g. Status Mental
 
-   - f. Selain itu, perubahan gaya hidup seperti olahraga teratur, diet sehat, dan dukungan sosial dapat membantu mengurangi gejala depresi. 
+Data yang sering muncul tentang status mental termasuk penurunan kemampuan motorik, pembicaraan pasif, perasaan sedih, dan perubahan sensori atau persepsi seperti halusinasi.
 
-Banyak penelitian menunjukkan bahwa kombinasi medikasi dan psikoterapi dapat memberikan hasil yang lebih baik dibandingkan dengan salah satu metode saja. Terapi kombinasi seringkali direkomendasikan untuk pasien dengan depresi berat atau yang tidak merespons pengobatan tunggal. 
+- h. Kebutuhan Persiapan Pulang
 
-- **J. Asuhan Keperawatan pada Pasien dengan Depresi** 
+Ini mencakup seberapa siap pasien untuk pulang atau menjalani perawatan di rumah, seperti makan, BAB/BAK, mandi, berpakaian, istirahat dan tidur, penggunaan obat, perawatan kesehatan, aktivitas di dalam rumah, dan aktivitas di luar rumah.
 
-   1. Pengkajian 
+- i. Mekanisme Koping
 
-      - a. Identitas 
+Ini adalah mekanisme yang digunakan untuk menangani stres, seperti mencari solusi masalah langsung dan melindungi diri. Ini adalah mekanisme yang umum digunakan oleh orang untuk mengatasi kecemasan menarik diri.
 
-         - 1) Biodata Pasien : Nama, Usia, Jenis kelamin, 
+- j. Pengetahuan
 
-220 
+Kurang pengetahuan tentang faktor penyebab penyakit jiwa, sistem pendukung, koping, dan lainnya termasuk.
 
-Alamat, Suku/bangsa, Status pernikahan, Agama/ keyakinan, Pekerjaan, Diagnosa medik, No. medical record, Tanggal masuk, Tanggal pengkajian 
+- k. Aspek Medis
 
-- 2) Biodata Penanggung jawab : Nama, Usia, Jenis kelamin, Pekerjaan, Hubungan dengan klien. 
+Data yang dikumpulkan mencakup diagnosis medis dan terapi yang diterima klien.
 
-221 
+2. Analisa Data
 
-- b. Alasan Masuk 
+   - a. Data subjektif
 
-Keluhan utama dan riwayat penyakit klien. Keluhan utama mencakup alasan klien atau keluarga datang ke rumah sakit serta keluhan yang diajukan selama pengkajian. 
+Klien mengatakan sedih, klien mengatakan tidak bergairah untuk melakukan aktivitas, klien mengatakan menyesali sesuatu hal, klien mengatakan merasa bersalah, klien merasa ditolak, klien merasa tidak berdaya, merasa tidak berharga.
 
-- c. Faktor Predisposisi 
+- b. Data objektif
 
-Depresi, gangguan mood, dianggap menggambarkan gangguan sistem limbik, hipotalamus, dan ganglia basalis, yang bertanggung jawab atas emosi manusia (Videbeck, 2008). (1) Teori biologis, seperti genetik, radiokimia, dan hormon, (2) teori psikodinamik, yang bermula dari mengabaikan bayi, (3) teori kognitif, dan (4) teori sosial, yang berkaitan dengan kehilangan peran atau hubungan hidup, dapat digunakan untuk mengidentifikasi penyebab depresi. 
+Klien tampak sedih, murung, lambat, lemah, lesu, tidak bergairah, cemas, marah
 
-- d. Faktor Presipitasi 
+   - c. Rumusan Masalah
 
-Faktor biologis, psikologis, dan sosial budaya dapat menyebabkan gangguan alam perasaan. Faktor biologis termasuk perubahan fisik yang disebabkan oleh obat-obatan atau berbagai penyakit fisik, seperti infeksi, neoplasma, dan ketidakseimbangan metabolisme. Faktor psikologis termasuk kehilangan kasih sayang, seperti kehilangan cinta, seseorang, dan harga diri. Faktor sosial budaya termasuk kehilangan peran, pekerjaan, atau hubungan. 
+      - 1) Resiko tinggi terjadi kekerasan yang diarahkan pada diri sendiri
 
-- e. Pemeriksaan Fisik 
+      - 2) Sedih kronis
 
-Menurut keluhan klien, pemeriksaan fisik meliputi pengukuran tanda vital seperti berat badan dan tinggi badan. 
+      - 3) Harga diri rendah kronis
 
-- f. Psikososial 
+      - 4) Koping individu tidak efektif
 
-Psikososial mencakup genogram yang menunjukkan pola interaksi, faktor genetik dalam 
+      - 5) Koping keluarga tidak efektif
 
-222 
+3. Diagnosa
 
-keluarga yang dikaitkan dengan gangguan jiwa, dan studi tentang konsep diri, hubungan sosial dan spiritual. Data yang biasanya dikumpulkan dari klien yang mengalami 
+Diagnosa keperawatan yang umum muncul pada klien dengan gangguan alam perasaan : depresi yaitu :
 
-223 
+- a. Resiko bunuh diri
 
-masalah interaksi sosial termasuk menarik diri, yang merupakan gangguan pada harga diri. 
+- b. Ketidakberdayaan
 
-- g. Status Mental 
+- c. Harga diri rendah kronis
 
-Data yang sering muncul tentang status mental termasuk penurunan kemampuan motorik, pembicaraan pasif, perasaan sedih, dan perubahan sensori atau persepsi seperti halusinasi. 
+- d. Koping individu tidak efektif
 
-- h. Kebutuhan Persiapan Pulang 
+**DAFTAR PUSTAKA**
 
-Ini mencakup seberapa siap pasien untuk pulang atau menjalani perawatan di rumah, seperti makan, BAB/BAK, mandi, berpakaian, istirahat dan tidur, penggunaan obat, perawatan kesehatan, aktivitas di dalam rumah, dan aktivitas di luar rumah. 
+# BAB 8
 
-- i. Mekanisme Koping 
+#### ASUHAN KEPERAWATAN PADA PASIEN DENGAN PERILAKU KEKERASAN
 
-Ini adalah mekanisme yang digunakan untuk menangani stres, seperti mencari solusi masalah langsung dan melindungi diri. Ini adalah mekanisme yang umum digunakan oleh orang untuk mengatasi kecemasan menarik diri. 
+###### Hikmawati, S.Kep., Ns., M.Kes
 
-- j. Pengetahuan 
+###### A. Pengertian Perilaku Kekerasan
 
-Kurang pengetahuan tentang faktor penyebab penyakit jiwa, sistem pendukung, koping, dan lainnya termasuk. 
+Menurut (Stuart, G. W. dan Sundeen, 2002), perilaku kekerasan merupakan bagian dari rentang respon marah yang paling maladaptif, yaitu amuk. Marah merupakan perasaan jengkel yang timbul sebagai respons terhadap kecemasan (kebutuhan yang tidak terpenuhi) yang dirasakan sebagai ancaman.
 
-- k. Aspek Medis 
+Amuk merupakan respon kemarahan yang paling maladaptif yang ditandai dengan perasaan marah dan bermusuhan yang kuat disertai hilangnya kontrol, yang individu dapat merusak diri sendiri, orang lain, atau lingkungan (Keliat,1991).
 
-Data yang dikumpulkan mencakup diagnosis medis dan terapi yang diterima klien. 
+###### B. Etiologi Perilaku Kekerasan
 
-2. Analisa Data 
+1. Faktor Predisposisi
 
-   - a. Data subjektif 
+   - a. Faktor Genetik
 
-Klien mengatakan sedih, klien mengatakan tidak bergairah untuk melakukan aktivitas, klien mengatakan menyesali sesuatu hal, klien mengatakan merasa bersalah, klien merasa ditolak, klien merasa tidak berdaya, merasa tidak berharga. 
+Adanya anggota keluarga ang mengalami gangguan jiwa, adanya faktor gen yang diturunkan melalui orang tua, menjadipotensi perilaku agresif.
 
-224 
+- b. Faktor Psikologis
 
-- b. Data objektif 
+Hasil akumulasi dari frustasi yang dapat dipengaruhi oleh riwayat tumbuh kembang seseorang (life span history), ketidakpuasan fase oral (0-2 tahun) dan pemenuhan kebutuhan air susu yang tidak cukup atau pola asuh yang tidak mendukung serta lingkungan keluarga atau luar rumah merupakan model dan perilaku yang ditiru oleh anak anggota keluarga cenderung mengembangkan sikap agresif dan bermusuhan setelah dewasa sebagai kompensasi adanya ketidakpercayaan terhadap lingkungan. Anak mencontoh dari lingkungan sekitarnya seperti : riwayat penggunaan NAPZA (narkotika, psikotropika dan zat adiptif lainnya), memungkinkan individu meniru perilaku tersebut tersebut. Lingkungan sosial (social environment theory) menyatakan bahwa lingkungan sosial sangat mempengaruhi sikap individu dalam mengekspresikan marah. Norma budaya dapat mendukung individu untuk berespon asertif atau agresif.(Asiva Noor Rachmayani, 2015)
 
-Klien tampak sedih, murung, lambat, lemah, lesu, tidak bergairah, cemas, marah 
+- c. Faktor Presipitasi
 
-225 
+Faktor presipitasi untuk berperilaku kekerasan pada setiap orang berbeda, dimana stressor dipengaruhi dari dalam maupun dari luar, seperti proses kehilangan pekerjaan, kehilangan orang yang dicintai, kehilangan bagian anggota tubuh, adanya penyakit yang berkepanjangan (fase exhaustion),
 
-   - c. Rumusan Masalah 
+terjadinya bullyng. Individu bersifar unik, berbeda satu orang dengan yang lain. Stressor tersebut dapat merupakan penyebab yang berasal dari dalam maupun luar individu.
 
-      - 1) Resiko tinggi terjadi kekerasan yang diarahkan pada diri sendiri 
+Stressor dari lingkungan meliputi trauma fisik (penganiayaan, pemerkosaan, bullying), akibat media social pada game, serangan haters, informasi media yang salah), lingkungan alam: terjadinya bencana.
 
-      - 2) Sedih kronis 
+###### C. Mekanisme Koping
 
-      - 3) Harga diri rendah kronis 
+Mekanisme koping yang umum digunakan adalah mekanisme pertahanan ego seperti displacement, sublimasi, proyeksi, depresi, dan reaksi formasi. (Makrifatul Azizah, Zainuri and Akbar, 2016)
 
-      - 4) Koping individu tidak efektif 
+1. Displacement : melepaskan perasaan tertekannya bermusuhan pada objek yang begitu pada mulanya yang membangkitkan emosi.
 
-      - 5) Koping keluarga tidak efektif 
+2. Proyeksi : menyalahkan orang lain mengenai keinginannya yang tidak baik.
 
-3. Diagnosa 
+3. Depresi : menekan perasaan orang yang menyakitkan atau konflik ingatan dari kesadaran yang cenderung
 
-Diagnosa keperawatan yang umum muncul pada klien dengan gangguan alam perasaan : depresi yaitu : 
+memperluaskan mekanisme ego lainnya.
 
-- a. Resiko bunuh diri 
+4. Reaksi formasi : pembentukkan sikap kesdaran dan pola perilaku yang berlawanan dengan benar-benar dilakukan orang lain.
 
-- b. Ketidakberdayaan 
+###### D. Tanda dan Gejala
 
-- c. Harga diri rendah kronis 
+1. Fisik
 
-- d. Koping individu tidak efektif 
+   - a. Muka merah dan tegang.
 
-226 
+   - b. Mata melotot/pandangan tajam.
 
-**DAFTAR PUSTAKA** 
+   - c. Tangan mengepal.
 
-227 
+   - d. Rahan mengatup.
 
-# **BAB 8** 
+   - e. Wajah memerah dan tegang.
 
-#### **ASUHAN KEPERAWATAN PADA PASIEN DENGAN PERILAKU KEKERASAN** 
+   - f. Postur tubuh kaku.
 
-###### **Hikmawati, S.Kep., Ns., M.Kes** 
+- g. Pandangan tajam.
 
-###### **A. Pengertian Perilaku Kekerasan** 
+- h. Mengatupkan rahang dengan kuat.
 
-Menurut (Stuart, G. W. dan Sundeen, 2002), perilaku kekerasan merupakan bagian dari rentang respon marah yang paling maladaptif, yaitu amuk. Marah merupakan perasaan jengkel yang timbul sebagai respons terhadap kecemasan (kebutuhan yang tidak terpenuhi) yang dirasakan sebagai ancaman. 
+- i. Mengepalkan tangan.
 
-Amuk merupakan respon kemarahan yang paling maladaptif yang ditandai dengan perasaan marah dan bermusuhan yang kuat disertai hilangnya kontrol, yang individu dapat merusak diri sendiri, orang lain, atau lingkungan (Keliat,1991). 
+- j. Jalan mondar-mandir.
 
+###### 2. Verbal
 
+   - a. Bicara kasar.
 
-<!-- Start of picture text -->
-RENTANG RESPONS MARAH<br>Adaptif Maladaptif<br>Asertif Frustasi —Pasif Agresit ‘Amuk<br>GAMBAR 10.1. Rentang Respons March<br>Keterangan:<br>Asertif : Kemarahan yang diungkapkan tanpa menyakiti orang lain.<br>Frustasi : Kegagalan mencapai tujuan, tidak realitas/terhambat.<br>Pasif + Respons lanjutan yang pasien tidak mampu mengungkapkan perasaan.<br>Agresif : Perilaku destruktif tapi masih terkontrol.<br>Amuk_ ; Perilaku destruktif yang tidak terkontrol.<br><!-- End of picture text -->
+   - b. Suara tinggi, membentak atau berteriak.
 
-228 
+   - c. Mengancam secara verbal atau fisik.
 
-###### **B. Etiologi Perilaku Kekerasan** 
+   - d. Mengumpat dengan kata-kata kotor
 
-1. Faktor Predisposisi 
+   - e. Suara keras.
 
-   - a. Faktor Genetik 
+   - f. Ketus.
 
-Adanya anggota keluarga ang mengalami gangguan jiwa, adanya faktor gen yang diturunkan melalui orang tua, menjadipotensi perilaku agresif. 
+3. Perilaku
 
-- b. Faktor Psikologis 
+   - Tidak adekuat, tidak aman dan nyaman, rasa terganggu, dan dendam dan jengkel
 
-Hasil akumulasi dari frustasi yang dapat dipengaruhi oleh riwayat tumbuh kembang seseorang (life span history), ketidakpuasan fase oral (0-2 tahun) dan pemenuhan kebutuhan air susu yang tidak cukup atau pola asuh yang tidak mendukung serta lingkungan keluarga atau luar rumah merupakan model dan perilaku yang ditiru oleh anak anggota keluarga cenderung mengembangkan sikap agresif dan bermusuhan setelah dewasa sebagai kompensasi adanya ketidakpercayaan terhadap lingkungan. Anak mencontoh dari lingkungan sekitarnya seperti : riwayat penggunaan NAPZA (narkotika, psikotropika dan zat adiptif lainnya), memungkinkan individu meniru perilaku tersebut tersebut. Lingkungan sosial (social environment theory) menyatakan bahwa lingkungan sosial sangat mempengaruhi sikap individu dalam mengekspresikan marah. Norma budaya dapat mendukung individu untuk berespon asertif atau agresif.(Asiva Noor Rachmayani, 2015) 
+4. Emosi
 
-- c. Faktor Presipitasi 
+Tidak adekuat, tidak aman dan nyaman, rasa terganggu, dendam dan jengkel, tidak berdaya, bermusuhan, mengamuk, ingin berkelahi, menyalahkan, dan menuntut.
 
-Faktor presipitasi untuk berperilaku kekerasan pada setiap orang berbeda, dimana stressor dipengaruhi dari dalam maupun dari luar, seperti proses kehilangan pekerjaan, kehilangan orang yang dicintai, kehilangan bagian anggota tubuh, adanya penyakit yang berkepanjangan (fase exhaustion), 
+5. Spiritual
 
-229 
+   - Merasa diri berkuasa, merasa diri benar, mengkritik pendapat orang lain, menyinggung perasaan orang lain, tidak perduli dan kasar.
 
-terjadinya bullyng. Individu bersifar unik, berbeda satu orang dengan yang lain. Stressor tersebut dapat merupakan penyebab yang berasal dari dalam maupun luar individu. 
+6. Sosial
 
-230 
+Menarik diri, pengasingan, penolakan, kekerasan, ejekan, sindiran.
 
-Stressor dari lingkungan meliputi trauma fisik (penganiayaan, pemerkosaan, bullying), akibat media social pada game, serangan haters, informasi media yang salah), lingkungan alam: terjadinya bencana. 
+7. Perhatian
 
-###### **C. Mekanisme Koping** 
+   - Bolos, mencuri, melarikan diri, penyimpangan seksual. (Slametiningsih _et al._ , 2019)
 
-Mekanisme koping yang umum digunakan adalah mekanisme pertahanan ego seperti displacement, sublimasi, proyeksi, depresi, dan reaksi formasi. (Makrifatul Azizah, Zainuri and Akbar, 2016) 
+###### E. Proses Keperawatan
 
-1. Displacement : melepaskan perasaan tertekannya bermusuhan pada objek yang begitu pada mulanya yang membangkitkan emosi. 
+Menurut (Asiva Noor Rachmayani, 2015), proses keperawatan dibagi menjadi :
 
-2. Proyeksi : menyalahkan orang lain mengenai keinginannya yang tidak baik. 
+1. Pengkajian
 
-3. Depresi : menekan perasaan orang yang menyakitkan atau konflik ingatan dari kesadaran yang cenderung 
+   - a. Data Subjektif: berbicara kasar, adanya ancaman, ingin mencederai dan melukai diri sendiri atau orang lain.
 
-memperluaskan mekanisme ego lainnya. 
+   - b. Data objektif. Wajah memerah dan tegang,
 
-4. Reaksi formasi : pembentukkan sikap kesdaran dan pola perilaku yang berlawanan dengan benar-benar dilakukan orang lain. 
+pandangan tajam, mengantupkan rahan dengan kuat mengepalkan tangan, bicara kasar dan suara tinggi, perilakunya mondar mandir, melempar atau emukul benda ke orang lain. (Asiva Noor Rachmayani, 2015)
 
-###### **D. Tanda dan Gejala** 
+- Perilaku yang berhubungan dengan agresi atau kekerasan :
 
-1. Fisik 
+1. Agitasi motorik:
 
-   - a. Muka merah dan tegang. 
+   - Perilaku yang bergerak cepat, tidak mampu duduk diam, memukul dengan tinju kuat, mengapit kuat, respirasi meningkat, membentuk aktivitas motorik secara tiba-tiba (katatonia).
 
-   - b. Mata melotot/pandangan tajam. 
+2. Verbal : Perilaku yang mengancam pada objek yang tidak nyata, mengacau minta perhatian, bicara keras-keras, menunjukkan adanya delusi atau pikiran paranoid.
 
-   - c. Tangan mengepal. 
+3. Afek :
 
-   - d. Rahan mengatup. 
+Perilaku marah, menganggap permusuhan, kecemasan yang ekstrim, mudah terangsang, euphoria tidak sesuai, afek labil.
 
-   - e. Wajah memerah dan tegang. 
+   4. Tingkat Kesadaran : Keadaan bingung, status mental berubah tiba-tiba, disorientasi, kerusakan memori, tidak mampu dialihkan.
 
-   - f. Postur tubuh kaku. 
+- **F. Konsep Skoring RUFA (Respon Umum Fungsi Adaptif)**
 
-231 
+RUfa (Respon Umum Fungsi Adaptif) / garf (General Adaptive Funtion Response) yang merupakan modifikasi dari skor GARF karena keperawatan menggunakan pendekatan respon manusia dalam memberikan asuhan keperawatan sesuai dengan fungsi respon yang adaptif. Dari diagnosa skor RUFA dubuat berdasarkan diagnosa keperawatan yang ditemukan pada klien.
 
-- g. Pandangan tajam. 
-
-- h. Mengatupkan rahang dengan kuat. 
-
-- i. Mengepalkan tangan. 
-
-- j. Jalan mondar-mandir. 
-
-232 
-
-###### 2. Verbal 
-
-   - a. Bicara kasar. 
-
-   - b. Suara tinggi, membentak atau berteriak. 
-
-   - c. Mengancam secara verbal atau fisik. 
-
-   - d. Mengumpat dengan kata-kata kotor 
-
-   - e. Suara keras. 
-
-   - f. Ketus. 
-
-3. Perilaku 
-
-   - Tidak adekuat, tidak aman dan nyaman, rasa terganggu, dan dendam dan jengkel 
-
-4. Emosi 
-
-Tidak adekuat, tidak aman dan nyaman, rasa terganggu, dendam dan jengkel, tidak berdaya, bermusuhan, mengamuk, ingin berkelahi, menyalahkan, dan menuntut. 
-
-5. Spiritual 
-
-   - Merasa diri berkuasa, merasa diri benar, mengkritik pendapat orang lain, menyinggung perasaan orang lain, tidak perduli dan kasar. 
-
-6. Sosial 
-
-Menarik diri, pengasingan, penolakan, kekerasan, ejekan, sindiran. 
-
-7. Perhatian 
-
-   - Bolos, mencuri, melarikan diri, penyimpangan seksual. (Slametiningsih _et al._ , 2019) 
-
-###### **E. Proses Keperawatan** 
-
-Menurut (Asiva Noor Rachmayani, 2015), proses keperawatan dibagi menjadi : 
-
-1. Pengkajian 
-
-   - a. Data Subjektif: berbicara kasar, adanya ancaman, ingin mencederai dan melukai diri sendiri atau orang lain. 
-
-   - b. Data objektif. Wajah memerah dan tegang, 
-
-233 
-
-pandangan tajam, mengantupkan rahan dengan kuat mengepalkan tangan, bicara kasar dan suara tinggi, perilakunya mondar mandir, melempar atau emukul benda ke orang lain. (Asiva Noor Rachmayani, 2015) 
-
-234 
-
-- Perilaku yang berhubungan dengan agresi atau kekerasan : 
-
-1. Agitasi motorik: 
-
-   - Perilaku yang bergerak cepat, tidak mampu duduk diam, memukul dengan tinju kuat, mengapit kuat, respirasi meningkat, membentuk aktivitas motorik secara tiba-tiba (katatonia). 
-
-2. Verbal : Perilaku yang mengancam pada objek yang tidak nyata, mengacau minta perhatian, bicara keras-keras, menunjukkan adanya delusi atau pikiran paranoid. 
-
-3. Afek : 
-
-Perilaku marah, menganggap permusuhan, kecemasan yang ekstrim, mudah terangsang, euphoria tidak sesuai, afek labil. 
-
-   4. Tingkat Kesadaran : Keadaan bingung, status mental berubah tiba-tiba, disorientasi, kerusakan memori, tidak mampu dialihkan. 
-
-- **F. Konsep Skoring RUFA (Respon Umum Fungsi Adaptif)** 
-
-RUfa (Respon Umum Fungsi Adaptif) / garf (General Adaptive Funtion Response) yang merupakan modifikasi dari skor GARF karena keperawatan menggunakan pendekatan respon manusia dalam memberikan asuhan keperawatan sesuai dengan fungsi respon yang adaptif. Dari diagnosa skor RUFA dubuat berdasarkan diagnosa keperawatan yang ditemukan pada klien. 
-
-**Tabel 8.1** Klasifikasi Skor RUFA Perilaku Kekerasan 
+**Tabel 8.1** Klasifikasi Skor RUFA Perilaku Kekerasan
 
 |**Domain**|**Intensif I**|**Intensif II**|**Intensif III**|
 |---|---|---|---|
@@ -3534,3140 +2840,2651 @@ RUfa (Respon Umum Fungsi Adaptif) / garf (General Adaptive Funtion Response) yan
 |Pikiran|Orang lain/|Orang lain/|Orang lain/|
 ||makhluk lain|makhluk lain|makhluk lain|
 
+###### G. Pohon Masalah
 
+**Sumber :** (Nurhalimah, 2016)
 
-235 
+###### H. Diagnosa Keperawatan
 
+Diagnosa keperawatan yang biasa muncul pada
 
+pasien dengan Perilaku Kekerasan antara lain :
 
-<!-- Start of picture text -->
-mengancam mengancam mengancam<br>Perasaan Marah dan Marah dan Kadang marah<br>jengkel  jengkel  dan jengkel,<br>terus- (seringkali) sering<br>menerus tenang<br>Domain Intensif I Intensif II Intensif III<br>1- 10 11- 20 21 - 30<br>Tindakan Terus-menerus  Hanya  Kadang<br>mengancamoran mengancam  marah dan<br>g lain (verbal). secara  jengkel,<br>Terus-menerus  verbal.  sering<br>berusaha  Tidak ada  tenang.<br>mencederai  tindakan  Kadang-<br>orang lain  kekerasan  adang masih<br>(fisik). fisik. mengancam<br>Komunikasi  Komunikasi  secara<br>sangat  kacau. verbal.<br>kacau. Komunikasi<br>cukup<br>koheren.<br><!-- End of picture text -->
+1. Resiko mencederai diri sendiri, orang lain dan lingkungan.
 
-###### **G. Pohon Masalah** 
+2. Perilaku Kekerasan.
 
+3. Perubahan persepsi sensori : Halusinasi
 
+4. Gangguan Harga Diri : Harga diri rendah.
 
-<!-- Start of picture text -->
-Resiko mencederai diri (Efek)<br>Perilaku Kekerasan (Core Problem)<br>|<br>Gangguan Harga Diri: Harga Diri Rendah (Causa)<br>ae<br>Koping individu tidak efektif Koping keluarga tidak efekti<br><!-- End of picture text -->
+5. Koping Individu tidak efektif.
 
-**Sumber :** (Nurhalimah, 2016) 
+###### I. Rencana Tindakan Keperawatan Pada Pasien Perilaku Kekerasan
 
-236 
+Dalam (Tim Pokja SDKI SIKI SLKI DPP, 2018), intervensi utama untuk diagnosis perilaku kekerasan adalah:
 
-###### **H. Diagnosa Keperawatan** 
+**1. Manajemen Keselamatan Lingkungan (I.14513) Manajemen keselamatan lingkungan adalah**
 
-Diagnosa keperawatan yang biasa muncul pada 
+**intervensi yang dilakukan oleh perawat untuk mengidentifikasi dan mengelola lingkungan fisik untuk meningkatkan keselamatan.**
 
-pasien dengan Perilaku Kekerasan antara lain : 
+a. Observasi
 
-1. Resiko mencederai diri sendiri, orang lain dan lingkungan. 
+   - Identifikasi kebutuhan keselamatan (mis : kondisi fisik, fungsi kognitif, dan riwayat perilaku).
 
-2. Perilaku Kekerasan. 
+   - Monitor perubahan status keselamatan lingkungan.
 
-3. Perubahan persepsi sensori : Halusinasi 
+- b. Terapeutik
 
-4. Gangguan Harga Diri : Harga diri rendah. 
+   - Hilangkan bahaya keselamatan lingkungan (mis : fisik, biologi, kimia), jika memungkinkan.
 
-5. Koping Individu tidak efektif. 
+   - Modifikasi lingkungan untuk meminimalkan bahaya dan risiko.
 
-237 
+   - Sediakan alat bantu keamanan lingkungan (mis : commode chair dan pegangan tangan).
 
-###### **I. Rencana Tindakan Keperawatan Pada Pasien Perilaku Kekerasan** 
+   - Gunakan perangkat pelindung (mis : pengekangan fisik, rel samping, pintu terkunci, pagar)
 
-Dalam (Tim Pokja SDKI SIKI SLKI DPP, 2018), intervensi utama untuk diagnosis perilaku kekerasan adalah: 
+   - Hubungi pihak berwenang sesuai maslah komunitas (mis : puskesmas, polisi, damkar)
 
-**1. Manajemen Keselamatan Lingkungan (I.14513) Manajemen keselamatan lingkungan adalah** 
+   - Fasilitasi relokasi ke lingkungan yang aman.
 
-**intervensi yang dilakukan oleh perawat untuk mengidentifikasi dan mengelola lingkungan fisik untuk meningkatkan keselamatan.** 
+   - Lakukan program skrining bahaya lingkungan (mis : timbal)
 
-a. Observasi 
+- c. Edukasi
 
-   - Identifikasi kebutuhan keselamatan (mis : kondisi fisik, fungsi kognitif, dan riwayat perilaku). 
+   - Ajarkan individu, keluarga, dan kelompok risiko tinggi bahaya lingkungan.
 
-   - Monitor perubahan status keselamatan lingkungan. 
+###### 2. Manajemen Mood (I.09289)
 
-- b. Terapeutik 
+**Manajemen mood adalah intervensi yang dilakukan oleh perawat mengientifikasi dan mengelola keselamatan, stabilisasi, pemulihan, dan perawatan gangguan mood (keadaan emosional yang bersifat sementara)**
 
-   - Hilangkan bahaya keselamatan lingkungan (mis : fisik, biologi, kimia), jika memungkinkan. 
+- a. Observasi
 
-   - Modifikasi lingkungan untuk meminimalkan bahaya dan risiko. 
+   - Identifikasi mood (mis : tanda, gejala, riwayat penyakit)
 
-   - Sediakan alat bantu keamanan lingkungan (mis : commode chair dan pegangan tangan). 
+   - Identifikasi risiko keselamatan diri atau orang lain
 
-   - Gunakan perangkat pelindung (mis : pengekangan fisik, rel samping, pintu terkunci, pagar) 
+   - Monitor fungsi kognitif (mis : konsentrasi, memori, kemampuan membuat keputusan)
 
-   - Hubungi pihak berwenang sesuai maslah komunitas (mis : puskesmas, polisi, damkar) 
+   - Monitor aktivitas dan tingkat stimulasi lingkungan)
 
-   - Fasilitasi relokasi ke lingkungan yang aman. 
+- b. Terapeutik
 
-   - Lakukan program skrining bahaya lingkungan (mis : timbal) 
+   - Fasilitasi pengisian kuesionar self-report (mis : beck depression inventory, skala status fungsional), jika perlu.
 
-- c. Edukasi 
+   - Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis : sandsack, terapi sni, aktivitas fisik)
 
-   - Ajarkan individu, keluarga, dan kelompok risiko tinggi bahaya lingkungan. 
+- c. Edukasi
 
-###### **2. Manajemen Mood (I.09289)** 
+   - Jelaskan tentang gangguan mood penanganannya
 
-238 
+   - Anjurkan berperan aktif dalam pengobatan dan rehabilitasi, jika perlu
 
-**Manajemen mood adalah intervensi yang dilakukan oleh perawat mengientifikasi dan mengelola keselamatan, stabilisasi, pemulihan, dan perawatan gangguan mood (keadaan emosional yang bersifat sementara)** 
+   - Anjurka rawat inap sesuai indikasi (mis : situasi stres, masalah fisik)
 
-239 
+   - Ajarkan memonitor mood mandiri (mis : skala stres, masalah fisik)
 
-- a. Observasi 
+   - Ajarkan memonitor mood secara mandiri (mis : skala tingkat 1-10, membuat jurnal)
 
-   - Identifikasi mood (mis : tanda, gejala, riwayat penyakit) 
+   - Ajarkan keterampilan koping dan penyelesaian masalah baru)
 
-   - Identifikasi risiko keselamatan diri atau orang lain 
+- d. Kolaborasi
 
-   - Monitor fungsi kognitif (mis : konsentrasi, memori, kemampuan membuat keputusan) 
+   - Kolaborasi pemberian obat, jika perlu
 
-   - Monitor aktivitas dan tingkat stimulasi lingkungan) 
+   - Rujuk untuk psikoterapi (mis : perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu
 
-- b. Terapeutik 
+###### 3. Manajemen Pengendalian Marah (I.09290) Manajemen pengendalian marah adalah
 
-   - Fasilitasi pengisian kuesionar self-report (mis : beck depression inventory, skala status fungsional), jika perlu. 
+**intervensi yang dilakukan oleh perawat untuk mengidentfikasi dan mengelola ekspresi marah dengan cara adaptif dan tanpa kekerasan.**
 
-   - Berikan kesempatan untuk menyampaikan perasaan dengan cara yang tepat (mis : sandsack, terapi sni, aktivitas fisik) 
+   - a. Observasi
 
-- c. Edukasi 
+      - Identifikasi penyebab/pemicu kemarahan
 
-   - Jelaskan tentang gangguan mood penanganannya 
+      - Identifikasi harapan perilaku terhadap ekspresi kemarahan.
 
-   - Anjurkan berperan aktif dalam pengobatan dan rehabilitasi, jika perlu 
+      - Monitor potensi agresi tidak kostruktif dan lakukan tindakan sebelum agresif.
 
-   - Anjurka rawat inap sesuai indikasi (mis : situasi stres, masalah fisik) 
+      - Monitor kemajuan dengan membuat grafik, jika perlu.
 
-   - Ajarkan memonitor mood mandiri (mis : skala stres, masalah fisik) 
+   - b. Terapeutik
 
-   - Ajarkan memonitor mood secara mandiri (mis : skala tingkat 1-10, membuat jurnal) 
+      - Gunakan pendekatan yang tenang dan meyakinkan.
 
-   - Ajarkan keterampilan koping dan penyelesaian masalah baru) 
+      - Fasilitasi mengekspresikanmatrah secara adaptif.
 
-- d. Kolaborasi 
+      - Cegah kerusakan fisik akibat ekspresi marah (mis : menggunakan senjata).
 
-   - Kolaborasi pemberian obat, jika perlu 
+      - Cegah aktivitas pemicu agresi (mis : meninju tas, time-out, dan seklusi), jika perlu.
 
-   - Rujuk untuk psikoterapi (mis : perilaku, hubungan interpersonal, keluarga, kelompok), jika perlu 
+      - Dukung menerapkan strategi pengendalian marah dan ekspresamarah adaptif.
 
-###### **3. Manajemen Pengendalian Marah (I.09290) Manajemen pengendalian marah adalah** 
+      - Berikan penguatan atas keberhasilan penerapan startegi pengendalian marah.
 
-240 
+   - c. Edukasi
 
-**intervensi yang dilakukan oleh perawat untuk mengidentfikasi dan mengelola ekspresi marah dengan cara adaptif dan tanpa kekerasan.** 
+      - Jelaskan makna,fungsi marah, frustasi, dan respon marah.
 
-241 
+      - Anjurkan meminta bantuan perawat atau keluarga selama ketegangan meningkat.
 
-   - a. Observasi 
+      - Ajarkan strategi untuk mencegah ekspresi marah maladaptif.
 
-      - Identifikasi penyebab/pemicu kemarahan 
+      - Ajarkan metode untuk memodulasi pengalaman emosi yang kuat (mis : latihan asertif, teknik relaksasi, jurnal, aktivitas penyaluran energi).
 
-      - Identifikasi harapan perilaku terhadap ekspresi kemarahan. 
+   - d. Kolaborasi
 
-      - Monitor potensi agresi tidak kostruktif dan lakukan tindakan sebelum agresif. 
+      - Kolaborasi pemberian obat, jika perlu.
 
-      - Monitor kemajuan dengan membuat grafik, jika perlu. 
+**4. Manajemen Perilaku (I.12463)**
 
-   - b. Terapeutik 
+**Manajemen perilaku adalah intervensi yang dilakukan oleh perawat untuk mengidentifikasi dan**
 
-      - Gunakan pendekatan yang tenang dan meyakinkan. 
+###### mengelola perilaku negatif pasien.
 
-      - Fasilitasi mengekspresikanmatrah secara adaptif. 
+- a. Observasi
 
-      - Cegah kerusakan fisik akibat ekspresi marah (mis : menggunakan senjata). 
+   - Identifikasi harapan untuk mengendalikan perilaku.
 
-      - Cegah aktivitas pemicu agresi (mis : meninju tas, time-out, dan seklusi), jika perlu. 
+- b. Terapeutik
 
-      - Dukung menerapkan strategi pengendalian marah dan ekspresamarah adaptif. 
+   - Diskusikan tanggung jawab terhadap perilaku.
 
-      - Berikan penguatan atas keberhasilan penerapan startegi pengendalian marah. 
+   - Jadwalkan kegiatan terstruktur.
 
-   - c. Edukasi 
+   - Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas.
 
-      - Jelaskan makna,fungsi marah, frustasi, dan respon marah. 
+   - Tingkatkan aktivitas fisik sesuai kemampuan.
 
-      - Anjurkan meminta bantuan perawat atau keluarga selama ketegangan meningkat. 
+   - Batasi jumlah pengunjung.
 
-      - Ajarkan strategi untuk mencegah ekspresi marah maladaptif. 
+   - Bicara dengan nada rendah dan tenang.
 
-      - Ajarkan metode untuk memodulasi pengalaman emosi yang kuat (mis : latihan asertif, teknik relaksasi, jurnal, aktivitas penyaluran energi). 
+   - Lakukan kegiatan pengalian terhadap sumber agitasi.
 
-   - d. Kolaborasi 
+   - Cegah perilaku pasif dan agresif.
 
-      - Kolaborasi pemberian obat, jika perlu. 
+   - Beri penguatan positif terhadap keberhasilan mengendalikan perilaku
 
-**4. Manajemen Perilaku (I.12463)** 
+   - Lakukan pengekangan fisik sesuai indikasi.
 
-**Manajemen perilaku adalah intervensi yang dilakukan oleh perawat untuk mengidentifikasi dan** 
+   - Hindari bersikap menyudutkan dan menghentikan pembicaran.
 
-242 
+   - Hindari sikap mengancam atau berdebat.
 
-###### **mengelola perilaku negatif pasien.** 
+   - Hindari berdebat atau menawar batas perilaku yang telah ditetapkan.
 
-243 
+- c. Edukasi
 
-- a. Observasi 
+   - Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif.
 
-   - Identifikasi harapan untuk mengendalikan perilaku. 
+###### J. Evaluasi
 
-- b. Terapeutik 
+Merupakan berkelanjutan untuk menilai efek dari tindakan keperawatan pada pasien. Evaluasi dapat dibagi dua yaitu, evaluasi proses atau formatif yang dilakukan setiap selesai melaksanakan tindakan dan evaluasi hasil atau sumatif berupa membandingkan antara respons pasien dan tujuan khusus serta umum yang telah ditentukan. Evaluasi dapat dilakukan dengan
 
-   - Diskusikan tanggung jawab terhadap perilaku. 
+menggunakan pendekatan, SOAP (Subyektif, Obyektif, Assesment, Planning). (Asiva Noor Rachmayani, 2015)
 
-   - Jadwalkan kegiatan terstruktur. 
+###### DAFTAR PUSTAKA
 
-   - Ciptakan dan pertahankan lingkungan dan kegiatan perawatan konsisten setiap dinas. 
+Asiva Noor Rachmayani (2015) _Ilmu Keperawatan Jiwa_ .
 
-   - Tingkatkan aktivitas fisik sesuai kemampuan. 
+Makrifatul Azizah, L., Zainuri, I. and Akbar, A. (2016) _Teori dan Aplikasi Praktik Klinik - Buku Ajar Keperawatan Kesehatan Jiwa_ . Pertama. Yogyakarta: Indomedia Pusaka.
 
-   - Batasi jumlah pengunjung. 
+Nurhalimah, N. (2016) _Keperawatan Jiwa_ . Available at:
 
-   - Bicara dengan nada rendah dan tenang. 
+http://bppsdmk.kemkes.go.id/pusdiksdmk/wp-content/u ploads/2017/08/Keperawatan-Jiwa-Komprehensif.pdf.
 
-   - Lakukan kegiatan pengalian terhadap sumber agitasi. 
+- Slametiningsih _et al._ (2019) ‘Buku Ajar Kep Jiwa Gangguan Penelitian’, _Bukuajar_ , (KEPJIWA), pp. 1–91. Available at: https://repository.umj.ac.id/12864/1/BUKU AJAR KEP JIWA GANGGUAN PENELITIAN new.pdf.
 
-   - Cegah perilaku pasif dan agresif. 
+Stuart, G. W. dan Sundeen, S.J. (2002) _Buku Saku Keperawatan Jiwa_ .
 
-   - Beri penguatan positif terhadap keberhasilan mengendalikan perilaku 
+3rd edn. Jakarta: EGC.
 
-   - Lakukan pengekangan fisik sesuai indikasi. 
+- Tim Pokja SDKI SIKI SLKI DPP, P. (2018) _Standar Intervensi Keperawatan Indonesia Definisi dan Tindakan Keperawatan_ . 1st edn. Edited by D. PPNI. Jakarta Selatan: DPP PPNI.
 
-   - Hindari bersikap menyudutkan dan menghentikan pembicaran. 
+# BAB ASUHAN KEPERAWATAN PADA KLIEN DENGAN MASALAH KECEMASAN 9
 
-   - Hindari sikap mengancam atau berdebat. 
+###### Merry Pongdatu, S.Kep., Ns., M.Kep
 
-   - Hindari berdebat atau menawar batas perilaku yang telah ditetapkan. 
+###### A. Definisi
 
-- c. Edukasi 
+Ansietas adalah bagian dari dalam kehidupan manusia sehari-hari dan akan selalu ada tanpa mengenal siapa. Ansietas merupakan dampak dari pengalaman yang sangat tidak menyenangkan dan semua orang akan berusaha untuk menghindarinya, karena ansietas adalah wujud dari rasa emosi dan pengalaman subjek. Ansietas melibatkan fisik seseorang, persepsi diri dan hubungan dengan orang lain, yang menjadikan ansietas sebagai konsep dasar dalam studinkeperawatan jiwa dan perilaku manusia. Seseorang dengan gngguan ansietas akan mengalami kerusakan pada kualitas dan fungsi hidup. Diperkirakan hanya sekitar seperempat dari populasi gangguan ansietas yang menerima perawatan (giacobbe et al, 2008) dalam (Stuart, 2013)
 
-   - Informasikan keluarga bahwa keluarga sebagai dasar pembentukan kognitif. 
+Kecemasan diartikan sebagai suatu perasaan tidak santai yang samar-samar karena ketidaknyamanan atau rasa takut yang disertai suatu respons (penyebab tidak spesifik atau tidak diketahui oleh individu). Perasaan takut dan tidak menentu sebagai sinyal yang menyadarkan bahwa peringatan tentang bahaya akan datang dan
 
-###### **J. Evaluasi** 
+memperkuat individu mengambil tindakan menghadapi ancaman. Kejadian dalam hidup seperti menghadapi tuntutan, persaingan, serta bencana dapat membawa dampak terhadap kesehatan fisik dan psikologis.
 
-Merupakan berkelanjutan untuk menilai efek dari tindakan keperawatan pada pasien. Evaluasi dapat dibagi dua yaitu, evaluasi proses atau formatif yang dilakukan setiap selesai melaksanakan tindakan dan evaluasi hasil atau sumatif berupa membandingkan antara respons pasien dan tujuan khusus serta umum yang telah ditentukan. Evaluasi dapat dilakukan dengan 
+Salah satu contoh dampak psikologis adalah timbulnya kecemasan atau ansietas. (Yusuf et al., 2017)
 
-244 
+Ansietas merupakan salah satu distress psikologis individu. Ansietas merupakan respon umum yang dirasakan individu saat muncul stressor. Ansietas ringan dapat memunculkan motivasi diri untuk mampu berkembang dan produktif. Akan sebaliknya, seseorang yang tidak dapat mengatasi ansietas dapat berdampak pada masalah kesehatan fisik dan psikologis. Sehingga hal ini penting untuk mendapatkan penanganan dari perawat dengan masalah keperawatan dengan ansietas klien untuk meningkatkan taraf hidup kesejahteraan psikologis dan juga kesehatan fisik.
 
-menggunakan pendekatan, SOAP (Subyektif, Obyektif, Assesment, Planning). (Asiva Noor Rachmayani, 2015) 
+###### B. Pengkajian
 
-245 
+1. Pengkajian
 
-###### **DAFTAR PUSTAKA** 
+Psikodinamika masalah keperawatan dimulai dengan menganalisa beberapa faktor diantaranya: faktor predisposisi, faktor presipitasi, penilaian terhadap stressor dan sumber koping serta mekanisme koping.
 
-Asiva Noor Rachmayani (2015) _Ilmu Keperawatan Jiwa_ . 
+- a. Faktor Predisposisi
 
-Makrifatul Azizah, L., Zainuri, I. and Akbar, A. (2016) _Teori dan Aplikasi Praktik Klinik - Buku Ajar Keperawatan Kesehatan Jiwa_ . Pertama. Yogyakarta: Indomedia Pusaka. 
+Faktor predisposisi disebut sebagai faktor risiko yang mempengaruhi individu dalam merespon stressor. Faktor predisposisi meliputi:
 
-Nurhalimah, N. (2016) _Keperawatan Jiwa_ . Available at: 
+- 1) Faktor Biologis.
 
-http://bppsdmk.kemkes.go.id/pusdiksdmk/wp-content/u ploads/2017/08/Keperawatan-Jiwa-Komprehensif.pdf. 
+Faktor biologis Otak mengandung reseptor khusus untuk benzodiazepine. Reseptor ini membantu mengatur ansietas. Penghambat GABA juga berperan utama dalam mekanisme biologis berhubungan dengan ansietas sebagaimana halnya dengan endorfin. Asuhan Keperawatan pada Pasien dengan Masalah Psikososial: Kecemasan disertai dengan gangguan fisik dan
 
-- Slametiningsih _et al._ (2019) ‘Buku Ajar Kep Jiwa Gangguan Penelitian’, _Bukuajar_ , (KEPJIWA), pp. 1–91. Available at: https://repository.umj.ac.id/12864/1/BUKU AJAR KEP JIWA GANGGUAN PENELITIAN new.pdf. 
+selanjutnya menurunkan kapasitas seseorang untuk mengatasi stresor.
 
-Stuart, G. W. dan Sundeen, S.J. (2002) _Buku Saku Keperawatan Jiwa_ . 
+- 2) Faktor Psikologis
 
-3rd edn. Jakarta: EGC. 
+   - a) Pandangan psikoanalitik. Ansietas adalah konflik emosional yang terjadi antara antara dua elemen kepribadian—id dan superego. Id mewakili dorongan insting dan impuls primitif, sedangkan superego mencerminkan hati nurani seseorang dan dikendalikan oleh norma-norma budaya seseorang. Ego atau aku berfungsi menengahi tuntutan dari dua elemen yang bertentangan dan fungsi ansietas adalah mengingatkan ego bahwa ada bahaya.
 
-- Tim Pokja SDKI SIKI SLKI DPP, P. (2018) _Standar Intervensi Keperawatan Indonesia Definisi dan Tindakan Keperawatan_ . 1st edn. Edited by D. PPNI. Jakarta Selatan: DPP PPNI. 
+   - b) Pandangan interpersonal. Ansietas timbul dari perasaan takut terhadap tidak adanya penerimaan dan penolakan interpersonal. Ansietas berhubungan dengan perkembangan trauma, seperti perpisahan dan kehilangan, yang menimbulkan kelemahan spesifik. Orang yang mengalami harga diri rendah terutama mudah mengalami perkembangan ansietas yang berat.
 
-246 
+   - c) Pandangan perilaku. Ansietas merupakan produk frustasi yaitu segala sesuatu yang mengganggu kemampuan seseorang untuk mencapai tujuan yang diinginkan. Pakar perilaku menganggap sebagai dorongan belajar berdasarkan keinginan dari dalam untuk menghindari kepedihan. Individu yang terbiasa dengan kehidupan dini dihadapkan pada ketakutan berlebihan lebih sering menunjukkan ansietas dalam kehidupan selanjutnya.
 
-# **BAB ASUHAN KEPERAWATAN PADA KLIEN DENGAN MASALAH KECEMASAN 9** 
+- 3) Sosial Budaya
 
-###### **Merry Pongdatu, S.Kep., Ns., M.Kep** 
+Ansietas merupakan hal yang biasa ditemui dalam keluarga. Ada tumpang tindih dalam
 
-###### **A. Definisi** 
+gangguan ansietas dan antara gangguan ansietas dengan depresi. Faktor ekonomi dan latar belakang pendidikan berpengaruh terhadap terjadinya ansietas.
 
-Ansietas adalah bagian dari dalam kehidupan manusia sehari-hari dan akan selalu ada tanpa mengenal siapa. Ansietas merupakan dampak dari pengalaman yang sangat tidak menyenangkan dan semua orang akan berusaha untuk menghindarinya, karena ansietas adalah wujud dari rasa emosi dan pengalaman subjek. Ansietas melibatkan fisik seseorang, persepsi diri dan hubungan dengan orang lain, yang menjadikan ansietas sebagai konsep dasar dalam studinkeperawatan jiwa dan perilaku manusia. Seseorang dengan gngguan ansietas akan mengalami kerusakan pada kualitas dan fungsi hidup. Diperkirakan hanya sekitar seperempat dari populasi gangguan ansietas yang menerima perawatan (giacobbe et al, 2008) dalam (Stuart, 2013) 
+Mekanisme Koping Tingkat ansietas sedang dan berat menimbulkan dua jenis mekanisme koping yaitu sebagai berikut.
 
-Kecemasan diartikan sebagai suatu perasaan tidak santai yang samar-samar karena ketidaknyamanan atau rasa takut yang disertai suatu respons (penyebab tidak spesifik atau tidak diketahui oleh individu). Perasaan takut dan tidak menentu sebagai sinyal yang menyadarkan bahwa peringatan tentang bahaya akan datang dan 
+a) Reaksi yang berorientasi pada tugas yaitu upaya yang disadari dan berorientasi pada tindakan untuk memenuhi secara realistik tuntutan situasi stres, misalnya perilaku menyerang untuk mengubah atau mengatasi hambatan pemenuhan kebutuhan. Menarik diri untuk memindahkan dari sumber stres. Kompromi untuk mengganti tujuan atau mengorbankan kebutuhan personal.
 
-247 
+- b) Mekanisme pertahanan ego membantu mengatasi ansietas ringan dan sedang, tetapi berlangsung tidak sadar, melibatkan penipuan diri, distorsi realitas, dan bersifat maladaptif.
 
-memperkuat individu mengambil tindakan menghadapi ancaman. Kejadian dalam hidup seperti menghadapi tuntutan, persaingan, serta bencana dapat membawa dampak terhadap kesehatan fisik dan psikologis. 
+- b. Faktor Presipitas
 
-248 
+Faktor presipitasi merupakan stimulus internal maupun eksternal yang mengancam kehidupan individu. Faktor ini disebut sebagai faktor pencetus yang dapat menyebabkan ansietas. Kondisi yang dialami seorang individu dapat dibedakan menjadi berikut :
 
-Salah satu contoh dampak psikologis adalah timbulnya kecemasan atau ansietas. (Yusuf et al., 2017) 
+- 1) Kebutuhan dasar manusia tidak terpenuhi dengan baik seperti : udara, makanan, kenyamanan dan keamanan
 
-Ansietas merupakan salah satu distress psikologis individu. Ansietas merupakan respon umum yang dirasakan individu saat muncul stressor. Ansietas ringan dapat memunculkan motivasi diri untuk mampu berkembang dan produktif. Akan sebaliknya, seseorang yang tidak dapat mengatasi ansietas dapat berdampak pada masalah kesehatan fisik dan psikologis. Sehingga hal ini penting untuk mendapatkan penanganan dari perawat dengan masalah keperawatan dengan ansietas klien untuk meningkatkan taraf hidup kesejahteraan psikologis dan juga kesehatan fisik. 
+- 2) Situasi yang berkaiatan dengan kerentanan
 
-###### **B. Pengkajian** 
+mengancam konsep diri individu seperti : perubahan status dan kehormatan: kegagalan atau kesuksesan; dilema etik, kehilangan pengakuan dari orang lain, konflik dengan nilainilai yang diyakini.
 
-1. Pengkajian 
+- 3) Situasi yang berkaiatan dengan kehilangan orang yang dicintai akibat dari kematian, perceraian, perpisahan akibat mobilisasi baik menetap maupun bersifat sementara.
 
-Psikodinamika masalah keperawatan dimulai dengan menganalisa beberapa faktor diantaranya: faktor predisposisi, faktor presipitasi, penilaian terhadap stressor dan sumber koping serta mekanisme koping. 
+- 4) Ancaman terhadap integritas seseorang meliputi ketidakmampuan fisiologis yang akan datang atau menurunnya kapasitas untuk melakukan aktivitas hidup sehari-hari.
 
-- a. Faktor Predisposisi 
+- 5) Situasi yang berkaiatan dengan ancaman integritas fisik seperti kondisi menjelang ajal, prosedur invasif, penyakit, kekerasan fisik, kecacatan, diagnosiss penyakit yang tidak jelas, rencana tindakan operasi.
 
-Faktor predisposisi disebut sebagai faktor risiko yang mempengaruhi individu dalam merespon stressor. Faktor predisposisi meliputi: 
+- 6) Ancaman terhadap sistem diri seseorang dapat membahayakan identitas, harga diri, dan fungsi sosial yang terintegrasi seseorang.
 
-- 1) Faktor Biologis. 
+- 7) Situasi yang terkait dengan harapan-harapan yang tidak realistik
 
-Faktor biologis Otak mengandung reseptor khusus untuk benzodiazepine. Reseptor ini membantu mengatur ansietas. Penghambat GABA juga berperan utama dalam mekanisme biologis berhubungan dengan ansietas sebagaimana halnya dengan endorfin. Asuhan Keperawatan pada Pasien dengan Masalah Psikososial: Kecemasan disertai dengan gangguan fisik dan 
+- 8) Perkembangan bayi/anak-anak: perpisahan dengan orang tua, perubahan lingkungan atau orang asing disekitarnya, perubahan psikologis pengasuh, dan perubahan teman bermain.
 
-249 
+- 9) Perkembangan remaja: perubahan konsep diri,perubahan dengan peer; kematian
 
-selanjutnya menurunkan kapasitas seseorang untuk mengatasi stresor. 
+- 10) Perkembangan usia dewasa; berhubungan dengan pernikahan, kehamilan, peran sebagai istri, peran sebagai orang tua, perubahan karir, penuaan, keguguran, komplikasi kehamilan, dan persalinan.
 
-250 
+- 11) Perkembangan usia lanjut; masalah keuangan, penurunan fungsi sensoris, masa pensiun.
 
-- 2) Faktor Psikologis 
+###### C. Penilaian Stressor
 
-   - a) Pandangan psikoanalitik. Ansietas adalah konflik emosional yang terjadi antara antara dua elemen kepribadian—id dan superego. Id mewakili dorongan insting dan impuls primitif, sedangkan superego mencerminkan hati nurani seseorang dan dikendalikan oleh norma-norma budaya seseorang. Ego atau aku berfungsi menengahi tuntutan dari dua elemen yang bertentangan dan fungsi ansietas adalah mengingatkan ego bahwa ada bahaya. 
+Tanda dan gejala kecemasan merupakan dasar pertimbangan untuk menentukan tingkat ansietas pada klien. Melalui identifikasi tingkat ansietas klien merupakan faktor utamauntuk menentukan tindakan keperawatan yang tepat.
 
-   - b) Pandangan interpersonal. Ansietas timbul dari perasaan takut terhadap tidak adanya penerimaan dan penolakan interpersonal. Ansietas berhubungan dengan perkembangan trauma, seperti perpisahan dan kehilangan, yang menimbulkan kelemahan spesifik. Orang yang mengalami harga diri rendah terutama mudah mengalami perkembangan ansietas yang berat. 
+Tingkat ansietas terdiri dari ansietas ringan, sedang, berat, dan panik.
 
-   - c) Pandangan perilaku. Ansietas merupakan produk frustasi yaitu segala sesuatu yang mengganggu kemampuan seseorang untuk mencapai tujuan yang diinginkan. Pakar perilaku menganggap sebagai dorongan belajar berdasarkan keinginan dari dalam untuk menghindari kepedihan. Individu yang terbiasa dengan kehidupan dini dihadapkan pada ketakutan berlebihan lebih sering menunjukkan ansietas dalam kehidupan selanjutnya. 
+1. Ansietas ringan berhubungan dengan ketegangan dalam kehidupan sehari-hari dan menyebabkan seseorang menjadi waspada dan meningkatkan lahan persepsinya. Ansietas menumbuhkan motivasi belajar serta menghasilkan pertumbuhan dan kreativitas.
 
-- 3) Sosial Budaya 
+2. Ansietas sedang memungkinkan seseorang untuk memusatkan perhatian pada hal yang penting dan mengesampingkan yang lain, sehingga seseorang mengalami perhatian yang selektif tetapi dapat melakukan sesuatu yang lebih terarah.
 
-Ansietas merupakan hal yang biasa ditemui dalam keluarga. Ada tumpang tindih dalam 
+3. Ansietas berat sangat mengurangi lahan persepsi seseorang. Adanya kecenderungan untuk memusatkan pada sesuatu yang terinci dan spesifik dan tidak dapat berpikir tentang hal lain. Semua perilaku ditujukan untuk mengurangi ketegangan. Orang tersebut memerlukan banyak pengarahan untuk dapat memusatkan pada suatu area lain.
 
-251 
+Tingkat panik dari ansietas berhubungan dengan ketakutan dan merasa diteror, serta tidak mampu melakukan apapun walaupun dengan pengarahan. Panik meningkatkan aktivitas motorik, menurunkan kemampuan berhubungan dengan orang lain, persepsi menyimpang, serta kehilangan pemikiran rasional.
 
-gangguan ansietas dan antara gangguan ansietas dengan depresi. Faktor ekonomi dan latar belakang pendidikan berpengaruh terhadap terjadinya ansietas. 
+###### D. Sumber Koping
 
-252 
+Dalam menghadapi ansietas, individu akan memanfaatkan dan menggunakan berbagai sumber koping di lingkungan. Pada pasien yang mengalami ansietas sedang dan berat mekanisme koping yang digunakan terbagi atas dua jenis mekanisme koping yaitu :
 
-Mekanisme Koping Tingkat ansietas sedang dan berat menimbulkan dua jenis mekanisme koping yaitu sebagai berikut. 
+1. Reaksi yang berorientasi pada tugas yaitu upaya yang
 
-a) Reaksi yang berorientasi pada tugas yaitu upaya yang disadari dan berorientasi pada tindakan untuk memenuhi secara realistik tuntutan situasi stres, misalnya perilaku menyerang untuk mengubah atau mengatasi hambatan pemenuhan kebutuhan. Menarik diri untuk memindahkan dari sumber stres. Kompromi untuk mengganti tujuan atau mengorbankan kebutuhan personal. 
+###### disadari dan berorientasi
 
-- b) Mekanisme pertahanan ego membantu mengatasi ansietas ringan dan sedang, tetapi berlangsung tidak sadar, melibatkan penipuan diri, distorsi realitas, dan bersifat maladaptif. 
+Pada tindakan realistik yang bertujuan untuk
 
+menurunkan situasi stress, misalnya :
 
+   - a. Perilaku menyerang (agresif) digunakan individu untuk mengatasi rintangan agar terpenuhinya kebutuhan.
 
-<!-- Start of picture text -->
-Pohon Masalah<br>Kerusakan Interaksi Sosial ==> Effect<br>Gangguan suasana perasaan: Cemas —=> Cor Poblem<br>Koping individu inefektif —> Causa<br><!-- End of picture text -->
+   - b. Perilaku menarik diri dipergunakan untuk menghilangkan sumber ancaman baik secara fisik maupun secara psikologis.
 
-- b. Faktor Presipitas 
+   - c. Perilaku kompromi dipergunakan untuk mengubah tujuan-tujuan yang akan dilakukan atau mengorbankan kebutuhan personal untuk mencapai tujuan.
 
-Faktor presipitasi merupakan stimulus internal maupun eksternal yang mengancam kehidupan individu. Faktor ini disebut sebagai faktor pencetus yang dapat menyebabkan ansietas. Kondisi yang dialami seorang individu dapat dibedakan menjadi berikut : 
+2. Mekanisme pertahanan ego bertujuan untuk membantu mengatasi ansietas ringan dan sedang. Mekanisme ini berlangsung secara tidak sadar, melibatkan penipuan diri, distorsi realitas dan bersifat maladaptif. Mekanisme pertahanan ego yang digunakan adalah:
 
-- 1) Kebutuhan dasar manusia tidak terpenuhi dengan baik seperti : udara, makanan, kenyamanan dan keamanan 
+   - a. Kompensasi adalah proses dimana seseorang memperbaiki penurunan citra diri dengan secara tegas menonjolkan keistimewaan/kelebihan yang dimilikinya.
 
-- 2) Situasi yang berkaiatan dengan kerentanan 
+   - b. Penyangkalan (denial) menyatakan ketidaksetujuan terhadap realitas dengan mengingkari realitas tersebut. Mekanisme pertahanan ini paling sederhana dan primitif.
 
-253 
+   - c. Pemindahan (displacemen) merupakan pengalihan emosi yang semula ditujukan pada seseorang/benda tertentu yang biasanya netral atau kurang mengancam terhadap dirinya.
 
-mengancam konsep diri individu seperti : perubahan status dan kehormatan: kegagalan atau kesuksesan; dilema etik, kehilangan pengakuan dari orang lain, konflik dengan nilainilai yang diyakini. 
+   - d. Disosiasi merupakan pemisahan dari setiap proses mental atau prilaku dari kesadaran atau identitasnya.
 
-254 
+   - e. Identifikasi (identification) adalah proses dimana seseorang mencoba menjadi orang yang ia kagumi dengan mengambil/menirukan pikiran-pikiran, perilaku dan selera orang tersebut.
 
-- 3) Situasi yang berkaiatan dengan kehilangan orang yang dicintai akibat dari kematian, perceraian, perpisahan akibat mobilisasi baik menetap maupun bersifat sementara. 
+- f. Intelektualisasi (intelektualization) adalah penggunaan logika dan alasan yang berlebihan untuk menghindari pengalaman yang mengganggu perasaannya.
 
-- 4) Ancaman terhadap integritas seseorang meliputi ketidakmampuan fisiologis yang akan datang atau menurunnya kapasitas untuk melakukan aktivitas hidup sehari-hari. 
+- g. Introjeksi (Intrijection) mengikuti norma-norma dari luar sehingga ego tidak lagi terganggu oleh ancaman dari luar (pembentukan superego).
 
-- 5) Situasi yang berkaiatan dengan ancaman integritas fisik seperti kondisi menjelang ajal, prosedur invasif, penyakit, kekerasan fisik, kecacatan, diagnosiss penyakit yang tidak jelas, rencana tindakan operasi. 
+- h. Fiksasi pada tingkat perkembangan salah satu aspek tertentu (emosi atau tingkah laku atau pikiran) sehingga perkembangan selanjutnya terhalang.
 
-- 6) Ancaman terhadap sistem diri seseorang dapat membahayakan identitas, harga diri, dan fungsi sosial yang terintegrasi seseorang. 
+- i. Proyeksi merupakan pengalihan buah pikiran atau impuls pada diri sendiri kepada orang lain terutama keinginan. Perasaan emosional dan motivasi tidak dapat ditoleransi.
 
-- 7) Situasi yang terkait dengan harapan-harapan yang tidak realistik 
+- j. Rasionalisasi dapat memberi keterangan bahwa sikap/tingkah lakunya menurut alasan yang seolaholah rasional, sehingga tidak menjatuhkan harga diri.
 
-- 8) Perkembangan bayi/anak-anak: perpisahan dengan orang tua, perubahan lingkungan atau orang asing disekitarnya, perubahan psikologis pengasuh, dan perubahan teman bermain. 
+- k. Reaksi formasi adalah bertingkah laku yang berlebihan yang langsung bertentangan dengan keinginan-keinginan, perasaan yang sebenarnya.
 
-- 9) Perkembangan remaja: perubahan konsep diri,perubahan dengan peer; kematian 
+- l. Regressi merupakan dimana kembalinya tingkat perkembangan terdahulu tingkah laku yang primitif, contoh; bila keinginan terhambat menjadi marah, merusak, melempar barang, meraung, dsb.
 
-- 10) Perkembangan usia dewasa; berhubungan dengan pernikahan, kehamilan, peran sebagai istri, peran sebagai orang tua, perubahan karir, penuaan, keguguran, komplikasi kehamilan, dan persalinan. 
+- m. Represi adalah secara tidak sadar mengesampingkan pikiran, impuls, atau ingatan yang menyakitkan atau bertentangan, merupakan pertahanan ego yang primer yang cenderung diperkuat oleh mekanisme ego yang lainnya.
 
-- 11) Perkembangan usia lanjut; masalah keuangan, penurunan fungsi sensoris, masa pensiun. 
+- n. Acting Out dapat langsung mencetuskan perasaan bila keinginannyaterhalang.
 
-###### **C. Penilaian Stressor** 
+- o. Sublimasi adalah penerimaan suatu sasaran pengganti yang mulia artinya dimata masyarakat untuk suatu dorongan yang mengalami halangan dalam penyalurannya secara normal.
 
-255 
+- p. Supresi adalah suatu proses yang digolongkan sebagai mekanisme pertahanan tetapi sebetulnya merupakan analog represi yang disadari; pengesampingan yang disengaja tentang suatu bahan dari kesadaran seseorang; kadang-kadang
 
-Tanda dan gejala kecemasan merupakan dasar pertimbangan untuk menentukan tingkat ansietas pada klien. Melalui identifikasi tingkat ansietas klien merupakan faktor utamauntuk menentukan tindakan keperawatan yang tepat. 
+dapat mengarah pada represif berikutnya.
 
-256 
+- q. Undoing adalah tindakan/perilaku atau komunikasi yang menghapuskan sebagian dari tindakan/perilaku atau komunikasi sebelumnya merupakan mekanisme pertahanan primitif. (Kesehatan RI, 2016).
 
-Tingkat ansietas terdiri dari ansietas ringan, sedang, berat, dan panik. 
+###### E. Diagnosis
 
-1. Ansietas ringan berhubungan dengan ketegangan dalam kehidupan sehari-hari dan menyebabkan seseorang menjadi waspada dan meningkatkan lahan persepsinya. Ansietas menumbuhkan motivasi belajar serta menghasilkan pertumbuhan dan kreativitas. 
+Nanda menyebutkan, batasan definisi diagnosis keperawatan menyebutkan ansietas adalah perasaan tidak nyaman yang samar, kekawatiran, atau ketakutan yang disertai dengan respon otonom atau perasaan tidak jelas penyebabnya. Rasa ketakutan adalah respon antisipasi terhadap bahaya dan mendorong individu untuk melakukan upaya mengatasi ancaman tersebut. Ancaman tersebut berdampak pada kesehatan psikologis seseorang (( _Nursing Diagnoses 2018-2020 (1).Pdf.Crdownload_ , n.d.)
 
-2. Ansietas sedang memungkinkan seseorang untuk memusatkan perhatian pada hal yang penting dan mengesampingkan yang lain, sehingga seseorang mengalami perhatian yang selektif tetapi dapat melakukan sesuatu yang lebih terarah. 
+SDKI menjelaskan, ansietas merupakan kondisi dimana seseorang dengan emosi dan pengalaman subjektif terhadap objek yang tidak jelas spesifik akibat antisipasi dari bahaya yang memungkinkan seseorang melakukan tindakan untuk menghadapi ancaman.
 
-3. Ansietas berat sangat mengurangi lahan persepsi seseorang. Adanya kecenderungan untuk memusatkan pada sesuatu yang terinci dan spesifik dan tidak dapat berpikir tentang hal lain. Semua perilaku ditujukan untuk mengurangi ketegangan. Orang tersebut memerlukan banyak pengarahan untuk dapat memusatkan pada suatu area lain. 
+Manifestasi tanda dan gejala ansietas ditentukan oleh tingkat ansietas yang dialami seseorang (whitley, 1994 dalam (Nurhalimah, 2016) Gejala utama diagnosa ansites adalah sebagai berikut:
 
-Tingkat panik dari ansietas berhubungan dengan ketakutan dan merasa diteror, serta tidak mampu melakukan apapun walaupun dengan pengarahan. Panik meningkatkan aktivitas motorik, menurunkan kemampuan berhubungan dengan orang lain, persepsi menyimpang, serta kehilangan pemikiran rasional. 
+###### Gejala Fisiologis
 
-###### **D. Sumber Koping** 
+Gejala fisiologis yang dirasakan individu meliputi:
 
-Dalam menghadapi ansietas, individu akan memanfaatkan dan menggunakan berbagai sumber koping di lingkungan. Pada pasien yang mengalami ansietas sedang dan berat mekanisme koping yang digunakan terbagi atas dua jenis mekanisme koping yaitu : 
+1. Peningkatan frekuensi nadi dan pernafasan
 
-1. Reaksi yang berorientasi pada tugas yaitu upaya yang 
+2. Suara bergetar
 
-257 
+3. Palpitasi
 
-###### disadari dan berorientasi 
+4. Sering buang air kecil
 
-Pada tindakan realistik yang bertujuan untuk 
+5. Wajah pucat
 
-menurunkan situasi stress, misalnya : 
+6. Insomnia
 
-258 
+7. Diaporosis
 
-   - a. Perilaku menyerang (agresif) digunakan individu untuk mengatasi rintangan agar terpenuhinya kebutuhan. 
+8. Badan pegal dan nyeri terutama bagian dadad, leher dan punggung
 
-   - b. Perilaku menarik diri dipergunakan untuk menghilangkan sumber ancaman baik secara fisik maupun secara psikologis. 
+9. Parestese
 
-   - c. Perilaku kompromi dipergunakan untuk mengubah tujuan-tujuan yang akan dilakukan atau mengorbankan kebutuhan personal untuk mencapai tujuan. 
+10.Peningkatan tekanan darah
 
-2. Mekanisme pertahanan ego bertujuan untuk membantu mengatasi ansietas ringan dan sedang. Mekanisme ini berlangsung secara tidak sadar, melibatkan penipuan diri, distorsi realitas dan bersifat maladaptif. Mekanisme pertahanan ego yang digunakan adalah: 
+11.Diare 12.Dilatasi pupil 13.Anoreksia
 
-   - a. Kompensasi adalah proses dimana seseorang memperbaiki penurunan citra diri dengan secara tegas menonjolkan keistimewaan/kelebihan yang dimilikinya. 
+- 14.Merasa panas dingin
 
-   - b. Penyangkalan (denial) menyatakan ketidaksetujuan terhadap realitas dengan mengingkari realitas tersebut. Mekanisme pertahanan ini paling sederhana dan primitif. 
+- 15.Geduh gelisah
 
-   - c. Pemindahan (displacemen) merupakan pengalihan emosi yang semula ditujukan pada seseorang/benda tertentu yang biasanya netral atau kurang mengancam terhadap dirinya. 
+- 16.Merasa kelalahan
 
-   - d. Disosiasi merupakan pemisahan dari setiap proses mental atau prilaku dari kesadaran atau identitasnya. 
+17.Mulut kering
 
-   - e. Identifikasi (identification) adalah proses dimana seseorang mencoba menjadi orang yang ia kagumi dengan mengambil/menirukan pikiran-pikiran, perilaku dan selera orang tersebut. 
+18.Mual dan muntah
 
-259 
+###### Gejala Emosional
 
-- f. Intelektualisasi (intelektualization) adalah penggunaan logika dan alasan yang berlebihan untuk menghindari pengalaman yang mengganggu perasaannya. 
+Gejala emosioanal yang dialami individu adalah sebagai berikut:
 
-- g. Introjeksi (Intrijection) mengikuti norma-norma dari luar sehingga ego tidak lagi terganggu oleh ancaman dari luar (pembentukan superego). 
+1. Merasa takut
 
-260 
+2. Marasa bingung
 
-- h. Fiksasi pada tingkat perkembangan salah satu aspek tertentu (emosi atau tingkah laku atau pikiran) sehingga perkembangan selanjutnya terhalang. 
+3. Merasa tidak berdaya
 
-- i. Proyeksi merupakan pengalihan buah pikiran atau impuls pada diri sendiri kepada orang lain terutama keinginan. Perasaan emosional dan motivasi tidak dapat ditoleransi. 
+4. Merasa bernasib malang
 
-- j. Rasionalisasi dapat memberi keterangan bahwa sikap/tingkah lakunya menurut alasan yang seolaholah rasional, sehingga tidak menjatuhkan harga diri. 
+5. Merasa tidak percaya diri
 
-- k. Reaksi formasi adalah bertingkah laku yang berlebihan yang langsung bertentangan dengan keinginan-keinginan, perasaan yang sebenarnya. 
+6. Merasa tegang
 
-- l. Regressi merupakan dimana kembalinya tingkat perkembangan terdahulu tingkah laku yang primitif, contoh; bila keinginan terhambat menjadi marah, merusak, melempar barang, meraung, dsb. 
+7. Merasa tidak mampumengendalikan diri
 
-- m. Represi adalah secara tidak sadar mengesampingkan pikiran, impuls, atau ingatan yang menyakitkan atau bertentangan, merupakan pertahanan ego yang primer yang cenderung diperkuat oleh mekanisme ego yang lainnya. 
+8. Mudah tersinggung
 
-- n. Acting Out dapat langsung mencetuskan perasaan bila keinginannyaterhalang. 
+9. Sering menangis
 
-- o. Sublimasi adalah penerimaan suatu sasaran pengganti yang mulia artinya dimata masyarakat untuk suatu dorongan yang mengalami halangan dalam penyalurannya secara normal. 
+- 10.Melukai diri sendiri
 
-- p. Supresi adalah suatu proses yang digolongkan sebagai mekanisme pertahanan tetapi sebetulnya merupakan analog represi yang disadari; pengesampingan yang disengaja tentang suatu bahan dari kesadaran seseorang; kadang-kadang 
+- 11.Menarik diri
 
-261 
+- 12.Ekspresi kaget
 
-dapat mengarah pada represif berikutnya. 
+- 13.Marah
 
-262 
+- 14.Cenderung suka melimpahkan kesalahan
 
-- q. Undoing adalah tindakan/perilaku atau komunikasi yang menghapuskan sebagian dari tindakan/perilaku atau komunikasi sebelumnya merupakan mekanisme pertahanan primitif. (Kesehatan RI, 2016). 
+- 15.Kontak mata kurang
 
-###### **E. Diagnosis** 
+- 16.Mengkritik
 
-Nanda menyebutkan, batasan definisi diagnosis keperawatan menyebutkan ansietas adalah perasaan tidak nyaman yang samar, kekawatiran, atau ketakutan yang disertai dengan respon otonom atau perasaan tidak jelas penyebabnya. Rasa ketakutan adalah respon antisipasi terhadap bahaya dan mendorong individu untuk melakukan upaya mengatasi ancaman tersebut. Ancaman tersebut berdampak pada kesehatan psikologis seseorang (( _Nursing Diagnoses 2018-2020 (1).Pdf.Crdownload_ , n.d.) 
+- 17.Apatis
 
-SDKI menjelaskan, ansietas merupakan kondisi dimana seseorang dengan emosi dan pengalaman subjektif terhadap objek yang tidak jelas spesifik akibat antisipasi dari bahaya yang memungkinkan seseorang melakukan tindakan untuk menghadapi ancaman. 
+###### Gejala Kognitif
 
-Manifestasi tanda dan gejala ansietas ditentukan oleh tingkat ansietas yang dialami seseorang (whitley, 1994 dalam (Nurhalimah, 2016) Gejala utama diagnosa ansites adalah sebagai berikut: 
+Gejala perubahan kognitif yang dialami indivudi adalah sebagai berikut:
 
-###### **Gejala Fisiologis** 
+1. Sulit berkonsentrasi
 
-Gejala fisiologis yang dirasakan individu meliputi: 
+2. Pikun
 
-1. Peningkatan frekuensi nadi dan pernafasan 
+3. Melamun
 
-2. Suara bergetar 
+4. Blocking
 
-3. Palpitasi 
+5. Preokupasi
 
-4. Sering buang air kecil 
+6. Kemampuan belajar kurang
 
-5. Wajah pucat 
+7. Berpikir negatif
 
-6. Insomnia 
+8. Berorientasi pada masa lalu
 
-7. Diaporosis 
+9. Bingung
 
-263 
+Diagnosisi medis yang berkaitan dengan respon ansietas meliputi: agorapobia, gangguan ansietas, gangguan obsesif-kompulsif, gangguan panik, pobia, pobia sosial, post traumatic stress disorder (ptsd)
 
-8. Badan pegal dan nyeri terutama bagian dadad, leher dan punggung 
+###### F. Rencana Tindakan
 
-9. Parestese 
+Tujuan dari tindakan keperawatan pada klien dengan masalah ansietas adalah:
 
-264 
+1. Menurunkan tingkat ansietas
 
-10.Peningkatan tekanan darah 
+2. Meningkatkan pengetahuan dan keterampilan klien untuk mengenali masalah ansietas yang dirasakan dan mengetahui penanganan dengan koping yang adaptif.
 
-11.Diare 12.Dilatasi pupil 13.Anoreksia 
+Rencana tindakan keperawatan untuk penatalaksanaan klien dengan masalah ansietas (stuart, 2013):
 
-- 14.Merasa panas dingin 
+###### Tindakan Keperawatan untuk Pasien
 
-- 15.Geduh gelisah 
+1. Tujuan
 
-- 16.Merasa kelalahan 
+   - a. Pasien mampu mengenal ansietas.
 
-17.Mulut kering 
+   - b. Pasien mampu mengatasi ansietas melalui teknik relaksasi.
 
-18.Mual dan muntah 
+   - c. Pasien mampu memperagakan dan menggunakan teknik relaksasi untuk mengatasi ansietas.
 
-###### **Gejala Emosional** 
+2. Tindakan keperawatan
 
-Gejala emosioanal yang dialami individu adalah sebagai berikut: 
+   - a. Bina hubungan saling percaya. Dalam membina hubungan saling percaya perlu dipertimbangkan agar pasien merasa aman dan nyaman saat berinteraksi. Tindakan yang harus dilakukan dalam membina hubungan saling percaya adalah sebagai berikut.
 
-1. Merasa takut 
+- b. Mengucapkan salam terapeutik.
 
-2. Marasa bingung 
+- c. Berjabat tangan.
 
-3. Merasa tidak berdaya 
+- d. Menjelaskan tujuan interaksi.
 
-4. Merasa bernasib malang 
+- e. Membuat kontrak topik, waktu, dan tempat setiap kali bertemu pasien.
 
-5. Merasa tidak percaya diri 
+- f. Bantu pasien mengenal ansietas.
 
-6. Merasa tegang 
+- g. Bantu pasien untuk mengidentifikasi dan menguraikan perasaannya.
 
-7. Merasa tidak mampumengendalikan diri 
+- h. Bantu pasien menjelaskan situasi yang menimbulkan ansietas.
 
-8. Mudah tersinggung 
+- i. Bantu pasien mengenal penyebab ansietas.
 
-9. Sering menangis 
+- j. Bantu pasien menyadari perilaku akibat ansietas.
 
-- 10.Melukai diri sendiri 
+- k. Ajarkan pasien teknik relaksasi untuk meningkatkan kontrol dan rasa percaya diri.
 
-- 11.Menarik diri 
+- l. Pengalihan situasi.
 
-- 12.Ekspresi kaget 
+- m. Latihan relaksasi dengan tarik napas dalam, mengerutkan, dan mengendurkan
 
-- 13.Marah 
+otot-otot.
 
-- 14.Cenderung suka melimpahkan kesalahan 
+- n. Hipnotis diri sendiri (latihan lima jari).
 
-- 15.Kontak mata kurang 
+- o. Motivasi pasien melakukan teknik relaksasi setiap kali ansietas muncul.
 
-- 16.Mengkritik 
+###### Tindakan Keperawatan untuk Keluarga
 
-- 17.Apatis 
+1. Tujuan:
 
-###### **Gejala Kognitif** 
+   - a. Keluarga mampu mengenal masalah ansietas pada anggota keluarganya.
 
-Gejala perubahan kognitif yang dialami indivudi adalah sebagai berikut: 
+   - b. Keluarga mampu memahami proses terjadinya masalah ansietas.
 
-1. Sulit berkonsentrasi 
+   - c. Keluarga mampu merawat anggota keluarga yang mengalami ansietas.
 
-2. Pikun 
+   - d. Keluarga mampu mempraktikkan cara merawat pasien dengan ansietas.
 
-265 
+   - e. Keluarga mampu merujuk anggota keluarga yang mengalami ansietas.
 
-3. Melamun 
+2. Tindakan keperawatan a. Diskusikan masalah yang dirasakan keluarga dalam merawat pasien.
 
-4. Blocking 
+   - b. Diskusikan tentang proses terjadinya ansietas serta tanda dan gejala.
 
-5. Preokupasi 
+   - c. Diskusikan tentang penyebab dan akibat dari ansietas.
 
-266 
+- d. Diskusikan cara merawat pasien dengan ansietas dengan cara mengajarkan teknik relaksasi.
 
-6. Kemampuan belajar kurang 
+- 1) Mengalihkan situasi.
 
-7. Berpikir negatif 
+- 2) Latihan relaksasi dengan napas dalam, mengerutkan, dan mengendurkan otot.
 
-8. Berorientasi pada masa lalu 
+- 3) Menghipnotis diri sendiri (latihan lima jari).
 
-9. Bingung 
+- 4) Diskusikan dengan keluarga perilaku pasien yang perlu dirujuk dan bagaimana merujuk pasien.
 
-Diagnosisi medis yang berkaitan dengan respon ansietas meliputi: agorapobia, gangguan ansietas, gangguan obsesif-kompulsif, gangguan panik, pobia, pobia sosial, post traumatic stress disorder (ptsd) 
+###### G. Tindakan Keperawatan
 
-###### **F. Rencana Tindakan** 
+###### Penatalaksanaan
 
-Tujuan dari tindakan keperawatan pada klien dengan masalah ansietas adalah: 
+###### Ansietas
 
-1. Menurunkan tingkat ansietas 
+Menurut Hawari (2008) penatalaksanaan asietas pada tahap pencegahaan dan terapi memerlukan suatu metode pendekatan yang bersifat holistik, yaitu mencangkup fisik (somatik), psikologik atau psikiatrik, psikososial dan psikoreligius. Selengkpanya seperti pada uraian berikut :
 
-2. Meningkatkan pengetahuan dan keterampilan klien untuk mengenali masalah ansietas yang dirasakan dan mengetahui penanganan dengan koping yang adaptif. 
+1. Upaya meningkatkan kekebalan terhadap stress, dengan cara:
 
-Rencana tindakan keperawatan untuk penatalaksanaan klien dengan masalah ansietas (stuart, 2013): 
+   - a. Makan makan yang bergizi dan seimbang.
 
-###### **Tindakan Keperawatan untuk Pasien** 
+   - b. Tidur yang cukup.
 
-1. Tujuan 
+   - c. Cukup olahraga.
 
-   - a. Pasien mampu mengenal ansietas. 
+   - d. Tidak merokok.
 
-   - b. Pasien mampu mengatasi ansietas melalui teknik relaksasi. 
+   - e. Tidak minuman keras.
 
-   - c. Pasien mampu memperagakan dan menggunakan teknik relaksasi untuk mengatasi ansietas. 
+2. Terapi psikofarmaka.
 
-2. Tindakan keperawatan 
+Terapi psikofarmaka merupakan pengobatan untuk cemas dengan memakai obat-obatan yang berkhasiat memulihkan fungsi gangguan neurotransmitter (sinyal penghantar saraf) di susunan saraf pusat otak (limbic system). Terapi psikofarmaka yang sering dipakai adalah obat anti cemas (anxiolytic), yaitu seperti diazepam, clobazam, bromazepam, lorazepam, buspirone HCl, meprobamate dan alprazolam.
 
-   - a. Bina hubungan saling percaya. Dalam membina hubungan saling percaya perlu dipertimbangkan agar pasien merasa aman dan nyaman saat berinteraksi. Tindakan yang harus dilakukan dalam membina hubungan saling percaya adalah sebagai berikut. 
+3. Terapi somatik
 
-267 
+Gejala atau keluhan fisik (somatik) sering dijumpai sebagai gejala ikutan atau akibat dari kecemasan yang bekerpanjangan. Untuk menghilangkan keluhan-keluhan somatik (fisik) itu dapat diberikan obat-obatan yang ditujukan pada organ tubuh yang bersangkutan.
 
-- b. Mengucapkan salam terapeutik. 
+###### 4. Psikoterapi
 
-- c. Berjabat tangan. 
+Psikoterapi diberikan tergantung dari kebutuhan individu, antara lain :
 
-- d. Menjelaskan tujuan interaksi. 
+   - a. Psikoterapi suportif, untuk memberikan motivasi, semangat dan dorongan agar pasien yang bersangkutan tidak merasa putus asa dan diberi keyakinan serta percaya diri.
 
-- e. Membuat kontrak topik, waktu, dan tempat setiap kali bertemu pasien. 
+   - b. Psikoterapi re-edukatif, memberikan pendidikan ulang dan koreksi bila dinilai bahwa ketidakmampuan mengatsi kecemasan.
 
-268 
+   - c. Psikoterapi re-konstruktif, untuk dimaksudkan memperbaiki kembali (re-konstruksi) kepribadian yang telah mengalami goncangan akibat stressor.
 
-- f. Bantu pasien mengenal ansietas. 
+   - d. Psikoterapi kognitif, untuk memulihkan fungsi kognitif pasien, yaitu kemampuan untuk berpikir secara rasional, konsentrasi dan daya ingat.
 
-- g. Bantu pasien untuk mengidentifikasi dan menguraikan perasaannya. 
+   - e. Psikoterapi psiko-dinamik, untuk menganalisa dan menguraikan proses dinamika kejiwaan yang dapat menjelaskan mengapa seseorang tidak mampu menghadapi stressor psikososial sehingga mengalami kecemasan.
 
-- h. Bantu pasien menjelaskan situasi yang menimbulkan ansietas. 
+   - f. Psikoterapi keluarga, untuk memperbaiki hubungan kekeluargaan, agar faktor keluarga tidak lagi menjadi faktor penyebab dan faktor keluarga dapat dijadikan sebagai faktor pendukung.
 
-- i. Bantu pasien mengenal penyebab ansietas. 
+   - g. Terapi Psikoreligius, untuk meningkatkan keimanan seseorang yang erat hubungannya dengan kekebalan dan daya tahan dalam menghadapi berbagai problem kehidupan yang merupakan stressor psikososial.
 
-- j. Bantu pasien menyadari perilaku akibat ansietas. 
+5. Terapi Generalis
 
-- k. Ajarkan pasien teknik relaksasi untuk meningkatkan kontrol dan rasa percaya diri. 
+   - a. **SP untuk pasien ansietas 5 sesi**
 
-- l. Pengalihan situasi. 
+      - SP 1 Pasien : Membina hubungan saling percaya,
 
-- m. Latihan relaksasi dengan tarik napas dalam, mengerutkan, dan mengendurkan 
+membantu klien mengenal masalah kecemasannya, identifikasi penyebab perasaan cemas, tanda dan gejala yang dirasakan, perilaku dari kecemasan
 
-otot-otot. 
+yang dilakukan, akibatnya serta cara mengontrol secara fisik I (nafas dalam) SP 2 Pasien : Latihan mengontrol perasaan cemas dengan obat dengan tehnik pengalihan perhatian SP 3 Pasien : Latihan mengontrol kecemasan dengan relaksasi otot SP 4 Pasien : Latihan mengontrol perilaku kekerasan secara psikoreligi SP 5 Pasien : Latihan mengontrol ansietas secara spiritual b. **SP untuk keluarga** SP 1 Keluarga : keluarga mampu mengenal masalah yang di alami pasien. SP 2 Keluarga : keluarga mampu merawat pasien dengan prilaku kekerasan minimal latihan fisik 1 dan 2 SP 3 Keluarga : keluarga mampu mengambil keputusan SP 4 Keluarga : keluarga mampu memodifikasi lingkungan SP 5 Keluarga : keluarga mampu memanfaatkan fasilitas kesehatan.
 
-- n. Hipnotis diri sendiri (latihan lima jari). 
+###### H. Evaluasi
 
-- o. Motivasi pasien melakukan teknik relaksasi setiap kali ansietas muncul. 
+Evaluasi dilakukan setiap proses tindakan keperawatan.
 
-###### **Tindakan Keperawatan untuk Keluarga** 
+Adapun kriteria hasil yang diharapkan adalah:
 
-1. Tujuan: 
+1. Tingkat ansietas menurun
 
-   - a. Keluarga mampu mengenal masalah ansietas pada anggota keluarganya. 
+2. Menyebutkan penyebab ansietas.
 
-   - b. Keluarga mampu memahami proses terjadinya masalah ansietas. 
+3. Menyebutkan situasi yang menyertai ansietas.
 
-   - c. Keluarga mampu merawat anggota keluarga yang mengalami ansietas. 
+4. Menyebutkan perilaku terkait ansietas.
 
-   - d. Keluarga mampu mempraktikkan cara merawat pasien dengan ansietas. 
+5. Melakukan teknik pengalihan situasi, yaitu tarik napas dalam, relaksasi otot, dan teknik lima jari.
 
-   - e. Keluarga mampu merujuk anggota keluarga yang mengalami ansietas. 
+6. Keluarga menyebutkan pengertian ansietas.
 
-2. Tindakan keperawatan a. Diskusikan masalah yang dirasakan keluarga dalam merawat pasien. 
+7. Keluarga menyebutkan tanda dan gejala ansietas.
 
-   - b. Diskusikan tentang proses terjadinya ansietas serta tanda dan gejala. 
+8. Keluarga mengajarkan ke pasien teknik pengalihan situasi ,
 
-   - c. Diskusikan tentang penyebab dan akibat dari ansietas. 
+###### I. Dokumentasi
 
-269 
+Dokumentasikan seluruh hasil tindakan keperawatan yang diberikan pada individu dengan masalah ansietas.
 
-- d. Diskusikan cara merawat pasien dengan ansietas dengan cara mengajarkan teknik relaksasi. 
+###### DAFTAR PUSTAKA
 
-270 
+Nurhalimah. (2016). Modul Bahan Ajar Cetak Keperawatan Jiwa. In
 
-- 1) Mengalihkan situasi. 
+_Kementerian Kesehatan Republik Indonesia_ (Vol. 1, Issue 1).
 
-- 2) Latihan relaksasi dengan napas dalam, mengerutkan, dan mengendurkan otot. 
+_Nursing Diagnoses 2018-2020 (1).pdf.crdownload_ . (n.d.).
 
-- 3) Menghipnotis diri sendiri (latihan lima jari). 
+Stuart, G. (2013). _Psyciatric Nursing (10th ed.). " in “All Documents”; did you mean start, good. (2018). psikiatri nursingood (103 edu.). jakarta: egoodc?_ (10th ed.). EGC.
 
-- 4) Diskusikan dengan keluarga perilaku pasien yang perlu dirujuk dan bagaimana merujuk pasien. 
+Yusuf, A., PK, rizky F., & Nihayati, H. E. (2017). Buku Ajar Keperawatan Kesehatan Jiwa. _Penertbit Salemba Medika_ , _185_ (1), 4–8.
 
-###### **G. Tindakan Keperawatan** 
+## BAB
 
-###### **Penatalaksanaan** 
+# ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN KOGNITIF 1
 
-###### **Ansietas** 
+# 0
 
-Menurut Hawari (2008) penatalaksanaan asietas pada tahap pencegahaan dan terapi memerlukan suatu metode pendekatan yang bersifat holistik, yaitu mencangkup fisik (somatik), psikologik atau psikiatrik, psikososial dan psikoreligius. Selengkpanya seperti pada uraian berikut : 
+###### Andrias Horhoruw, S.Kep, Ners., M.Kes.
 
-1. Upaya meningkatkan kekebalan terhadap stress, dengan cara: 
+###### A. Pendahuluan
 
-   - a. Makan makan yang bergizi dan seimbang. 
+Gangguan kognitif, yang meliputi berbagai kondisi seperti demensia, delirium, dan gangguan kognitif ringan, semakin menjadi masalah kesehatan yang signifikan di seluruh dunia. Dengan bertambahnya jumlah populasi lanjut usia, angka penderita gangguan kognitif juga mengalami peningkatan yang pesat. Kondisi ini dapat mempengaruhi kemampuan berpikir, memori, orientasi, serta kemampuan untuk melakukan aktivitas sehari-hari, yang akhirnya berdampak pada kualitas hidup pasien dan beban bagi keluarga serta masyarakat.
 
-   - b. Tidur yang cukup. 
+Sebagai profesi yang berfokus pada perawatan holistik, perawat memegang peranan yang sangat penting dalam memberikan asuhan keperawatan yang tepat bagi pasien dengan gangguan kognitif. Peran perawat tidak
 
-   - c. Cukup olahraga. 
+hanya terbatas pada pemberian terapi fisik, tetapi juga mencakup pendampingan psikologis, pendidikan kepada keluarga, serta memastikan lingkungan yang aman dan mendukung bagi pasien. Oleh karena itu, pemahaman yang mendalam mengenai gangguan kognitif dan strategi asuhan keperawatan yang efektif menjadi sangat penting.
 
-   - d. Tidak merokok. 
+Namun, meskipun perawatan pasien dengan gangguan kognitif telah menjadi perhatian utama dalam bidang keperawatan, masih terdapat banyak tantangan yang dihadapi oleh tenaga kesehatan. Tantangan tersebut meliputi kurangnya
 
-   - e. Tidak minuman keras. 
+pengetahuan tentang penanganan yang tepat, keterbatasan dalam identifikasi masalah, serta kurangnya keterlibatan keluarga dalam proses perawatan. Banyak perawat yang mungkin kurang terlatih dalam menghadapi kebutuhan khusus pasien dengan gangguan kognitif, sehingga asuhan yang diberikan terkadang tidak optimal.
 
-2. Terapi psikofarmaka. 
+Selain itu, masih banyak perbedaan dalam praktik asuhan keperawatan di berbagai tempat, baik itu rumah sakit, panti jompo, maupun perawatan di rumah. Oleh karena itu, penting untuk memberikan panduan yang jelas dan terstruktur mengenai bagaimana cara merawat pasien dengan gangguan kognitif dengan pendekatan yang berbasis pada bukti ilmiah dan praktek terbaik.
 
-Terapi psikofarmaka merupakan pengobatan untuk cemas dengan memakai obat-obatan yang berkhasiat memulihkan fungsi gangguan neurotransmitter (sinyal penghantar saraf) di susunan saraf pusat otak (limbic system). Terapi psikofarmaka yang sering dipakai adalah obat anti cemas (anxiolytic), yaitu seperti diazepam, clobazam, bromazepam, lorazepam, buspirone HCl, meprobamate dan alprazolam. 
+Buku ini hadir untuk mengisi kekosongan tersebut dengan memberikan informasi yang komprehensif mengenai penilaian, intervensi, serta pengelolaan asuhan keperawatan bagi pasien dengan gangguan kognitif. Selain itu, buku ini juga bertujuan untuk memberikan pemahaman yang lebih mendalam tentang peran perawat dalam merawat pasien dengan gangguan kognitif, mengidentifikasi masalah yang sering muncul, serta memberikan solusi dan strategi perawatan yang tepat untuk meningkatkan kualitas hidup pasien.
 
-271 
+Penulisan buku ini diharapkan dapat menjadi referensi penting bagi perawat, mahasiswa keperawatan, serta tenaga kesehatan lainnya yang terlibat dalam perawatan pasien dengan gangguan kognitif. Dengan pemahaman yang baik, diharapkan asuhan keperawatan yang diberikan dapat lebih berkualitas, efektif, dan sesuai dengan kebutuhan pasien serta keluarganya.
 
-3. Terapi somatik 
+###### B. Sejarah Penyakit Kognitif
 
-Gejala atau keluhan fisik (somatik) sering dijumpai sebagai gejala ikutan atau akibat dari kecemasan yang bekerpanjangan. Untuk menghilangkan keluhan-keluhan somatik (fisik) itu dapat diberikan obat-obatan yang ditujukan pada organ tubuh yang bersangkutan. 
+###### 1. Zaman Kuno
 
-272 
+a. Pemahaman tentang fungsi otak dan gangguan
 
-###### 4. Psikoterapi 
+kognitif sangat terbatas.
 
-Psikoterapi diberikan tergantung dari kebutuhan individu, antara lain : 
+- b. Pada masa ini, gangguan kognitif sering dikaitkan dengan kekuatan mistis atau kutukan.
 
-   - a. Psikoterapi suportif, untuk memberikan motivasi, semangat dan dorongan agar pasien yang bersangkutan tidak merasa putus asa dan diberi keyakinan serta percaya diri. 
+   - c. Hipokrates (460–370 SM), seorang dokter Yunani, adalah salah satu tokoh awal yang mengaitkan otak dengan fungsi kognitif, meskipun pemahaman tentang penyakit kognitif masih samar.
 
-   - b. Psikoterapi re-edukatif, memberikan pendidikan ulang dan koreksi bila dinilai bahwa ketidakmampuan mengatsi kecemasan. 
+**2. Abad Pertengahan**
 
-   - c. Psikoterapi re-konstruktif, untuk dimaksudkan memperbaiki kembali (re-konstruksi) kepribadian yang telah mengalami goncangan akibat stressor. 
+   - a. Pemahaman tentang penyakit kognitif mengalami stagnasi karena dominasi keyakinan mistis.
 
-   - d. Psikoterapi kognitif, untuk memulihkan fungsi kognitif pasien, yaitu kemampuan untuk berpikir secara rasional, konsentrasi dan daya ingat. 
+   - b. Gangguan seperti kehilangan memori sering dianggap sebagai hasil dosa atau kerasukan.
 
-   - e. Psikoterapi psiko-dinamik, untuk menganalisa dan menguraikan proses dinamika kejiwaan yang dapat menjelaskan mengapa seseorang tidak mampu menghadapi stressor psikososial sehingga mengalami kecemasan. 
+**3. Abad ke-18 dan ke-19**
 
-   - f. Psikoterapi keluarga, untuk memperbaiki hubungan kekeluargaan, agar faktor keluarga tidak lagi menjadi faktor penyebab dan faktor keluarga dapat dijadikan sebagai faktor pendukung. 
+   - a. **Philippe Pinel** (1745–1826), seorang psikiater Prancis, mulai memandang gangguan mental sebagai penyakit medis, bukan kutukan.
 
-   - g. Terapi Psikoreligius, untuk meningkatkan keimanan seseorang yang erat hubungannya dengan kekebalan dan daya tahan dalam menghadapi berbagai problem kehidupan yang merupakan stressor psikososial. 
+   - b. Alois Alzheimer (1864–1915) adalah tokoh penting dalam sejarah penyakit kognitif. Pada tahun 1906, ia pertama kali mendeskripsikan kondisi demensia progresif yang kini dikenal sebagai penyakit Alzheimer.
 
-5. Terapi Generalis 
+   - c. Alzheimer memeriksa otak pasien dan menemukan plak amiloid dan **kusut neurofibrils** , tanda khas penyakit ini.
 
-   - a. **SP untuk pasien ansietas 5 sesi** 
+**4. Abad ke-20**
 
-      - SP 1 Pasien : Membina  hubungan  saling  percaya, 
+   - a. Penelitian tentang demensia semakin berkembang, dengan fokus pada penyebab biologis seperti genetik, protein abnormal, dan faktor lingkungan.
 
-273 
+   - b. Pemahaman mengenai **penyakit Parkinson** dan hubungannya dengan gangguan kognitif mulai dikenal. Pengembangan alat diagnostik, seperti pencitraan otak, membantu mengidentifikasi gangguan kognitif dengan lebih akurat. **World Health Organization. (2021)**
 
-membantu klien mengenal masalah kecemasannya, identifikasi penyebab perasaan cemas, tanda dan gejala yang dirasakan,  perilaku dari  kecemasan 
+**5. Abad ke-21**
 
-274 
+   - a. **Kemajuan teknologi** memungkinkan penelitian yang lebih mendalam tentang penyakit kognitif.
 
-yang dilakukan, akibatnya serta cara mengontrol secara fisik I (nafas dalam) SP 2 Pasien : Latihan  mengontrol  perasaan cemas dengan obat dengan tehnik pengalihan perhatian SP 3 Pasien : Latihan mengontrol kecemasan dengan relaksasi otot SP 4 Pasien : Latihan mengontrol perilaku kekerasan secara psikoreligi SP 5 Pasien : Latihan  mengontrol  ansietas secara spiritual b. **SP untuk keluarga** SP 1 Keluarga : keluarga mampu mengenal masalah yang di alami pasien. SP 2 Keluarga  : keluarga mampu merawat pasien dengan prilaku kekerasan minimal latihan fisik 1 dan 2 SP 3 Keluarga : keluarga mampu mengambil keputusan SP 4 Keluarga  : keluarga mampu memodifikasi lingkungan SP 5 Keluarga  : keluarga mampu memanfaatkan fasilitas kesehatan. 
+Teknologi seperti **MRI, PET scan** , dan analisis genetik memberikan wawasan baru.
 
-###### **H. Evaluasi** 
+- b. Fokus penelitian meluas ke pencegahan dan pengobatan dini, termasuk **modifikasi gaya hidup, intervensi farmakologis** , dan **terapi kognitif** .
 
-Evaluasi dilakukan setiap proses tindakan keperawatan. 
+   - c. Penyakit kognitif, termasuk **demensia vaskular, demensia frontotemporal** , dan gangguan kognitif ringan (MCI), semakin dikenal.
 
-Adapun kriteria hasil yang diharapkan adalah: 
+**6. Tantangan Saat Ini**
 
-1. Tingkat ansietas menurun 
+   - a. Penyakit kognitif terus menjadi tantangan global, terutama dengan bertambahnya populasi lansia.
 
-2. Menyebutkan penyebab ansietas. 
+   - b. Faktor risiko, seperti usia lanjut, gaya hidup tidak sehat, dan kondisi seperti hipertensi serta diabetes, sedang diteliti untuk pengendalian penyakit. **Sachdev, P. S., Blacker, D., Blazer, D. G., et al. (2014).**
 
-275 
+###### C. Definisi Gangguan Kognitif
 
-3. Menyebutkan situasi yang menyertai ansietas. 
+Gangguan kognitif adalah suatu kondisi yang ditandai oleh penurunan kemampuan mental seseorang, seperti berpikir, mengingat, belajar, atau mengambil keputusan, dibandingkan dengan tingkat normal yang diharapkan untuk usia atau tingkat pendidikan seseorang. Gangguan ini dapat bersifat ringan atau berat, tergantung pada tingkat keparahan gejala dan dampaknya terhadap aktivitas sehari-hari
 
-4. Menyebutkan perilaku terkait ansietas. 
+Gangguan **kognitif dapat mencakup berbagai kondisi, seperti:**
 
-5. Melakukan teknik pengalihan situasi, yaitu tarik napas dalam, relaksasi otot, dan teknik lima jari. 
+**1. Gangguan Kognitif Ringan (Mild Cognitive Impairment/MCI):** Penurunan kemampuan kognitif yang lebih besar dari usia normal tetapi tidak cukup parah untuk didiagnosis sebagai demensia.
 
-6. Keluarga menyebutkan pengertian ansietas. 
+**2. Demensia:** Penurunan kemampuan kognitif yang signifikan yang mengganggu aktivitas sehari-hari. Contohnya adalah penyakit Alzheimer, demensia vaskular, dan demensia frontotemporal.
 
-7. Keluarga menyebutkan tanda dan gejala ansietas. 
+**3. Delirium:** Gangguan kognitif akut dan sering sementara, biasanya disebabkan oleh kondisi medis lain, seperti infeksi atau efek obat. World Health
 
-8. Keluarga mengajarkan ke pasien teknik pengalihan situasi **,** 
+Organization. (2021). _Dementia_ **Kriteria Diagnostik**
 
-276 
+Menurut **DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition)** , gangguan kognitif didefinisikan berdasarkan defisit dalam satu atau lebih domain kognitif berikut:
 
-###### **I. Dokumentasi** 
+1. Memori dan pembelajaran
 
-Dokumentasikan seluruh hasil tindakan keperawatan yang diberikan pada individu dengan masalah ansietas. 
+2. Bahasa
 
-277 
+3. Perhatian
 
-###### **DAFTAR PUSTAKA** 
+4. Persepsi-motorik
 
-Nurhalimah. (2016). Modul Bahan Ajar Cetak Keperawatan Jiwa. In 
+5. Fungsi eksekutif (perencanaan, pengambilan keputusan) 6. Kognisi sosial (kesadaran dan pengendalian emosi). American Psychiatric Association.
 
-_Kementerian Kesehatan Republik Indonesia_ (Vol. 1, Issue 1). 
+(2013).
 
-_Nursing Diagnoses 2018-2020 (1).pdf.crdownload_ . (n.d.). 
+###### D. Jenis-Jenis Gangguan Kognitif
 
-Stuart, G. (2013). _Psyciatric Nursing (10th ed.). " in “All Documents”; did you mean start, good. (2018). psikiatri nursingood (103 edu.). jakarta: egoodc?_ (10th ed.). EGC. 
+Gangguan kognitif mencakup berbagai jenis kondisi yang mempengaruhi fungsi mental. Berikut adalah jenisjenis utama gangguan kognitif, disertai dengan deskripsinya.
 
-Yusuf, A., PK, rizky F., & Nihayati, H. E. (2017). Buku Ajar Keperawatan Kesehatan Jiwa. _Penertbit Salemba Medika_ , _185_ (1), 4–8. 
+###### 1. Gangguan Kognitif Ringan (Mild Cognitive Impairment/MCI)
 
-278 
+Deskripsi: Penurunan fungsi kognitif yang melebihi tingkat normal untuk usia seseorang tetapi tidak cukup berat untuk didiagnosis sebagai demensia. Gejala meliputi gangguan memori, kesulitan menyelesaikan tugas kompleks, dan perhatian yang terganggu. Petersen, R. C. (2004).
 
-## **BAB** 
+**2. Demensia**
 
-# **ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN KOGNITIF 1** 
+Deskripsi: Penurunan kemampuan kognitif yang signifikan sehingga mengganggu aktivitas sehari-hari. Demensia dapat mencakup beberapa jenis berikut:
 
-# **0** 
+- a. Penyakit Alzheimer : Bentuk demensia paling umum, ditandai oleh akumulasi plak amiloid dan kusut neurofibriler di otak.
 
-###### **Andrias Horhoruw, S.Kep, Ners., M.Kes.** 
+- b. Demensia Vaskular: Disebabkan oleh gangguan aliran darah ke otak, seperti stroke.
 
-###### **A. Pendahuluan** 
+- c. Demensia Frontotemporal: Ditandai oleh perubahan perilaku, emosi, atau bahasa, akibat degenerasi lobus frontal dan temporal otak.
 
-Gangguan kognitif, yang meliputi berbagai kondisi seperti demensia, delirium, dan gangguan kognitif ringan, semakin menjadi masalah kesehatan yang signifikan di seluruh dunia. Dengan bertambahnya jumlah populasi lanjut usia, angka penderita gangguan kognitif juga mengalami peningkatan yang pesat. Kondisi ini dapat mempengaruhi kemampuan berpikir, memori, orientasi, serta kemampuan untuk melakukan aktivitas sehari-hari, yang akhirnya berdampak pada kualitas hidup pasien dan beban bagi keluarga serta masyarakat. 
+- d. Demensia Lewy Body: Ditandai oleh deposit protein abnormal (Lewy bodies) yang mengganggu fungsi otak. Alzheimer’s Association. (2022). Alzheimer’s Association. (2022).
 
-Sebagai profesi yang berfokus pada perawatan holistik, perawat memegang peranan yang sangat penting dalam memberikan asuhan keperawatan yang tepat bagi pasien dengan gangguan kognitif. Peran perawat tidak 
+###### 3. Delirium
 
-279 
+**Deskripsi:** Gangguan kognitif akut yang biasanya bersifat sementara, ditandai oleh kebingungan, disorientasi, dan kesulitan memusatkan perhatian. Sering kali terjadi akibat infeksi, efek obat, atau masalah metabolik.
 
-hanya terbatas pada pemberian terapi fisik, tetapi juga mencakup pendampingan psikologis, pendidikan kepada keluarga, serta memastikan lingkungan yang aman dan mendukung bagi pasien. Oleh karena itu, pemahaman yang mendalam mengenai gangguan kognitif dan strategi asuhan keperawatan yang efektif menjadi sangat penting. 
+**4. Gangguan Kognitif Akibat Cedera Otak Traumatik (Traumatic Brain Injury/TBI)**
 
-Namun, meskipun perawatan pasien dengan gangguan kognitif telah menjadi perhatian utama dalam bidang keperawatan, masih terdapat banyak tantangan yang dihadapi oleh tenaga kesehatan. Tantangan tersebut meliputi kurangnya 
+**Deskripsi:** Penurunan kognitif yang terjadi akibat cedera fisik pada otak. Gejala dapat mencakup masalah memori, gangguan perhatian, dan penurunan fungsi eksekutif. Maas, A. I., Menon, D. K., Adelson, P. D., et al. (2017).
 
-280 
+###### 5. Gangguan Neurokognitif Mayor
 
-pengetahuan tentang penanganan yang tepat, keterbatasan dalam identifikasi masalah, serta kurangnya keterlibatan keluarga dalam proses perawatan. Banyak perawat yang mungkin kurang terlatih dalam menghadapi kebutuhan khusus pasien dengan gangguan kognitif, sehingga asuhan yang diberikan terkadang tidak optimal. 
+**Deskripsi:** Penurunan kognitif yang signifikan yang secara substansial memengaruhi aktivitas seharihari. Gangguan ini sering terjadi akibat kondisi seperti Alzheimer, infeksi otak, atau penyakit neurodegeneratif lainnya.
 
-Selain itu, masih banyak perbedaan dalam praktik asuhan keperawatan di berbagai tempat, baik itu rumah sakit, panti jompo, maupun perawatan di rumah. Oleh karena itu, penting untuk memberikan panduan yang jelas dan terstruktur mengenai bagaimana cara merawat pasien dengan gangguan kognitif dengan pendekatan yang berbasis pada bukti ilmiah dan praktek terbaik. 
+**6. Gangguan Kognitif Akibat Penyakit Lain**
 
-Buku ini hadir untuk mengisi kekosongan tersebut dengan memberikan informasi yang komprehensif mengenai penilaian, intervensi, serta pengelolaan asuhan keperawatan bagi pasien dengan gangguan kognitif. Selain itu, buku ini juga bertujuan untuk memberikan pemahaman yang lebih mendalam tentang peran perawat dalam merawat pasien dengan gangguan kognitif, mengidentifikasi masalah yang sering muncul, serta memberikan solusi dan strategi perawatan yang tepat untuk meningkatkan kualitas hidup pasien. 
+**Deskripsi:** Gangguan kognitif yang terjadi sebagai akibat dari kondisi medis lain, seperti:
 
-Penulisan buku ini diharapkan dapat menjadi referensi penting bagi perawat, mahasiswa keperawatan, serta tenaga kesehatan lainnya yang terlibat dalam perawatan pasien dengan gangguan kognitif. Dengan pemahaman yang baik, diharapkan asuhan keperawatan yang diberikan dapat lebih berkualitas, efektif, dan sesuai dengan kebutuhan pasien serta keluarganya. 
+- a. Gangguan tiroid: Hipotiroidisme atau hipertiroidisme dapat mempengaruhi fungsi otak.
 
-###### **B. Sejarah Penyakit Kognitif** 
+- b. Defisiensi vitamin: Kekurangan vitamin B12 dapat menyebabkan kerusakan saraf dan gangguan kognitif.
 
-###### **1. Zaman Kuno** 
+- c. HIV-associated Neurocognitive Disorder (HAND): Gangguan kognitif akibat infeksi HIV. Ellis, R. J., & Calero,
 
-a. Pemahaman tentang fungsi otak dan gangguan 
+P. (2009).
 
-281 
+###### 7. Gangguan Kognitif Psikogenik
 
-kognitif sangat terbatas. 
+Deskripsi: Penurunan fungsi kognitif yang tidak disebabkan oleh faktor organik, tetapi oleh gangguan
 
-- b. Pada masa ini, gangguan kognitif sering dikaitkan dengan kekuatan mistis atau kutukan. 
+psikologis seperti stres berat atau trauma.
 
-282 
+###### E. Faktor Penyebab Gangguan Kognitif
 
-   - c. Hipokrates (460–370 SM), seorang dokter Yunani, adalah salah satu tokoh awal yang mengaitkan otak dengan fungsi kognitif, meskipun pemahaman tentang penyakit kognitif masih samar. 
+Gangguan kognitif dapat disebabkan oleh berbagai faktor yang mempengaruhi fungsi otak. Penyebab ini dapat dikelompokkan menjadi **faktor biologis, faktor lingkungan** , dan **faktor psikososial** . Berikut penjelasan rincinya.
 
-**2. Abad Pertengahan** 
+###### 1. Faktor Biologis
 
-   - a. Pemahaman tentang penyakit kognitif mengalami stagnasi karena dominasi keyakinan mistis. 
+   - a. **Usia**
 
-   - b. Gangguan seperti kehilangan memori sering dianggap sebagai hasil dosa atau kerasukan. 
+      - Penuaan alami meningkatkan risiko gangguan kognitif karena penurunan volume otak, perubahan neurotransmitter, dan penumpukan protein abnormal seperti **amiloid** dan **tau** . Jack, C. R., Jr., et al. (2010).
 
-**3. Abad ke-18 dan ke-19** 
+   - b. **Genetik dan Keturunan** Mutasi genetik, seperti **APOE-ε4** pada penyakit Alzheimer, meningkatkan risiko gangguan kognitif. Scheltens, P., et al. (2016).
 
-   - a. **Philippe Pinel** (1745–1826), seorang psikiater Prancis, mulai memandang gangguan mental sebagai penyakit medis, bukan kutukan. 
+   - c. **Cedera Otak Traumatik (Traumatic Brain Injury/TBI)** Cedera kepala dapat merusak jaringan otak, menyebabkan masalah memori, perhatian, dan fungsi eksekutif.
 
-   - b. Alois Alzheimer (1864–1915) adalah tokoh penting dalam sejarah penyakit kognitif. Pada tahun 1906, ia pertama kali mendeskripsikan kondisi demensia progresif yang kini dikenal sebagai penyakit Alzheimer. 
+   - d. **Penyakit Neurodegeneratif** Kondisi seperti Alzheimer, Parkinson, dan demensia frontotemporal merusak sel saraf secara progresif. Ballard, C., et al. (2011).
 
-   - c. Alzheimer memeriksa otak pasien dan menemukan plak amiloid dan **kusut neurofibrils** , tanda khas penyakit ini. 
+   - e. **Gangguan Metabolik** Diabetes, hipotiroidisme, atau defisiensi vitamin B12 dapat menyebabkan gangguan kognitif.
 
-**4. Abad ke-20** 
+**2. Faktor Lingkungan**
 
-   - a. Penelitian tentang demensia semakin berkembang, dengan fokus pada penyebab biologis seperti genetik, protein abnormal, dan faktor lingkungan. 
+   - a. **Paparan Toksin**
 
-   - b. Pemahaman mengenai **penyakit Parkinson** dan hubungannya dengan gangguan kognitif mulai dikenal. Pengembangan alat diagnostik, seperti pencitraan otak, membantu mengidentifikasi gangguan kognitif dengan lebih akurat. **World Health Organization. (2021)** 
+      - Paparan logam berat (seperti timbal atau merkuri) atau zat beracun lainnya dapat menyebabkan kerusakan otak. Grandjean, P., & Landrigan, P. J. (2014).
 
-**5. Abad ke-21** 
+   - b. **Gizi yang Buruk**
 
-   - a. **Kemajuan teknologi** memungkinkan penelitian yang lebih mendalam tentang penyakit kognitif. 
+      - Kekurangan nutrisi, terutama asam lemak omega-3, vitamin B12, dan folat, dapat mempengaruhi fungsi kognitif.
 
-283 
+   - c. **Kurang Aktivitas Fisik dan Mental**
 
-Teknologi seperti **MRI** , **PET scan** , dan analisis genetik memberikan wawasan baru. 
+      - Gaya hidup yang tidak aktif dapat mempercepat
 
-- b. Fokus penelitian meluas ke pencegahan dan pengobatan dini, termasuk **modifikasi gaya hidup** , **intervensi farmakologis** , dan **terapi kognitif** . 
+penurunan kognitif dengan mengurangi stimulasi otak dan kesehatan kardiovaskular.
 
-284 
+###### 3. Faktor Psikososial
 
-   - c. Penyakit kognitif, termasuk **demensia vaskular** , **demensia frontotemporal** , dan gangguan kognitif ringan (MCI), semakin dikenal. 
+- a. **Stress Kronis**
 
-**6. Tantangan Saat Ini** 
+Stres yang berkepanjangan dapat menyebabkan peningkatan hormon kortisol, yang merusak hippocampus (pusat memori di otak).
 
-   - a. Penyakit kognitif terus menjadi tantangan global, terutama dengan bertambahnya populasi lansia. 
+- b. **Depresi dan Kesehatan Mental**
 
-   - b. Faktor risiko, seperti usia lanjut, gaya hidup tidak sehat, dan kondisi seperti hipertensi serta diabetes, sedang diteliti untuk pengendalian penyakit. **Sachdev, P. S., Blacker, D., Blazer, D. G., et al. (2014).** 
+   - Depresi dapat menyebabkan gangguan konsentrasi, memori, dan motivasi, yang sering disebut sebagai "pseudodementia
 
-###### **C. Definisi Gangguan Kognitif** 
+- c. **Isolasi Sosial**
 
-Gangguan kognitif adalah suatu kondisi yang ditandai oleh penurunan kemampuan mental seseorang, seperti berpikir, mengingat, belajar, atau mengambil keputusan, dibandingkan dengan tingkat normal yang diharapkan untuk usia atau tingkat pendidikan seseorang. Gangguan ini dapat bersifat ringan atau berat, tergantung pada tingkat keparahan gejala dan dampaknya terhadap aktivitas sehari-hari 
+   - Kurangnya interaksi sosial dapat mempercepat penurunan fungsi kognitif. Cacioppo, J. T., & Hawkley, L.
 
-Gangguan **kognitif dapat mencakup berbagai kondisi, seperti:** 
+C. (2009).
 
-**1. Gangguan Kognitif Ringan (Mild Cognitive Impairment/MCI):** Penurunan kemampuan kognitif yang lebih besar dari usia normal tetapi tidak cukup parah untuk didiagnosis sebagai demensia. 
+**4. Faktor Medis Lainnya**
 
-**2. Demensia:** Penurunan kemampuan kognitif yang signifikan yang mengganggu aktivitas sehari-hari. Contohnya adalah penyakit Alzheimer, demensia vaskular, dan demensia frontotemporal. 
+   - a. **Infeksi Sistemik**
 
-**3. Delirium:** Gangguan kognitif akut dan sering sementara, biasanya disebabkan oleh kondisi medis lain, seperti infeksi atau efek obat. World Health 
+      - Infeksi seperti HIV atau sifilis dapat menyebabkan gangguan neurokognitif.
 
-285 
+   - b. **Gangguan Kardiovaskular**
 
-Organization. (2021). _Dementia_ **Kriteria Diagnostik** 
+      - Penyakit seperti hipertensi dan aterosklerosis dapat mengurangi aliran darah ke otak, menyebabkan demensia vaskular. Gorelick, P. B., et al. (2011).
 
-Menurut **DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition)** , gangguan kognitif didefinisikan berdasarkan defisit dalam satu atau lebih domain kognitif berikut: 
+###### F. Manifestasi Klinis Gangguan Kognitif
 
-286 
+Manifestasi klinis gangguan kognitif bervariasi tergantung pada jenis, penyebab, dan tingkat keparahan gangguan. Secara umum, gejala ini melibatkan penurunan kemampuan mental yang mempengaruhi satu atau lebih domain kognitif, seperti memori, perhatian, bahasa, dan fungsi eksekutif. Berikut adalah rincian manifestasi klinis gangguan kognitif berdasarkan domain yang sering terdampak.
 
-1. Memori dan pembelajaran 
+**1. Penurunan**
 
-2. Bahasa 
+###### Memori Gejala:
 
-3. Perhatian 
+- a. Kesulitan mengingat informasi baru (amnesia anterograde).
 
-4. Persepsi-motorik 
+- b. Kehilangan memori masa lalu (amnesia retrograde).
 
-5. Fungsi eksekutif (perencanaan, pengambilan keputusan) 6. Kognisi sosial (kesadaran dan pengendalian emosi). American Psychiatric Association. 
+- c. Lupa janji, percakapan, atau lokasi barang.
 
-(2013). 
+**Contoh Kondisi** : Penyakit Alzheimer, gangguan kognitif ringan (MCI). Jack, C. R., Jr., et al. (2010).
 
-###### **D. Jenis-Jenis Gangguan Kognitif** 
+**2. Gangguan Fungsi Eksekutif Gejala:**
 
-Gangguan kognitif mencakup berbagai jenis kondisi yang mempengaruhi fungsi mental. Berikut adalah jenisjenis utama gangguan kognitif, disertai dengan deskripsinya. 
+   - a. Kesulitan merencanakan, membuat keputusan, atau memecahkan masalah.
 
-###### **1. Gangguan Kognitif Ringan (Mild Cognitive Impairment/MCI)** 
+   - b. Kesulitan multitasking atau mengikuti instruksi kompleks.
 
-Deskripsi: Penurunan fungsi kognitif yang melebihi tingkat normal untuk usia seseorang tetapi tidak cukup berat untuk didiagnosis sebagai demensia. Gejala meliputi gangguan memori, kesulitan menyelesaikan tugas kompleks, dan perhatian yang terganggu. Petersen, R. C. (2004). 
+   - c. Impulsivitas dan kurang fleksibilitas dalam berpikir.
 
-**2. Demensia** 
+   - Contoh Kondisi : Demensia frontotemporal, gangguan neurokognitif mayor.
 
-Deskripsi: Penurunan kemampuan kognitif yang signifikan sehingga mengganggu aktivitas sehari-hari. Demensia dapat mencakup beberapa jenis berikut: 
+**3. Gangguan Perhatian dan**
 
-- a. Penyakit Alzheimer **:** Bentuk demensia paling umum, ditandai oleh akumulasi plak amiloid dan kusut neurofibriler di otak. 
+   - **Konsentrasi Gejala:**
 
-- b. Demensia Vaskular: Disebabkan oleh gangguan aliran darah ke otak, seperti stroke. 
+   - a. Kesulitan fokus pada tugas tertentu atau mudah teralihkan.
 
-- c. Demensia Frontotemporal: Ditandai oleh perubahan perilaku, emosi, atau bahasa, akibat degenerasi lobus frontal dan temporal otak. 
+   - b. Memerlukan waktu lebih lama untuk menyelesaikan tugas sederhana.
 
-287 
+**Contoh Kondisi:** Delirium, gangguan kognitif akibat cedera otak traumatik.
 
-- d. Demensia Lewy Body: Ditandai oleh deposit protein abnormal (Lewy bodies) yang mengganggu fungsi otak. Alzheimer’s Association. (2022). Alzheimer’s Association. (2022). 
+**4. Gangguan Bahasa (Afasia) Gejala:**
 
-288 
+   - a. Kesulitan menemukan kata yang tepat atau sering menggunakan kata-kata yang salah.
 
-###### **3. Delirium** 
+   - b. Gangguan dalam memahami percakapan atau membaca.
 
-**Deskripsi:** Gangguan kognitif akut yang biasanya bersifat sementara, ditandai oleh kebingungan, disorientasi, dan kesulitan memusatkan perhatian. Sering kali terjadi akibat infeksi, efek obat, atau masalah metabolik. 
+**Contoh Kondisi:** Demensia Alzheimer, demensia frontotemporal varian afasia.
 
-**4. Gangguan Kognitif Akibat Cedera Otak Traumatik (Traumatic Brain Injury/TBI)** 
+**5. Gangguan PersepsiMotorik Gejala:**
 
-**Deskripsi:** Penurunan kognitif yang terjadi akibat cedera fisik pada otak. Gejala dapat mencakup masalah memori, gangguan perhatian, dan penurunan fungsi eksekutif. Maas, A. I., Menon, D. K., Adelson, P. D., et al. (2017). 
+   - a. Kesulitan mengenali objek, wajah (prosopagnosia), atau lingkungan sekitar.
 
-###### **5. Gangguan Neurokognitif Mayor** 
+   - b. Gangguan dalam koordinasi atau keterampilan
 
-**Deskripsi:** Penurunan kognitif yang signifikan yang secara substansial memengaruhi aktivitas seharihari. Gangguan ini sering terjadi akibat kondisi seperti Alzheimer, infeksi otak, atau penyakit neurodegeneratif lainnya. 
+motoric (apraksia).
 
-**6. Gangguan Kognitif Akibat Penyakit Lain** 
+**Contoh Kondisi:** Demensia dengan Lewy bodies, demensia kortikobasal.
 
-**Deskripsi:** Gangguan kognitif yang terjadi sebagai akibat dari kondisi medis lain, seperti: 
+**6. Gangguan Kognisi Sosial Gejala:**
 
-- a. Gangguan tiroid: Hipotiroidisme atau hipertiroidisme dapat mempengaruhi fungsi otak. 
+   - a. Penurunan kemampuan memahami emosi atau niat orang lain.
 
-- b. Defisiensi vitamin: Kekurangan vitamin B12 dapat menyebabkan kerusakan saraf dan gangguan kognitif. 
+   - b. Perubahan perilaku, seperti kurang empati atau perilaku impulsif.
 
-- c. HIV-associated Neurocognitive Disorder (HAND): Gangguan kognitif akibat infeksi HIV. Ellis, R. J., & Calero, 
+**Contoh Kondisi:** Demensia frontotemporal, autisme spektrum pada dewasa
 
-P. (2009). 
+**7. Gejala Psikologis dan Perilaku Terkait Gangguan Kognitif Gejala:**
 
-###### **7. Gangguan Kognitif Psikogenik** 
+   - a. Depresi, apatis, atau kehilangan minat pada aktivitas sehari-hari.
 
-Deskripsi: Penurunan fungsi kognitif yang tidak disebabkan oleh faktor organik, tetapi oleh gangguan 
+   - b. Agitasi, paranoia, atau halusinasi (terutama pada demensia Lewy bodies).
 
-289 
+**Contoh Kondisi:** Demensia, delirium.
 
-psikologis seperti stres berat atau trauma. 
+**8. Gangguan**
 
-###### **E. Faktor Penyebab Gangguan Kognitif** 
+**Orientasi Gejala:**
 
-Gangguan kognitif dapat disebabkan oleh berbagai faktor yang mempengaruhi fungsi otak. Penyebab ini dapat dikelompokkan menjadi **faktor biologis** , **faktor lingkungan** , dan **faktor psikososial** . Berikut penjelasan rincinya. 
+- a. Disorientasi waktu, tempat, atau orang.
 
-290 
+- b. Kesulitan menemukan jalan atau mengenali lokasi yang sebelumnya dikenal.
 
-###### **1. Faktor Biologis** 
+**Contoh Kondisi:** Demensia Alzheimer, delirium. Lipton, A. M., & Marshall, C. D. (2013).
 
-   - a. **Usia** 
+**9. Penurunan Kemampuan VisualSpasial Gejala:**
 
-      - Penuaan alami meningkatkan risiko gangguan kognitif karena penurunan volume otak, perubahan neurotransmitter, dan penumpukan protein abnormal seperti **amiloid** dan **tau** . Jack, C. R., Jr., et al. (2010). 
+   - a. Kesulitan memahami hubungan antara objek dalam ruang.
 
-   - b. **Genetik dan Keturunan** Mutasi genetik, seperti **APOE-ε4** pada penyakit Alzheimer, meningkatkan risiko gangguan kognitif. Scheltens, P., et al. (2016). 
+   - b. Kesulitan menavigasi atau membaca peta.
 
-   - c. **Cedera Otak Traumatik (Traumatic Brain Injury/TBI)** Cedera kepala dapat merusak jaringan otak, menyebabkan masalah memori, perhatian, dan fungsi eksekutif. 
+**Contoh Kondisi:** Demensia kortikobasal, penyakit Alzheimer.
 
-   - d. **Penyakit Neurodegeneratif** Kondisi seperti Alzheimer, Parkinson, dan demensia frontotemporal merusak sel saraf secara progresif. Ballard, C., et al. (2011). 
+###### G. Pengkajian Data pada Pasien dengan Gangguan Kognitif
 
-   - e. **Gangguan Metabolik** Diabetes, hipotiroidisme, atau defisiensi vitamin B12 dapat menyebabkan gangguan kognitif. 
+Pengkajian adalah langkah pertama dalam proses keperawatan untuk mengidentifikasi kebutuhan pasien secara holistik. Pada pasien dengan gangguan kognitif, pengkajian bertujuan untuk memahami tingkat penurunan fungsi kognitif, dampaknya pada aktivitas sehari-hari, serta kebutuhan fisik, psikologis, dan sosial.
 
-**2. Faktor Lingkungan** 
+###### 1. Data Subjektif
 
-   - a. **Paparan Toksin** 
+Pengumpulan data subjektif melibatkan wawancara dengan pasien (jika memungkinkan) atau keluarga/ pengasuh, yang mencakup:
 
-      - Paparan logam berat (seperti timbal atau merkuri) atau zat beracun lainnya dapat menyebabkan kerusakan otak. Grandjean, P., & Landrigan, P. J. (2014). 
+- a. **Riwayat Penyakit**
 
-   - b. **Gizi yang Buruk** 
+   - 1) Awal mula gejala (misalnya, kehilangan memori, perubahan perilaku).
 
-      - Kekurangan nutrisi, terutama asam lemak omega-3, vitamin B12, dan folat, dapat mempengaruhi fungsi kognitif. 
+   - 2) Faktor risiko seperti cedera kepala, penyakit kronis, atau riwayat keluarga. Ferri, C. P., et al. (2005).
 
-   - c. **Kurang Aktivitas Fisik dan Mental** 
+- b. **Keluhan Utama**
 
-      - Gaya hidup yang tidak aktif dapat mempercepat 
+   - 1) Masalah kognitif yang dirasakan, seperti lupa, sulit fokus, atau disorientasi.
 
-291 
+   - 2) Keluhan terkait perilaku, seperti agitasi atau apati.
 
-penurunan kognitif dengan mengurangi stimulasi otak dan kesehatan kardiovaskular. 
+- c. **Riwayat Psikososial**
 
-292 
+   - 1) Kondisi psikologis, seperti depresi atau kecemasan.
 
-###### **3. Faktor Psikososial** 
+   - 2) Dukungan sosial yang tersedia dan hubungan interpersonal.
 
-- a. **Stress Kronis** 
+###### 2. Data Objektif
 
-Stres yang berkepanjangan dapat menyebabkan peningkatan hormon kortisol, yang merusak hippocampus (pusat memori di otak). 
+Pengumpulan data objektif dilakukan melalui observasi langsung, pemeriksaan fisik, dan alat penilaian khusus.
 
-- b. **Depresi dan Kesehatan Mental** 
+- a. **Observasi Perilaku**
 
-   - Depresi dapat menyebabkan gangguan konsentrasi, memori, dan motivasi, yang sering disebut sebagai "pseudodementia 
+   - 1) Perubahan perilaku seperti agresivitas, isolasi sosial, atau disorientasi.
 
-- c. **Isolasi Sosial** 
+   - 2) Ekspresi wajah yang menunjukkan kebingungan atau ketakutan.
 
-   - Kurangnya interaksi sosial dapat mempercepat penurunan fungsi kognitif. Cacioppo, J. T., & Hawkley, L. 
+- b. **Pemeriksaan Kognitif**
 
-C. (2009). 
+   - 1) **Mini-Mental State Examination (MMSE):** Penilaian fungsi kognitif global, termasuk orientasi, memori, perhatian, dan bahasa.
 
-**4. Faktor Medis Lainnya** 
+   - 2) **Montreal Cognitive Assessment (MoCA): Mengukur fungsi eksekutif, visual-spasial, dan memori.**
 
-   - a. **Infeksi Sistemik** 
+   - 3) **Clock Drawing Test: Deteksi gangguan visualspasial dan fungsi** eksekutif.
 
-      - Infeksi seperti HIV atau sifilis dapat menyebabkan gangguan neurokognitif. 
+- c. **Pemeriksaan Fisik**
 
-   - b. **Gangguan Kardiovaskular** 
+   - 1) Pemeriksaan tanda vital untuk mendeteksi infeksi atau kondisi medis yang dapat mempengaruhi kognisi, seperti hipotensi atau demam.
 
-      - Penyakit seperti hipertensi dan aterosklerosis dapat mengurangi aliran darah ke otak, menyebabkan demensia vaskular. Gorelick, P. B., et al. (2011). 
+   - 2) Penilaian status hidrasi, nutrisi, dan adanya gangguan sensorik seperti kehilangan pendengaran atau penglihatan.
 
-###### **F. Manifestasi Klinis Gangguan Kognitif** 
+###### 3. Pengkajian Lingkungan
 
-Manifestasi klinis gangguan kognitif bervariasi tergantung pada jenis, penyebab, dan tingkat keparahan gangguan. Secara umum, gejala ini melibatkan penurunan kemampuan mental yang mempengaruhi satu atau lebih domain kognitif, seperti memori, perhatian, bahasa, dan fungsi eksekutif. Berikut adalah rincian manifestasi klinis gangguan kognitif berdasarkan domain yang sering terdampak. 
+- Lingkungan fisik dan sosial pasien juga penting
 
-**1. Penurunan** 
+untuk dinilai:
 
-###### **Memori Gejala:** 
+   - a. **Keamanan Lingkungan**
 
-293 
+      - 1) Risiko jatuh atau cedera akibat disorientasi.
 
-- a. Kesulitan mengingat informasi baru (amnesia anterograde). 
+      - 2) Akses ke alat bantu, seperti tongkat atau kacamata.
 
-- b. Kehilangan memori masa lalu (amnesia retrograde). 
+   - b. **Dukungan Sosial**
 
-- c. Lupa janji, percakapan, atau lokasi barang. 
+      - 1) Ketersediaan keluarga atau pengasuh yang dapat memberikan dukungan.
 
-294 
+      - 2) Kualitas komunikasi dan hubungan dengan orang-orang di sekitar.
 
-**Contoh Kondisi** : Penyakit Alzheimer, gangguan kognitif ringan (MCI). Jack, C. R., Jr., et al. (2010). 
+**4. Alat dan Instrumen Pendukung**
 
-**2. Gangguan Fungsi Eksekutif Gejala:** 
+   - a. **Neuroimaging:** MRI atau CT scan untuk mengevaluasi adanya atrofi otak atau lesi vaskular.
 
-   - a. Kesulitan merencanakan, membuat keputusan, atau memecahkan masalah. 
+   - b. **Tes Laboratorium:** Untuk mengidentifikasi penyebab yang dapat diperbaiki, seperti kadar vitamin B12, fungsi tiroid, atau kadar gula darah.
 
-   - b. Kesulitan multitasking atau mengikuti instruksi kompleks. 
+McKhann, G. M., et al. (2011).
 
-   - c. Impulsivitas dan kurang fleksibilitas dalam berpikir. 
+###### 5. Analisis dan Interpretasi Data
 
-   - Contoh Kondisi **:** Demensia frontotemporal, gangguan neurokognitif mayor. 
+Setelah data dikumpulkan, perawat perlu:
 
-**3. Gangguan Perhatian dan** 
+- a. Mengidentifikasi pola gangguan kognitif.
 
-   - **Konsentrasi Gejala:** 
+- b. Membandingkan data dengan nilai normal untuk usia dan kondisi pasien.
 
-   - a. Kesulitan fokus pada tugas tertentu atau mudah teralihkan. 
+- c. Mengembangkan rencana keperawatan berdasarkan temuan.
 
-   - b. Memerlukan waktu lebih lama untuk menyelesaikan tugas sederhana. 
+###### H. Diagnosa Keperawatan pada Pasien dengan Gangguan Kognitif
 
-**Contoh Kondisi:** Delirium, gangguan kognitif akibat cedera otak traumatik. 
+Diagnosa keperawatan pada pasien dengan gangguan kognitif disusun berdasarkan hasil pengkajian yang mencakup data subjektif, objektif, dan analisis pola masalah. Diagnosa ini menggambarkan respons pasien terhadap gangguan kognitif yang melibatkan aspek fisik, psikologis, sosial, dan lingkungan. Berikut adalah beberapa diagnosa keperawatan utama yang sering digunakan pada pasien dengan gangguan kognitif.
 
-**4. Gangguan Bahasa (Afasia) Gejala:** 
+###### 1. Risiko Cedera
 
-   - a. Kesulitan menemukan kata yang tepat atau sering menggunakan kata-kata yang salah. 
+**Definisi:** Risiko meningkatnya kemungkinan cedera akibat disorientasi, gangguan memori, atau kesulitan mengenali lingkungan.
 
-   - b. Gangguan dalam memahami percakapan atau membaca. 
+###### Faktor Risiko:
 
-**Contoh Kondisi:** Demensia Alzheimer, demensia frontotemporal varian afasia. 
+- a. Disorientasi waktu, tempat, atau orang.
 
-**5. Gangguan PersepsiMotorik Gejala:** 
+- b. Penurunan fungsi visual-spasial.
 
-   - a. Kesulitan mengenali objek, wajah (prosopagnosia), atau lingkungan sekitar. 
+- c. Impulsivitas atau perilaku tidak aman. Abrahamson, K., et al. (2012).
 
-   - b. Gangguan dalam koordinasi atau keterampilan 
+###### 2. Gangguan Memori
 
-295 
+**Definisi:** Ketidakmampuan untuk mengingat informasi atau kejadian yang relevan.
 
-motoric (apraksia). 
+###### Data Pendukung:
 
-296 
+a. Pasien sering lupa nama, tanggal, atau lokasi barang.
 
-**Contoh Kondisi:** Demensia dengan Lewy bodies, demensia kortikobasal. 
+- b. Tidak mampu mengingat instruksi atau janji.
 
-**6. Gangguan Kognisi Sosial Gejala:** 
+**3. Gangguan Proses Pikir Definisi:** Gangguan dalam kemampuan berpikir logis, konsentrasi, dan pengambilan keputusan.
 
-   - a. Penurunan kemampuan memahami emosi atau niat orang lain. 
+###### Data Pendukung:
 
-   - b. Perubahan perilaku, seperti kurang empati atau perilaku impulsif. 
+- a. Kesulitan menyelesaikan masalah sederhana.
 
-**Contoh Kondisi:** Demensia frontotemporal, autisme spektrum pada dewasa 
+- b. Gangguan konsentrasi dan mudah teralihkan.
 
-**7. Gejala Psikologis dan Perilaku Terkait Gangguan Kognitif Gejala:** 
+###### 4. Gangguan Interaksi Sosial
 
-   - a. Depresi, apatis, atau kehilangan minat pada aktivitas sehari-hari. 
+**Definisi:** Penurunan kemampuan untuk berkomunikasi atau menjalin hubungan interpersonal.
 
-   - b. Agitasi, paranoia, atau halusinasi (terutama pada demensia Lewy bodies). 
+###### Data Pendukung:
 
-**Contoh Kondisi:** Demensia, delirium. 
+- a. Isolasi sosial atau ketidakmampuan berpartisipasi dalam aktivitas sosial.
 
-**8. Gangguan** 
+- b. Kesulitan memahami percakapan atau ekspresi emosi orang lain.
 
-**Orientasi Gejala:** 
+###### 5. Risiko Kekurangan Nutrisi
 
-- a. Disorientasi waktu, tempat, atau orang. 
+**Definisi:** Risiko asupan nutrisi yang tidak adekuat untuk memenuhi kebutuhan metabolik tubuh.
 
-- b. Kesulitan menemukan jalan atau mengenali lokasi yang sebelumnya dikenal. 
+###### Faktor Risiko:
 
-**Contoh Kondisi:** Demensia Alzheimer, delirium. Lipton, A. M., & Marshall, C. D. (2013). 
+- a. Lupa makan atau tidak mengenali makanan.
 
-**9. Penurunan Kemampuan VisualSpasial Gejala:** 
+- b. Penurunan nafsu makan akibat depresi atau disfungsi neurologis.
 
-   - a. Kesulitan memahami hubungan antara objek dalam ruang. 
+###### 6. Ansietas
 
-   - b. Kesulitan menavigasi atau membaca peta. 
+**Definisi:** Perasaan tidak nyaman atau khawatir yang berlebihan terkait dengan ketidakpastian atau kehilangan kontrol.
 
-**Contoh Kondisi:** Demensia kortikobasal, penyakit Alzheimer. 
+###### Data Pendukung:
 
-297 
+- a. Pasien tampak gelisah, mudah marah, atau sering menangis.
 
-###### **G. Pengkajian Data pada Pasien dengan Gangguan Kognitif** 
+- b. Kesulitan tidur akibat kecemasan.
 
-Pengkajian adalah langkah pertama dalam proses keperawatan untuk mengidentifikasi kebutuhan pasien secara holistik. Pada pasien dengan gangguan kognitif, pengkajian bertujuan untuk memahami tingkat penurunan fungsi kognitif, dampaknya pada aktivitas sehari-hari, serta kebutuhan fisik, psikologis, dan sosial. 
+###### 7. Gangguan Pola Tidur
 
-###### **1. Data Subjektif** 
+**Definisi:** Penurunan kualitas atau durasi tidur yang memengaruhi aktivitas harian.
 
-Pengumpulan data subjektif melibatkan wawancara dengan pasien (jika memungkinkan) atau keluarga/ pengasuh, yang mencakup: 
+###### Data Pendukung:
 
-- a. **Riwayat Penyakit** 
+- a. Sulit tidur atau sering terbangun di malam hari.
 
-   - 1) Awal mula gejala (misalnya, kehilangan memori, perubahan perilaku). 
+- b. Tidur siang yang berlebihan. McCleery, J., et al. (2016)
 
-   - 2) Faktor risiko seperti cedera kepala, penyakit kronis, atau riwayat keluarga. Ferri, C. P., et al. (2005). 
+- **I. Rencana Keperawatan pada Pasien dengan Gangguan Kognitif** Perencanaan keperawatan bertujuan untuk
 
-- b. **Keluhan Utama** 
+- merancang strategi intervensi yang spesifik, terukur, dapat dicapai, relevan, dan berbatas waktu (SMART) untuk mengatasi diagnosa keperawatan yang telah
 
-   - 1) Masalah kognitif yang dirasakan, seperti lupa, sulit fokus, atau disorientasi. 
+- diidentifikasi. Perencanaan pada pasien dengan gangguan kognitif melibatkan pengelolaan gejala, peningkatan kualitas hidup, dan pencegahan komplikasi. Berikut
 
-   - 2) Keluhan terkait perilaku, seperti agitasi atau apati. 
+- adalah perencanaan keperawatan berdasarkan diagnosa utama yang sering muncul pada pasien dengan gangguan
 
-- c. **Riwayat Psikososial** 
+kognitif.
 
-   - 1) Kondisi psikologis, seperti depresi atau kecemasan. 
+**1. Risiko Cedera**
 
-   - 2) Dukungan sosial yang tersedia dan hubungan interpersonal. 
+**Tujuan:** Pasien akan tetap aman dari cedera selama masa perawatan.
 
-###### **2. Data Objektif** 
+**Intervensi:**
 
-Pengumpulan data objektif dilakukan melalui observasi langsung, pemeriksaan fisik, dan alat penilaian khusus. 
+- a. Mengidentifikasi dan menghilangkan bahaya di lingkungan, seperti kabel longgar, karpet licin, atau sudut tajam.
 
-- a. **Observasi Perilaku** 
+- b. Memberikan alat bantu, seperti pegangan tangan di kamar mandi atau walker.
 
-   - 1) Perubahan perilaku seperti agresivitas, isolasi sosial, atau disorientasi. 
+- c. Memastikan supervisi saat pasien beraktivitas.
 
-   - 2) Ekspresi wajah yang menunjukkan kebingungan atau ketakutan. 
+###### 2. Gangguan Memori
 
-298 
+**Tujuan:** Pasien akan menunjukkan peningkatan kemampuan mengingat informasi penting dengan bantuan alat bantu memori.
 
-- b. **Pemeriksaan Kognitif** 
+###### Intervensi:
 
-   - 1) **Mini-Mental State Examination (MMSE):** Penilaian fungsi kognitif global, termasuk orientasi, memori, perhatian, dan bahasa. 
+- a. Menggunakan pengingat visual seperti kalender, catatan, atau foto keluarga.
 
-   - 2) **Montreal Cognitive Assessment (MoCA): Mengukur fungsi eksekutif, visual-spasial, dan memori.** 
+- b. Mendorong pengulangan informasi untuk meningkatkan daya ingat.
 
-   - 3) **Clock Drawing Test: Deteksi gangguan visualspasial dan fungsi** eksekutif. 
+- c. Memberikan jadwal harian yang terstruktur.
 
-- c. **Pemeriksaan Fisik** 
+**Evaluasi:** Pasien dapat mengingat informasi penting dengan bantuan alat bantu.
 
-   - 1) Pemeriksaan tanda vital untuk mendeteksi infeksi atau kondisi medis yang dapat mempengaruhi kognisi, seperti hipotensi atau demam. 
+###### 3. Gangguan Proses Pikir
 
-   - 2) Penilaian status hidrasi, nutrisi, dan adanya gangguan sensorik seperti kehilangan pendengaran atau penglihatan. 
+**Tujuan:** Pasien akan menunjukkan peningkatan kemampuan berpikir logis dan mengambil keputusan dengan dukungan.
 
-###### **3. Pengkajian Lingkungan** 
+###### Intervensi:
 
-- Lingkungan fisik dan sosial pasien juga penting 
+- a. Memberikan instruksi sederhana dan jelas untuk setiap tugas.
 
-untuk dinilai: 
+- b. Menggunakan pendekatan langkah demi langkah dalam aktivitas harian.
 
-   - a. **Keamanan Lingkungan** 
+- c. Mendorong pasien untuk terlibat dalam aktivitas yang merangsang kognisi, seperti teka-teki sederhana atau permainan memori.
 
-      - 1) Risiko jatuh atau cedera akibat disorientasi. 
+###### 4. Gangguan Interaksi Sosial
 
-      - 2) Akses ke alat bantu, seperti tongkat atau kacamata. 
+**Tujuan:** Pasien akan berpartisipasi dalam setidaknya satu aktivitas sosial dalam seminggu.
 
-   - b. **Dukungan Sosial** 
+###### Intervensi:
 
-      - 1) Ketersediaan keluarga atau pengasuh yang dapat memberikan dukungan. 
+- a. Mengajak pasien untuk berinteraksi dalam kelompok kecil atau kegiatan sosial yang terorganisasi.
 
-      - 2) Kualitas komunikasi dan hubungan dengan orang-orang di sekitar. 
+- b. Mendorong keluarga untuk meningkatkan waktu bersama pasien.
 
-**4. Alat dan Instrumen Pendukung** 
+- c. Melatih komunikasi yang sederhana dan mendukung.
 
-   - a. **Neuroimaging:** MRI atau CT scan untuk mengevaluasi adanya atrofi otak atau lesi vaskular. 
+###### 5. Risiko Kekurangan Nutrisi
 
-   - b. **Tes Laboratorium:** Untuk mengidentifikasi penyebab yang dapat diperbaiki, seperti kadar vitamin B12, fungsi tiroid, atau kadar gula darah. 
+**Tujuan:** Pasien akan mencapai kebutuhan nutrisi harian yang adekuat.
 
-299 
+###### Intervensi:
 
-McKhann, G. M., et al. (2011). 
+- a. Memberikan makanan dalam porsi kecil namun sering, yang disukai pasien.
 
-300 
+- b. Mengatur lingkungan makan yang tenang dan nyaman.
 
-###### **5. Analisis dan Interpretasi Data** 
+- c. Mengawasi asupan nutrisi harian pasien.
 
-Setelah data dikumpulkan, perawat perlu: 
+###### 6. Ansietas
 
-- a. Mengidentifikasi pola gangguan kognitif. 
+**Tujuan:** Pasien akan melaporkan tingkat ansietas yang berkurang dalam 3 hari perawatan.
 
-- b. Membandingkan data dengan nilai normal untuk usia dan kondisi pasien. 
+###### Intervensi:
 
-- c. Mengembangkan rencana keperawatan berdasarkan temuan. 
+- a. Memberikan lingkungan yang tenang dan mendukung.
 
-###### **H. Diagnosa Keperawatan pada Pasien dengan Gangguan Kognitif** 
+- b. Mengajarkan teknik relaksasi, seperti pernapasan dalam atau meditasi.
 
-Diagnosa keperawatan pada pasien dengan gangguan kognitif disusun berdasarkan hasil pengkajian yang mencakup data subjektif, objektif, dan analisis pola masalah. Diagnosa ini menggambarkan respons pasien terhadap gangguan kognitif yang melibatkan aspek fisik, psikologis, sosial, dan lingkungan. Berikut adalah beberapa diagnosa keperawatan utama yang sering digunakan pada pasien dengan gangguan kognitif. 
+- c. Mendengarkan keluhan pasien dengan empati dan tanpa menghakimi.
 
-###### **1. Risiko Cedera** 
+###### 7. Gangguan Pola Tidur
 
-**Definisi:** Risiko meningkatnya kemungkinan cedera akibat disorientasi, gangguan memori, atau kesulitan mengenali lingkungan. 
+**Tujuan:** Pasien akan menunjukkan pola tidur yang membaik dalam 7 hari.
 
-###### **Faktor Risiko:** 
+###### Intervensi:
 
-- a. Disorientasi waktu, tempat, atau orang. 
+- a. Menciptakan lingkungan tidur yang nyaman dan bebas dari gangguan.
 
-- b. Penurunan fungsi visual-spasial. 
+- b. Mengatur jadwal tidur yang konsisten.
 
-- c. Impulsivitas atau perilaku tidak aman. Abrahamson, K., et al. (2012). 
+- c. Menghindari stimulasi sebelum tidur, seperti kafein atau penggunaan perangkat elektronik. McCleery, J., et al. (2016)
 
-###### **2. Gangguan Memori** 
+###### J. Implementasi Keperawatan pada Pasien dengan Gangguan Kognitif
 
-**Definisi:** Ketidakmampuan untuk mengingat informasi atau kejadian yang relevan. 
+Implementasi keperawatan adalah langkah konkret untuk melaksanakan rencana keperawatan yang telah dirancang berdasarkan diagnosa. Pada pasien dengan gangguan kognitif, fokus implementasi adalah menjaga keamanan, meningkatkan fungsi kognitif, mendukung adaptasi sosial, dan mengurangi kecemasan atau stres. Berikut adalah rincian implementasi untuk pasien dengan gangguan kognitif berdasarkan diagnosa yang umum.
 
-###### **Data Pendukung:** 
+**1. Risiko Cedera**
 
-a. Pasien sering lupa nama, tanggal, atau lokasi barang. 
+**Tujuan Implementasi:** Mencegah cedera dan memastikan keamanan pasien.
 
-- b. Tidak mampu mengingat instruksi atau janji. 
+###### Tindakan:
 
-301 
+- a. Mengidentifikasi faktor risiko cedera di lingkungan pasien, seperti karpet licin atau benda
 
-**3. Gangguan Proses Pikir Definisi:** Gangguan dalam kemampuan berpikir logis, konsentrasi, dan pengambilan keputusan. 
+tajam.
 
-302 
+- b. Memberikan alat bantu, seperti walker atau tongkat, untuk membantu mobilitas.
 
-###### **Data Pendukung:** 
+- c. Menyediakan lingkungan yang aman, seperti penerangan yang cukup dan pengaturan furnitur yang stabil.
 
-- a. Kesulitan menyelesaikan masalah sederhana. 
+- d. Memantau pasien secara berkala, terutama jika menunjukkan disorientasi.
 
-- b. Gangguan konsentrasi dan mudah teralihkan. 
+Abrahamson, K., et al. (2012).
 
-###### **4. Gangguan Interaksi Sosial** 
+###### 2. Gangguan Memori
 
-**Definisi:** Penurunan kemampuan untuk berkomunikasi atau menjalin hubungan interpersonal. 
+**Tujuan Implementasi:** Membantu pasien meningkatkan fungsi memori dengan strategi adaptif.
 
-###### **Data Pendukung:** 
+###### Tindakan:
 
-- a. Isolasi sosial atau ketidakmampuan berpartisipasi dalam aktivitas sosial. 
+   - a. Menggunakan alat bantu memori seperti kalender, catatan, atau alarm pengingat.
 
-- b. Kesulitan memahami percakapan atau ekspresi emosi orang lain. 
+   - b. Memberikan rutinitas harian yang terstruktur untuk memudahkan orientasi.
 
-###### **5. Risiko Kekurangan Nutrisi** 
+   - c. Melatih pasien mengulang informasi penting, seperti nama keluarga atau nomor telepon darurat.
 
-**Definisi:** Risiko asupan nutrisi yang tidak adekuat untuk memenuhi kebutuhan metabolik tubuh. 
+   - d. Melibatkan keluarga dalam proses pelatihan memori.
 
-###### **Faktor Risiko:** 
+**3. Gangguan Proses Pikir**
 
-- a. Lupa makan atau tidak mengenali makanan. 
+**Tujuan Implementasi:** Membantu pasien meningkatkan kemampuan berpikir logis dan pengambilan keputusan.
 
-- b. Penurunan nafsu makan akibat depresi atau disfungsi neurologis. 
+###### Tindakan:
 
-###### **6. Ansietas** 
+- a. Memberikan instruksi secara sederhana dan jelas, langkah demi langkah.
 
-**Definisi:** Perasaan tidak nyaman atau khawatir yang berlebihan terkait dengan ketidakpastian atau kehilangan kontrol. 
+- b. Melibatkan pasien dalam aktivitas yang merangsang kognisi, seperti permainan sederhana atau teka-teki.
 
-###### **Data Pendukung:** 
+- c. Menggunakan alat visual seperti gambar untuk membantu pemahaman.
 
-- a. Pasien tampak gelisah, mudah marah, atau sering menangis. 
+- d. Memberikan waktu tambahan kepada pasien untuk menyelesaikan tugas.
 
-- b. Kesulitan tidur akibat kecemasan. 
+###### 4. Gangguan Interaksi Sosial
 
-###### **7. Gangguan Pola Tidur** 
+**Tujuan Implementasi:** Meningkatkan kemampuan pasien untuk berinteraksi sosial.
 
-**Definisi:** Penurunan kualitas atau durasi tidur yang memengaruhi aktivitas harian. 
+###### Tindakan:
 
-###### **Data Pendukung:** 
+- a. Mendorong pasien untuk berpartisipasi dalam aktivitas kelompok kecil.
 
-- a. Sulit tidur atau sering terbangun di malam hari. 
+   - b. Membantu pasien berkomunikasi dengan menggunakan kalimat sederhana dan mendukung.
 
-303 
+   - c. Mengajarkan teknik komunikasi dasar kepada pasien dan keluarga.
 
-- b. Tidur siang yang berlebihan. McCleery, J., et al. (2016) 
+   - d. Menciptakan suasana yang nyaman untuk mendorong komunikasi.
 
-304 
+**5. Risiko Kekurangan Nutrisi**
 
-- **I. Rencana Keperawatan pada Pasien dengan Gangguan Kognitif** Perencanaan keperawatan bertujuan untuk 
+**Tujuan Implementasi:** Memastikan pasien menerima nutrisi yang cukup dan seimbang.
 
-- merancang strategi intervensi yang spesifik, terukur, dapat dicapai, relevan, dan berbatas waktu (SMART) untuk mengatasi diagnosa keperawatan yang telah 
+###### Tindakan:
 
-- diidentifikasi. Perencanaan pada pasien dengan gangguan kognitif melibatkan pengelolaan gejala, peningkatan kualitas hidup, dan pencegahan komplikasi. Berikut 
+- a. Memberikan makanan dalam porsi kecil dan sering, sesuai dengan preferensi pasien.
 
-- adalah perencanaan keperawatan berdasarkan diagnosa utama yang sering muncul pada pasien dengan gangguan 
+- b. Menyediakan lingkungan makan yang bebas dari distraksi.
 
-kognitif. 
+- c. Memantau asupan nutrisi harian dan memberikan suplemen jika diperlukan.
 
-**1. Risiko Cedera** 
+- d. Melibatkan keluarga untuk memberikan makanan yang sesuai dengan kebutuhan pasien.
 
-**Tujuan:** Pasien akan tetap aman dari cedera selama masa perawatan. 
+###### 6. Ansietas
 
-**Intervensi:** 
+**Tujuan Implementasi:** Mengurangi tingkat kecemasan pasien.
 
-- a. Mengidentifikasi dan menghilangkan bahaya di lingkungan, seperti kabel longgar, karpet licin, atau sudut tajam. 
+###### Tindakan:
 
-- b. Memberikan alat bantu, seperti pegangan tangan di kamar mandi atau walker. 
+   - a. Memberikan lingkungan yang tenang dan mendukung.
 
-- c. Memastikan supervisi saat pasien beraktivitas. 
+   - b. Mengajarkan teknik relaksasi, seperti pernapasan dalam atau meditasi ringan.
 
-###### **2. Gangguan Memori** 
+   - c. Mendengarkan pasien dengan empati dan memberikan dukungan emosional.
 
-**Tujuan:** Pasien akan menunjukkan peningkatan kemampuan mengingat informasi penting dengan bantuan alat bantu memori. 
+   - d. Memberikan informasi yang jelas untuk mengurangi ketidakpastian pasien.
 
-###### **Intervensi:** 
+**7. Gangguan Pola Tidur**
 
-- a. Menggunakan pengingat visual seperti kalender, catatan, atau foto keluarga. 
+**Tujuan Implementasi:** Membantu pasien mencapai pola tidur yang sehat dan berkualitas.
 
-- b. Mendorong pengulangan informasi untuk meningkatkan daya ingat. 
+###### Tindakan:
 
-- c. Memberikan jadwal harian yang terstruktur. 
+   - a. Membantu menciptakan lingkungan tidur yang nyaman, seperti mengurangi suara bising dan pencahayaan yang terlalu terang.
 
-305 
+   - b. Mendorong pasien untuk mengikuti rutinitas tidur yang konsisten.
 
-**Evaluasi:** Pasien dapat mengingat informasi penting dengan bantuan alat bantu. 
+   - c. Menghindari pemberian kafein atau aktivitas yang merangsang sebelum tidur.
 
-306 
+   - d. Memastikan pasien merasa aman saat tidur untuk mengurangi kegelisahan. McCleery, J., et al. (2016).
 
-###### **3. Gangguan Proses Pikir** 
+- **K. Evaluasi Keperawatan pada Pasien dengan Gangguan Kognitif** Evaluasi keperawatan adalah proses untuk menilai keberhasilan intervensi yang telah dilakukan terhadap pasien. Tujuan evaluasi adalah memastikan
 
-**Tujuan:** Pasien akan menunjukkan peningkatan kemampuan berpikir logis dan mengambil keputusan dengan dukungan. 
+- apakah tujuan keperawatan telah tercapai atau jika
 
-###### **Intervensi:** 
+- diperlukan penyesuaian rencana keperawatan. Pada pasien dengan gangguan kognitif, evaluasi dilakukan
 
-- a. Memberikan instruksi sederhana dan jelas untuk setiap tugas. 
+- secara berkala untuk menilai perubahan kondisi pasien, efektivitas intervensi, dan dampaknya terhadap kualitas
 
-- b. Menggunakan pendekatan langkah demi langkah dalam aktivitas harian. 
+- hidup pasien.
 
-- c. Mendorong pasien untuk terlibat dalam aktivitas yang merangsang kognisi, seperti teka-teki sederhana atau permainan memori. 
+###### Prinsip Evaluasi Keperawatan
 
-###### **4. Gangguan Interaksi Sosial** 
+1. Berorientasi pada Tujuan : Evaluasi berdasarkan tujuan spesifik yang telah dirumuskan dalam rencana keperawatan.
 
-**Tujuan:** Pasien akan berpartisipasi dalam setidaknya satu aktivitas sosial dalam seminggu. 
+2. Berdasarkan Bukti: Data evaluasi diperoleh dari observasi langsung, laporan pasien, keluarga, atau catatan klinis.
 
-###### **Intervensi:** 
+3. Berulang: Evaluasi dilakukan secara terus-menerus untuk menilai perkembangan pasien.
 
-- a. Mengajak pasien untuk berinteraksi dalam kelompok kecil atau kegiatan sosial yang terorganisasi. 
+4. Fleksibel: Jika hasil evaluasi menunjukkan tujuan belum tercapai, rencana keperawatan dapat dimodifikasi. Abrahamson, K., et al. (2012).
 
-- b. Mendorong keluarga untuk meningkatkan waktu bersama pasien. 
+###### Evaluasi Berdasarkan Diagnosa Keperawatan
 
-- c. Melatih komunikasi yang sederhana dan mendukung. 
+###### 1. Risiko Cedera
 
-###### **5. Risiko Kekurangan Nutrisi** 
+###### Kriteria
 
-**Tujuan:** Pasien akan mencapai kebutuhan nutrisi harian yang adekuat. 
+###### Evaluasi:
 
-###### **Intervensi:** 
+- a. Pasien tidak mengalami cedera fisik selama perawatan.
 
-- a. Memberikan makanan dalam porsi kecil namun sering, yang disukai pasien. 
+- b. Lingkungan pasien tetap aman dan bebas dari risiko bahaya.
 
-- b. Mengatur lingkungan makan yang tenang dan nyaman. 
+###### Contoh Evaluasi:
 
-- c. Mengawasi asupan nutrisi harian pasien. 
+Pasien berjalan dengan aman menggunakan walker tanpa kehilangan keseimbangan.
 
-###### **6. Ansietas** 
+###### 2. Gangguan
 
-307 
+###### Memori Kriteria
 
-**Tujuan:** Pasien akan melaporkan tingkat ansietas yang berkurang dalam 3 hari perawatan. 
+###### Evaluasi:
 
-308 
+- a. Pasien mampu mengingat informasi penting dengan bantuan alat bantu memori.
 
-###### **Intervensi:** 
+- b. Pasien menunjukkan orientasi yang lebih baik terhadap waktu, tempat, atau orang.
 
-- a. Memberikan lingkungan yang tenang dan mendukung. 
+###### Contoh Evaluasi:
 
-- b. Mengajarkan teknik relaksasi, seperti pernapasan dalam atau meditasi. 
+Pasien dapat menyebutkan nama anggota keluarga terdekat dengan bantuan foto.
 
-- c. Mendengarkan keluhan pasien dengan empati dan tanpa menghakimi. 
+###### 3. Gangguan Proses
 
-###### **7. Gangguan Pola Tidur** 
+###### Pikir Kriteria
 
-**Tujuan:** Pasien akan menunjukkan pola tidur yang membaik dalam 7 hari. 
+###### Evaluasi:
 
-###### **Intervensi:** 
+- a. Pasien mampu menyelesaikan tugas sederhana dengan bantuan minimal.
 
-- a. Menciptakan lingkungan tidur yang nyaman dan bebas dari gangguan. 
+- b. Pasien menunjukkan kemampuan berpikir logis yang meningkat.
 
-- b. Mengatur jadwal tidur yang konsisten. 
+###### Contoh Evaluasi:
 
-- c. Menghindari stimulasi sebelum tidur, seperti kafein atau penggunaan perangkat elektronik. McCleery, J., et al. (2016) 
+Pasien dapat mengikuti instruksi sederhana untuk menyelesaikan aktivitas sehari-hari
 
-###### **J. Implementasi Keperawatan pada Pasien dengan Gangguan Kognitif** 
+**4. Gangguan Interaksi**
 
-Implementasi keperawatan adalah langkah konkret untuk melaksanakan rencana keperawatan yang telah dirancang berdasarkan diagnosa. Pada pasien dengan gangguan kognitif, fokus implementasi adalah menjaga keamanan, meningkatkan fungsi kognitif, mendukung adaptasi sosial, dan mengurangi kecemasan atau stres. Berikut adalah rincian implementasi untuk pasien dengan gangguan kognitif berdasarkan diagnosa yang umum. 
+###### Sosial Kriteria Evaluasi:
 
-**1. Risiko Cedera** 
+- a. Pasien menunjukkan peningkatan keterlibatan dalam aktivitas sosial.
 
-**Tujuan Implementasi:** Mencegah cedera dan memastikan keamanan pasien. 
+- b. Pasien dapat berkomunikasi dengan orang lain menggunakan kalimat sederhana.
 
-###### **Tindakan:** 
+###### Contoh Evaluasi:
 
-- a. Mengidentifikasi faktor risiko cedera di lingkungan pasien, seperti karpet licin atau benda 
+Pasien menghadiri kegiatan kelompok kecil di panti wreda dengan sukarela.
 
-309 
+###### 5. Risiko Kekurangan
 
-tajam. 
+###### Nutrisi Kriteria
 
-- b. Memberikan alat bantu, seperti walker atau tongkat, untuk membantu mobilitas. 
+###### Evaluasi:
 
-310 
+- a. Pasien mengonsumsi makanan yang cukup untuk memenuhi kebutuhan nutrisi harian.
 
-- c. Menyediakan lingkungan yang aman, seperti penerangan yang cukup dan pengaturan furnitur yang stabil. 
+- b. Berat badan pasien stabil atau menunjukkan peningkatan.
 
-- d. Memantau pasien secara berkala, terutama jika menunjukkan disorientasi. 
+###### Contoh Evaluasi:
 
-Abrahamson, K., et al. (2012). 
+Pasien mengkonsumsi tiga porsi makanan utama dan dua camilan bergizi dalam sehari.
 
-###### **2. Gangguan Memori** 
+###### 6. Ansietas
 
-**Tujuan Implementasi:** Membantu pasien meningkatkan fungsi memori dengan strategi adaptif. 
+###### Kriteria Evaluasi:
 
-###### **Tindakan:** 
+- a. Pasien melaporkan tingkat kecemasan yang berkurang.
 
-   - a. Menggunakan alat bantu memori seperti kalender, catatan, atau alarm pengingat. 
+- b. Pasien tampak lebih tenang dan mampu tidur dengan nyenyak.
 
-   - b. Memberikan rutinitas harian yang terstruktur untuk memudahkan orientasi. 
+###### Contoh Evaluasi:
 
-   - c. Melatih pasien mengulang informasi penting, seperti nama keluarga atau nomor telepon darurat. 
+Pasien melaporkan rasa khawatir berkurang setelah latihan pernapasan dalam.
 
-   - d. Melibatkan keluarga dalam proses pelatihan memori. 
+###### 7. Gangguan Pola
 
-**3. Gangguan Proses Pikir** 
+###### Tidur Kriteria
 
-**Tujuan Implementasi:** Membantu pasien meningkatkan kemampuan berpikir logis dan pengambilan keputusan. 
+###### Evaluasi:
 
-###### **Tindakan:** 
+- a. Pasien dapat tidur selama 6–8 jam setiap malam tanpa gangguan.
 
-- a. Memberikan instruksi secara sederhana dan jelas, langkah demi langkah. 
+- b. Pasien menunjukkan penurunan tidur siang yang berlebihan.
 
-- b. Melibatkan pasien dalam aktivitas yang merangsang kognisi, seperti permainan sederhana atau teka-teki. 
+###### Contoh Evaluasi:
 
-- c. Menggunakan alat visual seperti gambar untuk membantu pemahaman. 
+Pasien tidur dengan nyenyak setiap malam selama 5 hari berturut-turut. McCleery, J., et al. (2016).
 
-- d. Memberikan waktu tambahan kepada pasien untuk menyelesaikan tugas. 
+###### DAFTAR PUSTAKA
 
-###### **4. Gangguan Interaksi Sosial** 
+- Abrahamson, K., et al. (2012). _Safety culture in nursing homes: Relationships with safety climate and safety outcomes_ . Journal of Aging Studies, 26(2), 181-186
 
-311 
+- **American Psychiatric Association. (2013).** _Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)._ Arlington, VA: American Psychiatric Publishing.
 
-**Tujuan Implementasi:** Meningkatkan kemampuan pasien untuk berinteraksi sosial. 
+- Alzheimer’s Association. (2022). _Alzheimer’s Disease Facts and Figures._
 
-###### **Tindakan:** 
+- Ballard, C., et al. (2011). _Alzheimer’s disease. The Lancet,_ 377(9770), 1019-1031.
 
-- a. Mendorong pasien untuk berpartisipasi dalam aktivitas kelompok kecil. 
+- Cacioppo, J. T., & Hawkley, L. C. (2009). _Perceived social isolation and cognition. Trends in Cognitive Sciences,_ 13(10), 447-454
 
-312 
+- Ellis, R. J., & Calero, P. (2009). _HIV-associated neurocognitive disorders: What can we learn from magnetic resonance spectroscopy_ ? Journal of Neuroimmune Pharmacology, 4(1), 30-39.
 
-   - b. Membantu pasien berkomunikasi dengan menggunakan kalimat sederhana dan mendukung. 
+- Ferri, C. P., et al. (2005). _Global prevalence of dementia: A Delphi consensus study._ The Lancet, 366(9503), 21122117.
 
-   - c. Mengajarkan teknik komunikasi dasar kepada pasien dan keluarga. 
+- Grandjean, P., & Landrigan, P. J. (2014). _Neurobehavioral effects of developmental toxicity._ The Lancet Neurology, 13(3), 330-338.
 
-   - d. Menciptakan suasana yang nyaman untuk mendorong komunikasi. 
+- Gorelick, P. B., et al. (2011). _Vascular contributions to cognitive impairment and dementia._ Stroke, 42(9), 2672-2713.
 
-**5. Risiko Kekurangan Nutrisi** 
+- Jack, C. R., Jr., et al. (2010). _Aging, Alzheimer’s disease, and brain structure._ Nature Neuroscience, 13(7), 818-825.
 
-**Tujuan Implementasi:** Memastikan pasien menerima nutrisi yang cukup dan seimbang. 
+- Lipton, A. M., & Marshall, C. D. (2013). _The Alzheimer’s disease caregiver._ American Journal of Alzheimer’s Disease & Other Dementias, 28(6), 515-519
 
-###### **Tindakan:** 
+- McKhann, G. M., et al. (2011). _The diagnosis of dementia due to Alzheimer’s disease:_ Recommendations from the NIA-AA workgroups. Alzheimer's & Dementia, 7(3), 263-269
 
-- a. Memberikan makanan dalam porsi kecil dan sering, sesuai dengan preferensi pasien. 
+McCleery, J., et al. (2016). _Cognitive stimulation therapy for dementia._
 
-- b. Menyediakan lingkungan makan yang bebas dari distraksi. 
+- Cochrane Database of Systematic Reviews, (2), CD005562.
 
-- c. Memantau asupan nutrisi harian dan memberikan suplemen jika diperlukan. 
+- **Sachdev, P. S., Blacker, D., Blazer, D. G., et al. (2014).** _Classifying neurocognitive disorders: The DSM-5 approach._ Nature Reviews Neurology, 10(11), 634–642. Scheltens, P., et al. (2016). _Alzheimer’s disease_ . _The Lancet_ , 388(10043), 505-517.
 
-- d. Melibatkan keluarga untuk memberikan makanan yang sesuai dengan kebutuhan pasien. 
+**World Health Organization. (2021),** _Panduan dan laporan WHO mengenai epidemiologi, pencegahan, dan perawatan untuk gangguan kognitif._
 
-###### **6. Ansietas** 
+## BAB
 
-**Tujuan Implementasi:** Mengurangi tingkat kecemasan pasien. 
+# ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN BIPOLAR 1
 
-###### **Tindakan:** 
+# 1
 
-   - a. Memberikan lingkungan yang tenang dan mendukung. 
+###### Ns. Endah Sarwendah, S.Kep., M.Kep
 
-   - b. Mengajarkan teknik relaksasi, seperti pernapasan dalam atau meditasi ringan. 
+###### A. Pendahuluan
 
-   - c. Mendengarkan pasien dengan empati dan memberikan dukungan emosional. 
+Fluktuasi suasana hati bisa terjadi dalam kehidupan normal sehari hari sebagai akibat dari peristiwa yang membuat stress atau yang menyenangkan. Namun, perubahan suasana hati yang parah dan terus menerus dapat mengakibatkan tekanan psikologis dan gangguan perilaku yang mungkin merupakan gejala dari _mood disorder_ (Carvalho, Firth, & Vieta, 2020) _._
 
-   - d. Memberikan informasi yang jelas untuk mengurangi ketidakpastian pasien. 
+_Mood Disorder_ atau gangguan suasana perasaan dengan kode F3 pada PPDGJ III (Pedoman Penggolongan Diagnosis Gangguan Jiwa III), merupakan penyakit jiwa yang umum terjadi di masyarakat. Gangguan suasana perasaan dapat diklasifikasikan berdasarkan spektrum yang ditentukan oleh tingkat keparahan dan peningkatan suasana hati. Berdasarkan pengkategorian PPDGJ III,
 
-**7. Gangguan Pola Tidur** 
+terdapat beberapa penyakit jiwa yang masuk pada kategori gangguan suasana perasaan, yakni : Gangguan Bipolar, Episode Manik, Episode Depressif, Depresif Berulang dan Gangguan Suasana Perasaan.
 
-**Tujuan Implementasi:** Membantu pasien mencapai pola tidur yang sehat dan berkualitas. 
+Gangguan Bipolar dimanifestasikan oleh siklus _mania_ dan depresi. _Mania_ adalah perubahan suasana hati yang diekspresikan dengan perasaan gembira, harga diri yang meningkat, hiperaktif, agitasi, mudah tersinggung, penilaian yang buruk serta percepatan berpikir dan berbicara. Tingkat yang lebih ringan dari gambaran gejala klinis ini disebut dengan
 
-313 
+_hypomania_ . Sementara episode depresi ditandai dengan adanya penurunan energi, kesedihan, penarikan diri dari pergaulan, _hypersomnia,_ dan harga diri rendah (Vieta et al., 2018).
 
-###### **Tindakan:** 
+Meskipun penamaan Bipolar mengacu pada dua kondisi alam perasaan, _mania_ dan depresi. Namun, dalam penegakkan diagnosis tidak memerlukan adanya episode depresi (Evans & Nizette, 2016). Hal ini dikarenakan terdapat individu yang mengalami gangguan bipolar namun tidak pernah mengalami episode depresi. Secara umum, gangguan ini ditandai dengan perputaran alam perasaan antara depresi dan suasana hati normal serta _mania_ . Hal ini dapat terjadi dalam jangka waktu beberapa hari, minggu bahkan bulan (American Psychiatric Association, 2013).
 
-   - a. Membantu menciptakan lingkungan tidur yang nyaman, seperti mengurangi suara bising dan pencahayaan yang terlalu terang. 
+###### B. Tipe Gangguan Bipolar
 
-   - b. Mendorong pasien untuk mengikuti rutinitas tidur yang konsisten. 
+Berdasarkan _Diagnostic and Statistical Manual Mental Disorders Fifth Edition_ (DSM–5), terdapat tiga tipe dari Gangguan Bipolar, yakni :
 
-   - c. Menghindari pemberian kafein atau aktivitas yang merangsang sebelum tidur. 
+**1. Gangguan Bipolar Tipe I**
 
-   - d. Memastikan pasien merasa aman saat tidur untuk mengurangi kegelisahan. McCleery, J., et al. (2016). 
+Diagnosis Gangguan Bipolar I diberikan pada individu yang mengalami atau memiliki riwayat satu atau lebih episode _mania_ . Penderita juga mungkin pernah mengalami episode depresi. Ciri ciri psikotik atau katatonik dan tingkat keparahan gejala juga dapat dialami penderita Gangguan Bipolar I (Townsend & Morgan, 2018).
 
-- **K. Evaluasi Keperawatan pada Pasien dengan Gangguan Kognitif** Evaluasi keperawatan adalah proses untuk menilai keberhasilan intervensi yang telah dilakukan terhadap pasien. Tujuan evaluasi adalah memastikan 
+Adapun tanda dan gejala dari kondisi _mania_ adalah sebagai berikut :
 
-- apakah tujuan keperawatan telah tercapai atau jika 
+- a. Peningkatan suasana hati, mudah tersinggung, peningkatan aktivitas atau energi yang diarahkan pada tujuan secara tidak normal dan terus menerus (baik aktivitas sosial ataupun aktivitas seksual),
 
-- diperlukan penyesuaian rencana keperawatan. Pada pasien dengan gangguan kognitif, evaluasi dilakukan 
+berlangsung setidaknya 1 minggu dan muncul hampir sepanjang hari.
 
-- secara berkala untuk menilai perubahan kondisi pasien, efektivitas intervensi, dan dampaknya terhadap kualitas 
+- b. Harga diri yang meningkat, kebutuhan tidur yang menurun, lebih banyak bicara dari biasanya, pikiran yang melayang layang, mudah teralihkan, agitasi motorik (aktivitas yang tidak memiliki tujuan), keterlibatan
 
-- hidup pasien. 
+berlebihan dalam aktivitas yang berpotensi tinggi menimbulkan konsekuensi yang membahayakan (impulsive dalam belanja, perilaku seksual yang tidak sehat, atau investasi bisnis yang tidak masuk akal)
 
-###### **Prinsip Evaluasi Keperawatan** 
+- c. Gangguan suasana hati yang cukup parah hingga menyebabkan gangguan yang nyata dalam fungsi sosial atau pekerjaan, memerlukan rawat inap untuk mencegah bahaya bagi diri sendiri atau orang lain, dan terdapat ciri ciri psikotik.
 
-1. Berorientasi pada Tujuan **:** Evaluasi berdasarkan tujuan spesifik yang telah dirumuskan dalam rencana keperawatan. 
+Sementara, untuk tanda dan gejala pada episode depresi yang dialami pasien dengan Gangguan Bipolar I mengacu pada tanda dan gejala Gangguan Depresi Mayor:
 
-2. Berdasarkan Bukti: Data evaluasi diperoleh dari observasi langsung, laporan pasien, keluarga, atau catatan klinis. 
+- a. Suasana hati yang tertekan hampir sepanjang hari (merasa sedih, merasa hampa, dan merasa putus asa)
 
-3. Berulang: Evaluasi dilakukan secara terus-menerus untuk menilai perkembangan pasien. 
+- b. Minat atau kesenangan yang menurun dalam semua ataupun hampir semua aktivitas yang disukai.
 
-4. Fleksibel: Jika hasil evaluasi menunjukkan tujuan belum tercapai, rencana keperawatan dapat dimodifikasi. Abrahamson, K., et al. (2012). 
+- c. Penurunan atau peningkatan berat badan yang signifikan.
 
-314 
+- d. _Insomnia_ atau _hypersomnia_
 
-###### **Evaluasi Berdasarkan Diagnosa Keperawatan** 
+- e. Perilaku gelisah atau perilaku melambat.
 
-###### **1. Risiko Cedera** 
+- f. Kelelahan atau kehilangan energi setiap hari.
 
-###### **Kriteria** 
+- g. Perasaan tidak berharga atau rasa bersalah yang berlebihan atau perasaan tidak pantas.
 
-###### **Evaluasi:** 
+- h. Penurunan kemampuan berkonsentrasi atau berpikir, seringkali muncul keragu-raguan hampir setiap hari.
 
-- a. Pasien tidak mengalami cedera fisik selama perawatan. 
+- i. Pikiran tentang kematian yang berulang, ide bunuh diri yang berulang, atau adanya upaya bunuh diri.
 
-- b. Lingkungan pasien tetap aman dan bebas dari risiko bahaya. 
+- j. Tanda dan gejala ini menyebabkan tekanan atau gangguan signifikan secara klinis dalam bidang sosial, pekerjaan atau fungsi penting lainnya.
 
-###### **Contoh Evaluasi:** 
+Pada kasus Gangguan Bipolar tipe I, penderita bisa saja tidak mengalami episode depresi, namun untuk mendiagnosis Gangguan Bipolar tipe I kriteria _mania_ harus terpenuhi ( _American Psychiatric Association_ , 2013).
 
-Pasien berjalan dengan aman menggunakan walker tanpa kehilangan keseimbangan. 
+###### 2. Gangguan Bipolar Tipe II
 
-###### **2. Gangguan** 
+Gangguan Bipolar tipe II ditandai dengan serangan depresi mayor yang berulang dan dengan kejadian episode _hypomania_ (Townsend & Morgan, 2018). Gangguan bipolar II ditandai dengan perjalanan klinis episode mood berulang yang terdiri dari satu atau lebih episode depresi mayor dan setidaknya satu episode _hipomania_ . Episode depresi mayor harus berlangsung minimal 2 minggu, dan episode _hypomania_ harus berlangsung minimal 4 hari, untuk memenuhi kriteria diagnostik. Selama episode mood, sejumlah gejala yang diperlukan harus muncul hampir sepanjang hari, hampir setiap hari, dan menunjukkan perubahan nyata dari perilaku dan fungsi biasanya (American Psychiatric Association, 2013).
 
-###### **Memori Kriteria** 
+Diagnostic _and Statistical Manual of Mental Disorders_ (2013) menggemukan tanda dan gejala dari _hypomania,_ diantaranya:
 
-###### **Evaluasi:** 
+- a. Peningkatan suasana hati yang abnormal, mudah tersinggung, dan peningkatan aktivitas atau energi secara terus menerus, ekspansif, yang berlangsung setidaknya 4 hari berturut-turut dan terjadi hampir sepanjang hari, hampir setiap hari.
 
-- a. Pasien mampu mengingat informasi penting dengan bantuan alat bantu memori. 
+- b. Harga diri yang tinggi dan berbangga diri, penurunan kebutuhan tidur, lebih banyak berbicara, ide yang melompat lompat, pikiran yang berpacu, mudah terdistraksi
 
-- b. Pasien menunjukkan orientasi yang lebih baik terhadap waktu, tempat, atau orang. 
+- c. Peningkatan aktivitas yang diarahkan pada tujuan (baik secara sosial, di tempat kerja atau sekolah, atau secara seksual) atau agitasi psikomotor
 
-###### **Contoh Evaluasi:** 
+- d. Keterlibatan berlebihan dalam aktivitas yang berpotensi menimbulkan konsekuensi yang menyakitkan (misalnya, terlibat dalam pembelian yang tidak terkendali, perselingkuhan seksual, atau
 
-Pasien dapat menyebutkan nama anggota keluarga terdekat dengan bantuan foto. 
+investasi bisnis yang ceroboh).
 
-###### **3. Gangguan Proses** 
+- e. Episode ini tidak cukup parah sehingga tidak dapat menyebabkan gangguan nyata dalam fungsi sosial atau pekerjaan atau memerlukan rawat inap. Jika terdapat ciri-ciri psikotik, episode tersebut menurut definisinya adalah _mania_ .
 
-###### **Pikir Kriteria** 
+###### 3._Cyclotimia_
 
-###### **Evaluasi:** 
+Ciri penting dari gangguan _Cyclotimia_ adalah gangguan mood kronis dan berfluktuasi yang melibatkan banyak periode gejala _hipomania_ dan periode gejala depresi yang berbeda satu sama lain. Individu dengan gangguan Cyclotimia cenderung mengalami episode _hipomania_ dengan mudah tersinggung. Pada anak-anak, gangguan _Cyclotimia_ ditandai dengan sifat mudah marah dan gangguan tidur (Halter, 2014).
 
-- a. Pasien mampu menyelesaikan tugas sederhana dengan bantuan minimal. 
+Jika seseorang dengan gangguan siklotimik kemudian (yaitu, setelah 2 tahun pertama pada orang dewasa atau 1 tahun pada anak-anak atau remaja) mengalami episode depresi mayor, manik, atau hipomanik, diagnosisnya berubah menjadi gangguan depresi mayor, gangguan bipolar I, atau gangguan lainnya dan diagnosis gangguan _Cyclotimia_ dibatalkan ( _American Psychiatric Association_ , 2013)
 
-- b. Pasien menunjukkan kemampuan berpikir logis yang meningkat. 
+###### C. Epidemiologi Bipolar
 
-###### **Contoh Evaluasi:** 
+Pada tahun 2019, berdasarkan data _World Health Organization,_ 1 dari 150 orang dewasa (40 juta orang, atau 0,53% dari populasi global) di dunia menderita gangguan Bipolar. Kondisi ini terutama terjadi pada kelompok usia kerja dan juga pada kelompok usia muda ( _World Health Organization_ , 2024). Meskipun prevalensi gangguan bipolar antara pria dan wanita kurang lebih sama, namun Gangguan Bipolar lebih sering terjadi pada wanita
 
-Pasien dapat mengikuti instruksi sederhana untuk menyelesaikan aktivitas sehari-hari 
+dibandingkan pria dengan rasio 3:2 (Townsend & Morgan, 2018). Usia rata-rata timbulnya gangguan bipolar adalah awal 20-an, dan setelah episode _mania_ pertama, gangguan ini cenderung berulang _(World Health Organization_ , 2024).
 
-**4. Gangguan Interaksi** 
+###### D. Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar
 
-###### **Sosial Kriteria Evaluasi:** 
+Gangguan bipolar ditandai dengan perubahan suasana hati dari depresi berat hingga euforia ekstrem ( _mania_ ). Gangguan Bipolar juga menjadi penyebab kecacatan nomor enam pada kelompok usia paruh baya, dan hilangnya pendapatan serta produktivitas yang disebabkan oleh gangguan mood (Townsend & Morgan, 2017). Oleh karenanya, asuhan keperawatan yang diberikan harus _holistic_ dan komprehensif untuk menangani kondisi Gangguan Bipolar yang kompleks.
 
-315 
+###### 1. Pengkajian
 
-- a. Pasien menunjukkan peningkatan keterlibatan dalam aktivitas sosial. 
+- a. Faktor Predisposisi
 
-- b. Pasien dapat berkomunikasi dengan orang lain menggunakan kalimat sederhana. 
+   - 1) Teori Biologis
 
-316 
+Penelitian menunjukkan bahwa gangguan bipolar sangat mencerminkan kerentanan genetik yang mendasarinya. Penelitian keluarga menunjukkan bahwa, jika salah satu dari orang tua menderita gangguan bipolar, risiko seorang anak terkena gangguan tersebut adalah sekitar 28 persen (Dubovsky, Davies, & Dubovsky, 2003). Jika kedua orang tuanya mengidap kelainan tersebut, risikonya 2 hingga 3 kali lebih besar (Townsend & Morgan, 2017). Hal ini juga terbukti terjadi dalam penelitian terhadap anak-anak yang lahir dari orang tua penderita gangguan bipolar yang diadopsi saat lahir dan dibesarkan oleh orang tua angkat tanpa bukti adanya gangguan tersebut. Hasil ini secara kuat menunjukkan bahwa gen memainkan peran yang terpisah dari peran lingkungan.
 
-###### **Contoh Evaluasi:** 
+Selain dari faktor genetik, adanya lesi sisi kanan pada sistem limbik, daerah temporobasal, ganglia basal, dan thalamus telah terbukti
 
-Pasien menghadiri kegiatan kelompok kecil di panti wreda dengan sukarela. 
+menyebabkan _mania_ sekunder (Sadock, 2015).
 
-###### **5. Risiko Kekurangan** 
+- 2) Teori Psikososial
 
-###### **Nutrisi Kriteria** 
+Kredibilitas teori psikososial telah menurun dalam beberapa tahun terakhir. Kondisi seperti skizofrenia dan gangguan bipolar dipandang sebagai
 
-###### **Evaluasi:** 
+penyakit otak dengan etiologi biologis (Soreff & McInnes, 2012). Namun, etiologi penyakit ini masih belum jelas, dan ada kemungkinan bahwa faktor biologis dan psikososial (seperti pemicu stres lingkungan) mungkin berpengaruh (Townsend & Morgan, 2017).
 
-- a. Pasien mengonsumsi makanan yang cukup untuk memenuhi kebutuhan nutrisi harian. 
+Pada teori Psikososial, konsep diri pasien merupakan masalah yang mendasari (Stuart, 2014). Apakah konsep diri muncul dengan respon kesedihan dan depresi atau menjadi reaksi yang berlebihan seperti yang ditampilkan dalam episode _mania_ dan _hypomania_ . Ancaman terhadap harga diri muncul dari kinerja peran yang buruk, rendahnya fungsi sehari-hari, dan tidak adanya identitas diri yang jelas.
 
-- b. Berat badan pasien stabil atau menunjukkan peningkatan. 
+###### b. Faktor Presipitasi
 
-###### **Contoh Evaluasi:** 
+Gangguan mood yang terjadi pada kasus Gangguan Bipolar bisa menjadi respons spesifik terhadap stres. Terdapat dua jenis stress yang utama, yakni stress akibat peristiwa besar dalam hidup, dan biasanya terlihat jelas perubahan pada diri oleh orang lain. Dan stress tipe kedua adalah stres kecil atau gangguan dalam kehidupan sehari-hari yang mungkin dirasakan seseorang tetapi mungkin tidak begitu terlihat oleh orang lain. Seperti kekecewaan kecil, frustrasi, kritik, dan pertengkaran yang terjadi setiap hari. Namun, jika terakumulasi seiring berjalannya waktu dan tidak adanya kejadian positif, hal tersebut dapat membuat seseorang rentan mengalami depresi. Adapun stress yang dapat menyebabkan gangguan suasana hati diantarana: hilangnya keterikatan, peristiwa besar dalam hidup, ketegangan peran, dan perubahan fisiologis (Stuart,
 
-Pasien mengkonsumsi tiga porsi makanan utama dan dua camilan bergizi dalam sehari. 
+2014).
 
-###### **6. Ansietas** 
+###### 2. Diagnosa Keperawatan pada Pasien dengan Gangguan Bipolar
 
-###### **Kriteria Evaluasi:** 
+Marry C. Townsend (2017) dalam bukunya _Psychiatric Mental Health Nursing : Concept of Care Evidence Based Practice_ mengemukakan terdapat beberapa diagnosa yang dapat muncul pada pasien dengan Gangguan Bipolar yakni:
 
-- a. Pasien melaporkan tingkat kecemasan yang berkurang. 
+- a. Resiko Cedera
 
-- b. Pasien tampak lebih tenang dan mampu tidur dengan nyenyak. 
+- b. Resiko Perilaku Kekerasan
 
-###### **Contoh Evaluasi:** 
+- c. Waham
 
-Pasien melaporkan rasa khawatir berkurang setelah latihan pernapasan dalam. 
+- d. Gangguan Persepsi Sensori
 
-###### **7. Gangguan Pola** 
+- e. Gangguan Interaksi Sosial
 
-###### **Tidur Kriteria** 
+- f. Gangguan Pola Tidur
 
-###### **Evaluasi:** 
+(Persatuan Perawat Nasional Indonesia, 2016)
 
-- a. Pasien dapat tidur selama 6–8 jam setiap malam tanpa gangguan. 
+Sementara menurut Stuart (2014), diagnosa keperawatan yang mungkin muncul pada pasien dengan Gangguan Bipolar adalah :
 
-- b. Pasien menunjukkan penurunan tidur siang yang berlebihan. 
+   - a. Berduka
 
-###### **Contoh Evaluasi:** 
+   - b. Ketidakberdayaan
 
-Pasien tidur dengan nyenyak setiap malam selama 5 hari berturut-turut. McCleery, J., et al. (2016). 
+   - c. Keputusasaan
 
-317 
+   - d. Resiko Bunuh diri
 
-###### **DAFTAR PUSTAKA** 
+   - e. Resiko Perilaku Kekerasan
 
-- Abrahamson, K., et al. (2012). _Safety culture in nursing homes: Relationships with safety climate and safety outcomes_ . Journal of Aging Studies, 26(2), 181-186 
+   - f. Distress Spiritual
 
-- **American Psychiatric Association. (2013).** _Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)._ Arlington, VA: American Psychiatric Publishing. 
+      - (Persatuan Perawat Nasional Indonesia, 2016)
 
-- Alzheimer’s Association. (2022). _Alzheimer’s Disease Facts and Figures._ 
+**3. Intervensi dan Luaran Keperawatan pada Pasien dengan Gangguan Bipolar**
 
-- Ballard, C., et al. (2011). _Alzheimer’s disease. The Lancet,_ 377(9770), 1019-1031. 
+   - a. **Kriteria Hasil**
 
-- Cacioppo, J. T., & Hawkley, L. C. (2009). _Perceived social isolation and cognition. Trends in Cognitive Sciences,_ 13(10), 447-454 
+Menurut Townsend & Morgan (2017) kriteria hasil yang diharapkan adalah :
 
-- Ellis, R. J., & Calero, P. (2009). _HIV-associated neurocognitive disorders: What can we learn from magnetic resonance spectroscopy_ ? Journal of Neuroimmune Pharmacology, 4(1), 30-39. 
+- 1) Tidak menunjukkan tanda dan gejala cedera fisik;
 
-- Ferri, C. P., et al. (2005). _Global prevalence of dementia: A Delphi consensus study._ The Lancet, 366(9503), 21122117. 
+- 2) Tidak merugikan diri sendiri atau orang lain;
 
-- Grandjean, P., & Landrigan, P. J. (2014). _Neurobehavioral effects of developmental toxicity._ The Lancet Neurology, 13(3), 330-338. 
+- 3) Tidak lagi menunjukkan tanda-tanda kegelisahan fisik;
 
-- Gorelick, P. B., et al. (2011). _Vascular contributions to cognitive impairment and dementia._ Stroke, 42(9), 2672-2713. 
+- 4) Makan makanan seimbang dengan makanan ringan untuk mencegah penurunan atau kenaikan berat badan dan menjaga status gizi;
 
-- Jack, C. R., Jr., et al. (2010). _Aging, Alzheimer’s disease, and brain structure._ Nature Neuroscience, 13(7), 818-825. 
+- 5) Mengungkapkan interpretasi yang akurat tentang lingkungan;
 
-318 
+- 6) Tidak menunjukkan tanda dan gejala halusinasi;
 
-- Lipton, A. M., & Marshall, C. D. (2013). _The Alzheimer’s disease caregiver._ American Journal of Alzheimer’s Disease & Other Dementias, 28(6), 515-519 
+- 7) Menerima tanggung jawab atas perilakunya sendiri;
 
-- McKhann, G. M., et al. (2011). _The diagnosis of dementia due to Alzheimer’s disease:_ Recommendations from the NIA-AA workgroups. Alzheimer's & Dementia, 7(3), 263-269 
+- 8) Tidak memanipulasi orang lain demi kepuasan kebutuhannya sendiri;
 
-319 
+- 9) Berinteraksi secara wajar dengan orang lain;
 
-McCleery, J., et al. (2016). _Cognitive stimulation therapy for dementia._ 
+- 10) Mampu tidur 6 hingga 8 jam per malam tanpa obat;
 
-- Cochrane Database of Systematic Reviews, (2), CD005562. 
+- 11) Mampu tidur setelah 30 menit setelah bersiap untuk tidur.
 
-- **Sachdev, P. S., Blacker, D., Blazer, D. G., et al. (2014).** _Classifying neurocognitive disorders: The DSM-5 approach._ Nature Reviews Neurology, 10(11), 634–642. Scheltens, P., et al. (2016). _Alzheimer’s disease_ . _The Lancet_ , 388(10043), 505-517. 
+###### b. **Tujuan**
 
-**World Health Organization. (2021),** _Panduan dan laporan WHO mengenai epidemiologi, pencegahan, dan perawatan untuk gangguan kognitif._ 
+Tujuan pada perawatan pasien dengan Gangguan Bipolar, menurut Stuart (2014) adalah sebagai berikut:
 
-320 
+   - 1) Pasien dapat mengenali perasaan yang muncul dan mengekspresikan dengan sehat.
 
-## **BAB** 
+   - 2) Harga diri pasien meningkat
 
-# **ASUHAN KEPERAWATAN PADA PASIEN DENGAN GANGGUAN BIPOLAR 1** 
+   - 3) Identitas pasien, kontrol kesadaran akan pilihan dan tanggung jawab atas perilaku meningkat
 
-# **1** 
+   - 4) Hubungan interpersonal dengan orang lain meningkat
 
-###### **Ns. Endah Sarwendah, S.Kep., M.Kep** 
+   - 5) Pasien dapat memahami emosi yang maladaptif dan memiliki koping yang adaptif terhadap stresor
 
-###### **A. Pendahuluan** 
+- c. **Intervensi dan Luaran Keperawatan pada pasien dengan Gangguan Bipolar**
 
-Fluktuasi suasana hati bisa terjadi dalam kehidupan normal sehari hari sebagai akibat dari peristiwa yang membuat stress atau yang menyenangkan. Namun, perubahan suasana hati yang parah dan terus menerus dapat mengakibatkan tekanan psikologis dan gangguan perilaku yang mungkin merupakan gejala dari _mood disorder_ (Carvalho, Firth, & Vieta, 2020) _._ 
+Intervensi dan Luaran Keperawatan pada pasien dengan Gangguan Bipolar didasarkan dari buku Standar Intervensi Keperawatan Indonesia (2018) dan Standar Luaran Keperawatan Indonesia (2019).
 
-_Mood Disorder_ atau gangguan suasana perasaan dengan kode F3 pada PPDGJ III (Pedoman Penggolongan Diagnosis Gangguan Jiwa III), merupakan penyakit jiwa yang umum terjadi di masyarakat. Gangguan suasana perasaan dapat diklasifikasikan berdasarkan spektrum yang ditentukan oleh tingkat keparahan dan peningkatan suasana hati. Berdasarkan pengkategorian PPDGJ III, 
+- 1) Resiko Cedera
 
-321 
+a) Intervensi Utama
 
-terdapat beberapa penyakit jiwa yang masuk pada kategori gangguan suasana perasaan, yakni : Gangguan Bipolar, Episode Manik, Episode Depressif, Depresif Berulang dan Gangguan Suasana Perasaan. 
+- Manajemen Keselamatan Lingkungan (I.14513), mengidentifikasi dan mengelola
 
-Gangguan Bipolar dimanifestasikan oleh siklus _mania_ dan depresi. _Mania_ adalah perubahan suasana hati yang diekspresikan dengan perasaan gembira, harga diri yang meningkat, hiperaktif, agitasi, mudah tersinggung, penilaian yang buruk serta percepatan berpikir dan berbicara. Tingkat yang lebih ringan dari gambaran gejala klinis ini disebut dengan 
+lingkungan fisik untuk meningkatkan keselamatan.
 
-322 
+- Pencegahan Cedera (I.14537), mengidentifikasi dan menurunkan resiko mengalami bahaya atau kerusakan fisik.
 
-_hypomania_ . Sementara episode depresi ditandai dengan adanya penurunan energi, kesedihan, penarikan diri dari pergaulan, _hypersomnia,_ dan harga diri rendah (Vieta et al., 2018). 
+- b) Luaran Utama
 
-Meskipun penamaan Bipolar mengacu pada dua kondisi alam perasaan, _mania_ dan depresi. Namun, dalam penegakkan diagnosis tidak memerlukan adanya episode depresi (Evans & Nizette, 2016). Hal ini dikarenakan terdapat individu yang mengalami gangguan bipolar namun tidak pernah mengalami episode depresi. Secara umum, gangguan ini ditandai dengan perputaran alam perasaan antara depresi dan suasana hati normal serta _mania_ . Hal ini dapat terjadi dalam jangka waktu beberapa hari, minggu bahkan bulan (American Psychiatric Association, 2013). 
+Tingkat Cedera (L.14136), keparahan dari cedera yang diamati atau dilaporkan.
 
-###### **B. Tipe Gangguan Bipolar** 
+- 2) Resiko Perilaku Kekerasan
 
-Berdasarkan _Diagnostic and Statistical Manual Mental Disorders Fifth Edition_ (DSM–5), terdapat tiga tipe dari Gangguan Bipolar, yakni : 
+   - a) Intervensi Utama
 
-**1. Gangguan Bipolar Tipe I** 
+      - Pencegahan Perilaku Kekerasan (I.14544), meminimalkan kemarahan yang diekspresikan secara berlebihan dan tidak terkendali secara verbal sampai dengan mencederai orang lain dan atau merusak lingkungan.
 
-Diagnosis Gangguan Bipolar I diberikan pada individu yang mengalami atau memiliki riwayat satu atau lebih episode _mania_ . Penderita juga mungkin pernah mengalami episode depresi. Ciri ciri psikotik atau katatonik dan tingkat keparahan gejala juga dapat dialami penderita Gangguan Bipolar I (Townsend & Morgan, 2018). 
+      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber – sumber yang ada.
 
-Adapun tanda dan gejala dari kondisi _mania_ adalah sebagai berikut : 
+   - b) Luaran Utama
 
-- a. Peningkatan suasana hati, mudah tersinggung, peningkatan aktivitas atau energi yang diarahkan pada tujuan secara tidak normal dan terus menerus (baik aktivitas sosial ataupun aktivitas seksual), 
+      - Kontrol Diri (L.09076), kemampuan untuk mengendalikan atau mengatur pikiran, emosi, dan perilaku dalam menghadapi masalah.
 
-323 
+- 3) Waham
 
-berlangsung setidaknya 1 minggu dan muncul hampir sepanjang hari. 
+   - a) Intervensi Utama
 
-- b. Harga diri yang meningkat, kebutuhan tidur yang menurun, lebih banyak bicara dari biasanya, pikiran yang melayang layang, mudah teralihkan, agitasi motorik (aktivitas yang tidak memiliki tujuan), keterlibatan 
+      - Manajemen Waham (I.09295), Mengidentifikasi dan mengelola kenyamanan, keamanan, dan orientasi realitas pasien yang mengalami keyakinan yang keliru dan menetap, yang sedikit atau sama sekali tidak berdasar pada kenyataan.
 
-324 
+      - Orientasi Realita (I.09297), meningkatkan kesadaran terhadap identitas diri, waktu dan lingkungan.
 
-berlebihan dalam aktivitas yang berpotensi tinggi menimbulkan konsekuensi yang membahayakan (impulsive dalam belanja, perilaku seksual yang tidak sehat, atau investasi bisnis yang tidak masuk akal) 
+   - b) Luaran Utama
 
-- c. Gangguan suasana hati yang cukup parah hingga menyebabkan gangguan yang nyata dalam fungsi sosial atau pekerjaan, memerlukan rawat inap untuk mencegah bahaya bagi diri sendiri atau orang lain, dan terdapat ciri ciri psikotik. 
+Status Orientasi (L.09090), keyakinan yang sesuai dengan kenyataan.
 
-Sementara, untuk tanda dan gejala pada episode depresi yang dialami pasien dengan Gangguan Bipolar I mengacu pada tanda dan gejala Gangguan Depresi Mayor: 
+- 4) Gangguan Persepsi Sensori
 
-- a. Suasana hati yang tertekan hampir sepanjang hari (merasa sedih, merasa hampa, dan merasa putus asa) 
+a) Intervensi Utama
 
-- b. Minat atau kesenangan yang menurun dalam semua ataupun hampir semua aktivitas yang disukai. 
+● Manajemen Halusinasi (I.09288),
 
-- c. Penurunan atau peningkatan berat badan yang signifikan. 
+- mengidentifikasi dan mengelola peningkatan keamanan, kenyamanan, dan orientasi realita.
 
-- d. _Insomnia_ atau _hypersomnia_ 
+- ● Minimalisasi Rangsangan (I.08241), mengurangi jumlah atau pola rangsangan yang ada (baik internal atau eksternal).
 
-- e. Perilaku gelisah atau perilaku melambat. 
+- Pengekangan Kimiawi
 
-- f. Kelelahan atau kehilangan energi setiap hari. 
+(I.09301),
 
-- g. Perasaan tidak berharga atau rasa bersalah yang berlebihan atau perasaan tidak pantas. 
+penatalaksanaan, pemantauan, dan penghentian agen psikotropika yang digunakan untuk mengendalikan perilaku ekstrim individu.
 
-- h. Penurunan kemampuan berkonsentrasi atau berpikir, seringkali muncul keragu-raguan hampir setiap hari. 
+- b) Luaran Utama
 
-- i. Pikiran tentang kematian yang berulang, ide bunuh diri yang berulang, atau adanya upaya bunuh diri. 
+   - Persepsi Sensori (L.09083), Persepsi realitas terhadap stimulus baik internal maupun eksternal.
 
-- j. Tanda dan gejala ini menyebabkan tekanan atau gangguan signifikan secara klinis dalam bidang sosial, pekerjaan atau fungsi penting lainnya. 
+- 5) Gangguan Interaksi Sosial
 
-325 
+- a) Intervensi Utama
 
-Pada kasus Gangguan Bipolar tipe I, penderita bisa saja tidak mengalami episode depresi, namun untuk mendiagnosis Gangguan Bipolar tipe I kriteria _mania_ harus terpenuhi ( _American Psychiatric Association_ , 2013). 
+   - Promosi Sosialisasi (I.13498), meningkatkan kemampuan untuk berinteraksi dengan orang lain.
 
-326 
+- b) Luaran Utama Interaksi Sosial (L.13115), kuantitas dan/atau kualitas hubungan sosial yang cukup.
 
-###### **2. Gangguan Bipolar Tipe II** 
+- 6) Gangguan Pola Tidur
 
-Gangguan Bipolar tipe II ditandai dengan serangan depresi mayor yang berulang dan dengan kejadian episode _hypomania_ (Townsend & Morgan, 2018). Gangguan bipolar II ditandai dengan perjalanan klinis episode mood berulang yang terdiri dari satu atau lebih episode depresi mayor dan setidaknya satu episode _hipomania_ . Episode depresi mayor harus berlangsung minimal 2 minggu, dan episode _hypomania_ harus berlangsung minimal 4 hari, untuk memenuhi kriteria diagnostik. Selama episode mood, sejumlah gejala yang diperlukan harus muncul hampir sepanjang hari, hampir setiap hari, dan menunjukkan perubahan nyata dari perilaku dan fungsi biasanya (American Psychiatric Association, 2013). 
+- a) Intervensi Utama
 
-Diagnostic _and Statistical Manual of Mental Disorders_ (2013) menggemukan tanda dan gejala dari _hypomania,_ diantaranya: 
+   - Dukungan Tidur (I.09265), memfasilitasi siklus tidur dan terjaga yang teratur.
 
-- a. Peningkatan suasana hati yang abnormal, mudah tersinggung, dan peningkatan aktivitas atau energi secara terus menerus, ekspansif, yang berlangsung setidaknya 4 hari berturut-turut dan terjadi hampir sepanjang hari, hampir setiap hari. 
+   - Edukasi Aktivitas / Istirahat (I.12362), mengajarkan
 
-- b. Harga diri yang tinggi dan berbangga diri, penurunan kebutuhan tidur, lebih banyak berbicara, ide yang melompat lompat, pikiran yang berpacu, mudah terdistraksi 
+###### pengaturan aktivitas dan istirahat.
 
-- c. Peningkatan aktivitas yang diarahkan pada tujuan (baik secara sosial, di tempat kerja atau sekolah, atau secara seksual) atau agitasi psikomotor 
+- b) Luaran Utama
 
-- d. Keterlibatan berlebihan dalam aktivitas yang berpotensi menimbulkan konsekuensi yang menyakitkan (misalnya, terlibat dalam pembelian yang tidak terkendali, perselingkuhan seksual, atau 
+Pola Tidur (L.05045), keadekuatan kualitas dan kuantitas tidur
 
-327 
+###### 7) Berduka
 
-investasi bisnis yang ceroboh). 
+###### a) Intervensi Utama
 
-328 
+- Dukungan Proses Berduka (I.09274), memfasilitasi menyelesaikan proses berduka terhadap kehilangan yang bermakna.
 
-- e. Episode ini tidak cukup parah sehingga tidak dapat menyebabkan gangguan nyata dalam fungsi sosial atau pekerjaan atau memerlukan rawat inap. Jika terdapat ciri-ciri psikotik, episode tersebut menurut definisinya adalah _mania_ . 
+b) Luaran Utama
 
-###### **3.** **_Cyclotimia_** 
+   - Tingkat Berduka (L.09094), respon psikososial yang ditunjukkan akibat kehilangan (orang, objek, fungsi, status, bagian tubuh, atau hubungan)
 
-Ciri penting dari gangguan _Cyclotimia_ adalah gangguan mood kronis dan berfluktuasi yang melibatkan banyak periode gejala _hipomania_ dan periode gejala depresi yang berbeda satu sama lain. Individu dengan gangguan Cyclotimia cenderung mengalami episode _hipomania_ dengan mudah tersinggung. Pada anak-anak, gangguan _Cyclotimia_ ditandai dengan sifat mudah marah dan gangguan tidur (Halter, 2014). 
+   - ● Dukungan Emosional (I.09256), memfasilitasi menerima kondisi emosional selama masa stress
 
-Jika seseorang dengan gangguan siklotimik kemudian (yaitu, setelah 2 tahun pertama pada orang dewasa atau 1 tahun pada anak-anak atau remaja) mengalami episode depresi mayor, manik, atau hipomanik, diagnosisnya berubah menjadi gangguan depresi mayor, gangguan bipolar I, atau gangguan lainnya dan diagnosis gangguan _Cyclotimia_ dibatalkan ( _American Psychiatric Association_ , 2013) 
+- 8) Resiko Bunuh diri
 
-###### **C. Epidemiologi Bipolar** 
+a) Intervensi Utama
 
-Pada tahun 2019, berdasarkan data _World Health Organization,_ 1 dari 150 orang dewasa (40 juta orang, atau 0,53% dari populasi global) di dunia menderita gangguan Bipolar. Kondisi ini terutama terjadi pada kelompok usia kerja dan juga pada kelompok usia muda ( _World Health Organization_ , 2024). Meskipun prevalensi gangguan bipolar antara pria dan wanita kurang lebih sama, namun Gangguan Bipolar lebih sering terjadi pada wanita 
+      - Manajemen Mood (I.09289), mengidentifikasi dan mengelola keselamatan, stabilisasi, pemulihan, dan perawatan gangguan mood (keadaan emosional yang bersifat sementara).
 
-329 
+      - Pencegahan Bunuh Diri (I.14538), mengidentifikasi dan menurunkan resiko merugikan diri sendiri dengan maksud mengakhiri hidup.
 
-dibandingkan pria dengan rasio 3:2 (Townsend & Morgan, 2018). Usia rata-rata timbulnya gangguan bipolar adalah awal 20-an, dan setelah episode _mania_ pertama, gangguan ini cenderung berulang _(World Health Organization_ , 2024). 
+   - b) Luaran Utama Kontrol Diri (L.09076), kemampuan untuk mengendalikan atau mengatur pikiran, emosi, dan perilaku dalam menghadapi masalah.
 
-330 
+- 9) Ketidakberdayaan
 
-###### **D. Asuhan Keperawatan pada Pasien dengan Gangguan Bipolar** 
+   - a) Intervensi Utama
 
-Gangguan bipolar ditandai dengan perubahan suasana hati dari depresi berat hingga euforia ekstrem ( _mania_ ). Gangguan Bipolar juga menjadi penyebab kecacatan nomor enam pada kelompok usia paruh baya, dan hilangnya pendapatan serta produktivitas yang disebabkan oleh gangguan mood (Townsend & Morgan, 2017). Oleh karenanya, asuhan keperawatan yang diberikan harus _holistic_ dan komprehensif untuk menangani kondisi Gangguan Bipolar yang kompleks. 
+      - Promosi Harapan (I.09307), meningkatkan kepercayaan pada kemampuan untuk memulai dan mempertahankan tindakan.
 
-###### **1. Pengkajian** 
+- Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada.
 
-- a. Faktor Predisposisi 
+- b) Luaran Utama
 
-   - 1) Teori Biologis 
+   - Keberdayaan (L.09071), persepsi bahwa tindakan seseorang mampu mempengaruhi hasil secara signifikan.
 
-Penelitian menunjukkan bahwa gangguan bipolar sangat mencerminkan kerentanan genetik yang mendasarinya. Penelitian keluarga menunjukkan bahwa, jika salah satu dari orang tua menderita gangguan bipolar, risiko seorang anak terkena gangguan tersebut adalah sekitar 28 persen (Dubovsky, Davies, & Dubovsky, 2003). Jika kedua orang tuanya mengidap kelainan tersebut, risikonya 2 hingga 3 kali lebih besar (Townsend & Morgan, 2017). Hal ini juga terbukti terjadi dalam penelitian terhadap anak-anak yang lahir dari orang tua penderita gangguan bipolar yang diadopsi saat lahir dan dibesarkan oleh orang tua angkat tanpa bukti adanya gangguan tersebut. Hasil ini secara kuat menunjukkan bahwa gen memainkan peran yang terpisah dari peran lingkungan. 
+10) Keputusasaan
 
-Selain dari faktor genetik, adanya lesi sisi kanan pada sistem limbik, daerah temporobasal, ganglia basal, dan thalamus telah terbukti 
+a) Intervensi Utama
 
-331 
+      - Dukungan Emosional (I.09256), memfasilitasi penerimaan kondisi emosional selama masa stress.
 
-menyebabkan _mania_ sekunder (Sadock, 2015). 
+      - Promosi Harapan (I.09307), meningkatkan kepercayaan pada kemampuan untuk memulai dan mempertahankan tindakan.
 
-- 2) Teori Psikososial 
+      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada.
 
-Kredibilitas teori psikososial telah menurun dalam beberapa tahun terakhir. Kondisi seperti skizofrenia dan gangguan bipolar dipandang sebagai 
+   - b) Luaran Utama
 
-332 
+      - Harapan (L.09068), ketersediaan alternatif pemecahan pada masalah yang dihadapi.
 
-penyakit otak dengan etiologi biologis (Soreff & McInnes, 2012). Namun, etiologi penyakit ini masih belum jelas, dan ada kemungkinan bahwa faktor biologis dan psikososial (seperti pemicu stres lingkungan) mungkin berpengaruh (Townsend & Morgan, 2017). 
+- 11) Distress Spiritual
 
-Pada teori Psikososial, konsep diri pasien merupakan masalah yang mendasari (Stuart, 2014). Apakah konsep diri muncul dengan respon kesedihan dan depresi atau menjadi reaksi yang berlebihan seperti yang ditampilkan dalam episode _mania_ dan _hypomania_ . Ancaman terhadap harga diri muncul dari kinerja peran yang buruk, rendahnya fungsi sehari-hari, dan tidak adanya identitas diri yang jelas. 
+   - a) Intervensi Utama
 
-###### b. Faktor Presipitasi 
+      - Dukungan Spiritual (I.09276), memfasilitasi peningkatan perasaan seimbang dan terhubung dengan kekuatan yang lebih besar
 
-Gangguan mood yang terjadi pada kasus Gangguan Bipolar bisa menjadi respons spesifik terhadap stres. Terdapat dua jenis stress yang utama, yakni stress akibat peristiwa besar dalam hidup, dan biasanya terlihat jelas perubahan pada diri oleh orang lain. Dan stress tipe kedua adalah stres kecil atau gangguan dalam kehidupan sehari-hari yang mungkin dirasakan seseorang tetapi mungkin tidak begitu terlihat oleh orang lain. Seperti kekecewaan kecil, frustrasi, kritik, dan pertengkaran yang terjadi setiap hari. Namun, jika terakumulasi seiring berjalannya waktu dan tidak adanya kejadian positif, hal tersebut dapat membuat seseorang rentan mengalami depresi. Adapun stress yang dapat menyebabkan gangguan suasana hati diantarana: hilangnya keterikatan, peristiwa besar dalam hidup, ketegangan peran, dan perubahan fisiologis (Stuart, 
+      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada.
 
-333 
+   - b) Luaran Utama
 
-2014). 
+      - Status Spiritual (L.09091), keyakinan atau sistem nilai berupa kemampuan merasakan
 
-334 
+makna dan tujuan hidup melalui hubungan diri, orang lain, lingkungan atau Tuhan.
 
-###### **2. Diagnosa Keperawatan pada Pasien dengan Gangguan Bipolar** 
+###### DAFTAR PUSTAKA
 
-Marry C. Townsend (2017) dalam bukunya _Psychiatric Mental Health Nursing : Concept of Care Evidence Based Practice_ mengemukakan terdapat beberapa diagnosa yang dapat muncul pada pasien dengan Gangguan Bipolar yakni: 
+- American Psychiatric Association, D.-V. (2013). _Diagnostic and statistical manual of mental disorders: DSM-5_ (Vol. 5): American psychiatric association Washington, DC.
 
-- a. Resiko Cedera 
+- Carvalho, A. F., Firth, J., & Vieta, E. (2020). Bipolar disorder. _New England Journal of Medicine, 383_ (1), 58-66.
 
-- b. Resiko Perilaku Kekerasan 
+- Dubovsky, S. L., Davies, R., & Dubovsky, A. N. (2003). Mood disorders.
 
-- c. Waham 
+- Evans, K., & Nizette, D. (2016). _Psychiatric & mental health nursing_ : Elsevier Health Sciences.
 
-- d. Gangguan Persepsi Sensori 
+- Halter, M. J. (2014). _Varcarolis' foundations of psychiatric mental health nursing_ : Elsevier Health Sciences.
 
-- e. Gangguan Interaksi Sosial 
+- Persatuan Perawat Nasional Indonesia. (2016). _Standar Diagnosa Keperawatan Indonesia_ Jakarta: PPNI.
 
-- f. Gangguan Pola Tidur 
+- Persatuan Perawat Nasional Indonesia. (2018). _Standar Intervensi Keperawatan Indonesia_ Jakarta : PPNI
 
-(Persatuan Perawat Nasional Indonesia, 2016) 
+- Persatuan Perawat Nasional Indonesia. (2019). _Standar Luaran Keperawatan Indonesia_ Jakarta : PPNI
 
-Sementara menurut Stuart (2014), diagnosa keperawatan yang mungkin muncul pada pasien dengan Gangguan Bipolar adalah : 
+- Sadock, B. J. (2015). _Kaplan & Sadock's synopsis of psychiatry: behavioral sciences/clinical psychiatry_ (Vol. 2015): Wolters Kluwer Philadelphia, PA.
 
-   - a. Berduka 
+- Soreff, S., & McInnes, L. A. (2012). Bipolar affective disorder. _Emedicine: instant access to the minds of medicine_ . Retrieved from
 
-   - b. Ketidakberdayaan 
+   - http://emedicine.medscape.com/article/286342-overview
 
-   - c. Keputusasaan 
+- Stuart, G. W. (2014). _Principles and practice of psychiatric nursing-e-book_ : Elsevier Health Sciences.
 
-   - d. Resiko Bunuh diri 
+- Townsend, M. C., & Morgan, K. I. (2017). _Psychiatric mental_
 
-   - e. Resiko Perilaku Kekerasan 
+_health nursing: Concepts of care in evidence-based practice_ : FA Davis.
 
-   - f. Distress Spiritual 
+- Townsend, M. C., & Morgan, K. I. (2018). _Pocket guide to psychiatric nursing_ : FA Davis.
 
-      - (Persatuan Perawat Nasional Indonesia, 2016) 
+- Vieta, E., Berk, M., Schulze, T. G., Carvalho, A. F., Suppes, T., Calabrese, J. R., . . . Grande, I. (2018). Bipolar disorders. _Nature reviews Disease primers, 4_ (1), 1-16.
 
-**3. Intervensi dan Luaran Keperawatan pada Pasien dengan Gangguan Bipolar** 
+- World Health Organization. (2024). Bipolar. Retrieved from
 
-   - a. **Kriteria Hasil** 
+https://www.who.int/news-room/fact-sheets/detail/bipola r-disorder
 
-Menurut Townsend & Morgan (2017) kriteria hasil yang diharapkan adalah : 
+## BAB
 
-- 1) Tidak menunjukkan tanda dan gejala cedera fisik; 
+**ASUHAN KEPERAWATAN PADA PASIEN DENGAN PENYALAHGUNAAN ZAT (NAPZA) 1**
 
-- 2) Tidak merugikan diri sendiri atau orang lain; 
+###### Ns. Adek Setiyani, M.Kep., SpKepJ.
 
-- 3) Tidak lagi menunjukkan tanda-tanda kegelisahan fisik; 
+###### A. Pendahuluan
 
-335 
+Data Badan Narkotika Nasional (BNN) menunjukkan prevalensi pernah menyalahgunakan Napza pada tahun 2023 meningkat, terutama pada kelompok usia remaja dan dewasa akhir. Zat yang paling sering disalahgunakan adalah ganja, sabu, obat golongan benzodiazepine dan obat antimuskarinik ( _trihexyphenidyl_ ) (BNN, 2024).
 
-- 4) Makan makanan seimbang dengan makanan ringan untuk mencegah penurunan atau kenaikan berat badan dan menjaga status gizi; 
+Pemerintah melakukan beberapa pendekatan untuk menangani masalah penyalahgunaan Napza di Indonesia, salah satunya dengan _soft power approach_ . _Soft power approach_ merupakan strategi yang digunakan dalam upaya pencegahan, rehabilitasi dan pemberdayaan masyarakat yang bertujuan untuk meningkatkan daya tahan individu dan masyarakat. Rehabilitasi penyalahgunaan Napza dilaksanakan oleh tiga instansi
 
-336 
+Pemerintah, yaitu BNN, Kementerian Kesehatan dan Kementerian Sosial (Ahmad et al, 2024).
 
-- 5) Mengungkapkan interpretasi yang akurat tentang lingkungan; 
+Napza mempengaruhi keseimbangan neurotransmitter pada otak, terutama dopamine, serotonin dan noradrenalin. Ketidakseimbangan neurotransmitter menyebabkan perubahan perilaku. mood, kecanduan, kerusakan otak bahkan sampai menyebabkan kematian. Selain itu, Napza juga menyebabkan masalah pada tulang, abdomen, kandung kemih, kulit dan masalah kesehatan lainnya. Napza juga menyebabkan masalah
 
-- 6) Tidak menunjukkan tanda dan gejala halusinasi; 
+kesehatan mental pada penggunanya, diantaranya masalah yang berkaitan dengan mood, perilaku dan fungsi kognitif.
 
-- 7) Menerima tanggung jawab atas perilakunya sendiri; 
+###### B. Penyalahgunaan Napza
 
-- 8) Tidak memanipulasi orang lain demi kepuasan kebutuhannya sendiri; 
+Penggunaan yang tidak sesuai dengan indikasi, dosis dan rute dapat dikategorikan dalam perilaku penyalahgunaan, termasuk penyalahgunaan Napza.
 
-- 9) Berinteraksi secara wajar dengan orang lain; 
+###### 1. Napza
 
-- 10) Mampu tidur 6 hingga 8 jam per malam tanpa obat; 
+Narkotika, psikotropika dan zat adiktif lainnya (Napza). Pemerintah menjelaskan hal – hal terkait dengan Napza dalam undang – undang no 5 tahun 1997 dan undang – undang no 35 tahun 2009. Pada undang – undang tersebut, narkotika didefinisikan sebagai zat atau obat, baik itu yang berasal dari tanaman atau bukan tanaman, bersifat sintetis maupun semi sintetis, yang dapat menyebabkan perubahan kesadaran, kehilangan rasa, mempengaruhi rasa nyeri dan dapat menimbulkan ketergantungan. Psikotropika merupakan zat atau obat, yang bersifat alamiah ataupun sintetis, yang bersifat psikoaktif, mempengaruhi system syaraf pusat sehingga timbul perubahan mental dan perilaku. zat adiktif adalah bahan lain selain narkotika dan psikotropika, yang juga menimbulkan ketergantungan. a. Penggolongan Napza
 
-- 11) Mampu tidur setelah 30 menit setelah bersiap untuk tidur. 
+Napza digolongkan berdasarkan pengaruhnya pada sistem syaraf pusat menjadi tiga golongan, yaitu stimulan, depresan dan halusinogen (Stuart, Keliat & Pasaribu, 2023).
 
-###### b. **Tujuan** 
+1) Golongan Stimulan
 
-Tujuan pada perawatan pasien dengan Gangguan Bipolar, menurut Stuart (2014) adalah sebagai berikut: 
+Napza golongan stimulan cenderung merangsang aktifitas sistem syaraf pusat, sehingga pengguna zat golongan stimulan menjadi euforia, energinya meningkat, tidak
 
-   - 1) Pasien dapat mengenali perasaan yang muncul dan mengekspresikan dengan sehat. 
+merasakan capek dan kewaspadaan meningkat. Yang termasuk ke dalam golongan stimulan diantaranya adalah amfetamin/ metamfetamin, kokain, opiate dam nikotin. Efek samping dari golongan stimulan adalah banyak bicara,
 
-   - 2) Harga diri pasien meningkat 
+gelisah, sulit tidur, agresi, panik, cemas, sakit kepala dan paranoid.
 
-   - 3) Identitas pasien, kontrol kesadaran akan pilihan dan tanggung jawab atas perilaku meningkat 
+###### 2) Golongan Depresan
 
-   - 4) Hubungan interpersonal dengan orang lain meningkat 
+Napza golongan depresan (hipnotik sedatif) merujuk pada zat yang menyebabkan menurunnya aktifitas fungsional tubuh, sehingga orang yang menggunakan Napza golongan depresan cenderung tenang dan rileks. Indikasi utama dari golongan depresan adalah mengurangi cemas. menginduksi tidur atau keduanya. Yang termasuk ke dalam golongan depresan adalah alkohol, barbiturat dan benzodiazepine. Efek samping dari golongan depresan adalah gangguan keseimbangan, mual, muntah dan bicara cadel.
 
-   - 5) Pasien dapat memahami emosi yang maladaptif dan memiliki koping yang adaptif terhadap stresor 
+- 3) Golongan Halusinogen
 
-- c. **Intervensi dan Luaran Keperawatan pada pasien dengan Gangguan Bipolar** 
+###### Golongan halusinogen
 
-Intervensi dan Luaran Keperawatan pada pasien dengan Gangguan Bipolar didasarkan dari buku Standar Intervensi Keperawatan Indonesia (2018) dan Standar Luaran Keperawatan Indonesia (2019). 
+memberikan pengalaman yang mirip halusinasi pada gangguan psikotik. Yang termasuk ke dalam halusinogen adalah Lysergic Diethylamide (LSD), ekstasi, Phencyclidine (PCP), jamur dan inhalan. Efek samping dari halusinogen adalah kehilangan nafsu makan, kram perut, banyak bicara dan tertawa, panic, dilatasi pupil dan peningkatan tanda-tanda vital tubuh.
 
-- 1) Resiko Cedera 
+- b. Proses Terjadinya Penyalahgunaan Napza
 
-a) Intervensi Utama 
+Penggunaan Napza yang terus berulang dapat menyebabkan toleransi dan perubahan pada fungsi otak. Toleransi terjadi menyebabkan individu membutuhkan Napza dalam jumlah yang lebih besar dari sebelumnya untuk dapat merasakan efek menyenangkan dari zat tersebut.
 
-- Manajemen Keselamatan Lingkungan (I.14513), mengidentifikasi dan mengelola 
+- c. Tanda dan Gejala Intoksikasi Napza
 
-337 
+Intoksikasi merupakan kumpulan gejala yang intens dirasakan setelah seseorang setelah menggunakan Napza dalam jumlah yang besar (Hartanti et al, 2022). Berdasarkan golongannya, tanda dan gejala intoksikasi dapat dilihat pada tabel 12.1.
 
-lingkungan fisik untuk meningkatkan keselamatan. 
+**Tabel 12.1** Tanda dan Gejala Intoksikasi berdasarkan Golongan Napza
 
-- Pencegahan Cedera (I.14537), mengidentifikasi dan menurunkan resiko mengalami bahaya atau kerusakan fisik. 
+###### d. Tanda dan Gejala Withdrawal Napza
 
-338 
+###### **Tabel 12.2** Tanda dan Gejala Withdrawal berdasarkan Golongan Napza
 
-- b) Luaran Utama 
+###### 2. Penanganan Penyalahgunaan Napza
 
-Tingkat Cedera (L.14136), keparahan dari cedera yang diamati atau dilaporkan. 
+Penanganan penyalahgunaan Napza dapat dilaksanakan dengan rehabilitasi, baik itu rehabilitasi medis maupun rehabilitasi sosial. Rehabilitasi dilakukan dengan beberapa pendekatan, salah satunya adalah cognitive-behavioural model of relapse.
 
-- 2) Resiko Perilaku Kekerasan 
+Cognitive-behavioural model of relapse merupakan intervensi psikososial dengan pendekatan kognitif dan perilaku, yang bertujuan untuk meningkatkan keterampilan, restrukturisasi kognitif dan perilaku. Pendekatan ini dilaksanakan dengan: a. Mengidentifikasi situasi berisiko dan mengatasinya
 
-   - a) Intervensi Utama 
+- b. Menghilangkan mitos dan efek plasebo
 
-      - Pencegahan Perilaku Kekerasan (I.14544), meminimalkan kemarahan yang diekspresikan secara berlebihan dan tidak terkendali secara verbal sampai dengan mencederai orang lain dan atau merusak lingkungan. 
+- c. Lapse management
 
-      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber – sumber yang ada. 
+- d. Meningkatkan Self-efficacy
 
-   - b) Luaran Utama 
+- e. Restrukturisasi kognitif
 
-      - Kontrol Diri (L.09076), kemampuan untuk mengendalikan atau mengatur pikiran, emosi, dan perilaku dalam menghadapi masalah. 
+###### C. Asuhan Keperawatan pada Penyalahgunaan Napza
 
-- 3) Waham 
+Asuhan keperawatan pada penyalahgunaan Napza tidak berbeda dengan asuhan keperawatan pada umumnya, diawali dengan proses pengkajian, penegakan diagnosa keperawatan, perencanaan tindakan keperawatan, implementasi dan evaluasi.
 
-   - a) Intervensi Utama 
+###### 1. Pengkajian Keperawatan
 
-      - Manajemen Waham (I.09295), Mengidentifikasi dan mengelola kenyamanan, keamanan, dan orientasi realitas pasien yang mengalami keyakinan yang keliru dan menetap, yang sedikit atau sama sekali tidak berdasar pada kenyataan. 
+- a. Faktor Predisposisi dan Presipitasi Penyalahgunaan Napza
 
-      - Orientasi Realita (I.09297), meningkatkan kesadaran terhadap identitas diri, waktu dan lingkungan. 
+   - 1) Biologis
 
-   - b) Luaran Utama 
+Faktor biologis yang menjadi penyebab utama penyalahgunaan Napza adalah perilaku penyalahgunaan Napza dalam keluarga. Banyak hasil penelitian terkait dengan faktor biologis penyalahgunaan Napza menunjukkan bahwa alel A1 dari gen reseptor dopamine D2 (R2D2) mempunyai peranan penting pada perilaku
 
-Status Orientasi (L.09090), keyakinan yang sesuai dengan kenyataan. 
+alkoholisme dan penyalahgunaan Zat lainnya.
 
-339 
+Kelainan genetik juga menyebabkan berkembangnya perasaan cemas, marah, tidak percaya diri dan perasaan negatif lainnya (Stuart, Keliat & Pasaribu, 2023). Riwayat gangguan jiwa dalam keluarga juga dapat menjadi faktor predisposisi penyalahgunaan Napza. Keluarga dengan riwayat depresi meningkatkan risiko depresi pada remaja dan menjadikan perilaku penyalahgunaan Napza sebagai mekanisme koping.
 
-- 4) Gangguan Persepsi Sensori 
+- 2) Psikologis
 
-a) Intervensi Utama 
+Penyebab penyalahgunaan Napza sering berkaitan dengan kondisi psikologis, seperti depresi, ansietas dan kepribadian anti sosial. Faktor psikologis yang dapat
 
-● Manajemen Halusinasi (I.09288), 
+menyebabkan
 
-- mengidentifikasi dan mengelola peningkatan keamanan, kenyamanan, dan orientasi realita. 
+seseorang menyalahgunakan Napza antara lain adalah pengalaman tidak menyenangkan. Sebagian besar penyalahguna Napza disebabkan karena kehilangan orang terdekat, baik orang tua, keluar maupun pasangan (pacar).
 
-- ● Minimalisasi Rangsangan (I.08241), mengurangi jumlah atau pola rangsangan yang ada (baik internal atau eksternal). 
+Riwayat perilaku kekerasan, baik sebagai pelaku maupun sebagai korban, dapat menjadi trauma dan menyebabkan perasaan tidak nyaman. Anak yang menjadi korban perilaku kekerasan dalam keluarga merasa lebih nyaman ketika bersama teman dan merasa teman lebih mengerti dirinya. Kondisi tersebut menyebabkan anak menjadi lebih berisiko menyalahgunakan Napza ketika bertemu dengan teman yang juga menyalahgunakan Napza.
 
-- Pengekangan Kimiawi 
+Pada remaja, keinginan untuk mandiri secara fisik dan emosional dapat menjadi
 
-(I.09301), 
+penyebab perilaku penyalahgunaan Napza (Setiyani, Keliat & Mustikasari, 2019). Selain itu, keinginan untuk terbebas dari rasa tertekan. bisa diterima oleh kelompok dan lingkungan sosial juga dapat menyebabkan seseorang menyalahgunakan Napza.
 
-penatalaksanaan, pemantauan, dan penghentian agen psikotropika yang digunakan untuk mengendalikan perilaku ekstrim individu. 
+Faktor psikologis lainnya adalah kegagalan menyelesaikan tugas perkembangan. Tugas perkembangan yang belum tercapai menyebabkan seseorang mengalami gangguan konsep diri dan tidak percaya diri, sehingga menyalahgunakan Napza dapat membantu meningkat rasa percaya diri.
 
-- b) Luaran Utama 
+3) Sosiokultural
 
-   - Persepsi Sensori (L.09083), Persepsi realitas terhadap stimulus baik internal maupun eksternal. 
+Perilaku penyalahgunaan Napza dapat disebabkan oleh faktor sosiokultural, diantaranya faktor keluarga, lingkungan dan teman sebaya. Tidak adanya dukungan dari keluarga, konflik dalam keluarga, pola komunikasi dan adanya riwayat penyalahgunaan Napza dalam keluarga dapat meningkat resiko perilaku penyalahgunaan Napza. Status pernikahan, pekerjaan dan penghasilan dapat menyebabkan stres, dan perilaku penyalahgunaan Napza sebagai mekanisme koping.
 
-- 5) Gangguan Interaksi Sosial 
+Stuart, Keliat & Pasaribu (2023) menyatakan bahwa faktor sosiokultural mempengaruhi pilihan seseorang untuk menyalahgunakan Napza, zat apa yang disalahgunakan dan berapa banyak zat tersebut digunakan. Selain itu, keyakinan agama, etnis dan gender juga mempengaruhi perilaku penyalahgunaan Napza. Misalnya, penggunaan ganja sebagai salah satu bumbu masakan, alkohol sebagai bagian dari ritual keagamaan dan laki-laki dianggap “boleh dan wajar” mengkonsumsi alkohol.
 
-- a) Intervensi Utama 
+Pada remaja, rasa keingintahuan, kedekatan dengan teman sebaya dan ingin diterima dalam kelompok menjadi penyebab terbesar menyalahgunakan Napza.
 
-   - Promosi Sosialisasi (I.13498), meningkatkan kemampuan untuk berinteraksi dengan orang lain. 
+Kecenderungan remaja lebih senang berkumpul dengan teman sebaya menyebabkan remaja mudah dipengaruhi oleh teman untuk menyalahgunakan Napza.
 
-- b) Luaran Utama Interaksi Sosial (L.13115), kuantitas dan/atau kualitas hubungan sosial yang cukup. 
+Lingkungan yang rawan bagi penyalahgunaan Napza diantaranya adalah lingkungan yang padat penduduk, kumuh, tingginya angka pengangguran, adanya pengguna atau bandar Napza.
 
-- 6) Gangguan Pola Tidur 
+###### b. Respons terhadap Penyalahgunaan Napza
 
-- a) Intervensi Utama 
+Tanda dan gejala yang muncul merupakan respons terhadap penyalahgunaan Napza (tabel 12.3).
 
-   - Dukungan Tidur (I.09265), memfasilitasi siklus tidur dan terjaga yang teratur. 
-
-   - Edukasi Aktivitas / Istirahat (I.12362), mengajarkan 
-
-340 
-
-###### pengaturan aktivitas dan istirahat. 
-
-- b) Luaran Utama 
-
-Pola Tidur (L.05045), keadekuatan kualitas dan kuantitas tidur 
-
-341 
-
-###### 7) Berduka 
-
-###### a) Intervensi Utama 
-
-- Dukungan Proses Berduka (I.09274), memfasilitasi menyelesaikan proses berduka terhadap kehilangan yang bermakna. 
-
-b) Luaran Utama 
-
-   - Tingkat Berduka (L.09094), respon psikososial yang ditunjukkan akibat kehilangan (orang, objek, fungsi, status, bagian tubuh, atau hubungan) 
-
-   - ● Dukungan Emosional (I.09256), memfasilitasi menerima kondisi emosional selama masa stress 
-
-- 8) Resiko Bunuh diri 
-
-a) Intervensi Utama 
-
-      - Manajemen Mood (I.09289), mengidentifikasi dan mengelola keselamatan, stabilisasi, pemulihan, dan perawatan gangguan mood (keadaan emosional yang bersifat sementara). 
-
-      - Pencegahan Bunuh Diri (I.14538), mengidentifikasi dan menurunkan resiko merugikan diri sendiri dengan maksud mengakhiri hidup. 
-
-   - b) Luaran Utama Kontrol Diri (L.09076), kemampuan untuk mengendalikan atau mengatur pikiran, emosi, dan perilaku dalam menghadapi masalah. 
-
-- 9) Ketidakberdayaan 
-
-   - a) Intervensi Utama 
-
-      - Promosi Harapan (I.09307), meningkatkan kepercayaan pada kemampuan untuk memulai dan mempertahankan tindakan. 
-
-342 
-
-- Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada. 
-
-343 
-
-- b) Luaran Utama 
-
-   - Keberdayaan (L.09071), persepsi bahwa tindakan seseorang mampu mempengaruhi hasil secara signifikan. 
-
-10) Keputusasaan 
-
-a) Intervensi Utama 
-
-      - Dukungan Emosional (I.09256), memfasilitasi penerimaan kondisi emosional selama masa stress. 
-
-      - Promosi Harapan (I.09307), meningkatkan kepercayaan pada kemampuan untuk memulai dan mempertahankan tindakan. 
-
-      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada. 
-
-   - b) Luaran Utama 
-
-      - Harapan (L.09068), ketersediaan alternatif pemecahan pada masalah yang dihadapi. 
-
-- 11) Distress Spiritual 
-
-   - a) Intervensi Utama 
-
-      - Dukungan Spiritual (I.09276), memfasilitasi peningkatan perasaan seimbang dan terhubung dengan kekuatan yang lebih besar 
-
-      - Promosi Koping (I.09312), meningkatkan upaya kognitif dan perilaku untuk menilai dan merespon stressor dan/atau kemampuan menggunakan sumber-sumber yang ada. 
-
-   - b) Luaran Utama 
-
-      - Status Spiritual (L.09091), keyakinan atau sistem nilai berupa kemampuan merasakan 
-
-344 
-
-makna dan tujuan hidup melalui hubungan diri, orang lain, lingkungan atau Tuhan. 
-
-345 
-
-###### **DAFTAR PUSTAKA** 
-
-- American Psychiatric Association, D.-V. (2013). _Diagnostic and statistical manual of mental disorders: DSM-5_ (Vol. 5): American psychiatric association Washington, DC. 
-
-- Carvalho, A. F., Firth, J., & Vieta, E. (2020). Bipolar disorder. _New England Journal of Medicine, 383_ (1), 58-66. 
-
-- Dubovsky, S. L., Davies, R., & Dubovsky, A. N. (2003). Mood disorders. 
-
-- Evans, K., & Nizette, D. (2016). _Psychiatric & mental health nursing_ : Elsevier Health Sciences. 
-
-- Halter, M. J. (2014). _Varcarolis' foundations of psychiatric mental health nursing_ : Elsevier Health Sciences. 
-
-- Persatuan Perawat Nasional Indonesia. (2016). _Standar Diagnosa Keperawatan Indonesia_ Jakarta: PPNI. 
-
-- Persatuan Perawat Nasional Indonesia. (2018). _Standar Intervensi Keperawatan Indonesia_ Jakarta : PPNI 
-
-- Persatuan Perawat Nasional Indonesia. (2019). _Standar Luaran Keperawatan Indonesia_ Jakarta : PPNI 
-
-- Sadock, B. J. (2015). _Kaplan & Sadock's synopsis of psychiatry: behavioral sciences/clinical psychiatry_ (Vol. 2015): Wolters Kluwer Philadelphia, PA. 
-
-- Soreff, S., & McInnes, L. A. (2012). Bipolar affective disorder. _Emedicine: instant access to the minds of medicine_ . Retrieved from 
-
-   - http://emedicine.medscape.com/article/286342-overview 
-
-- Stuart, G. W. (2014). _Principles and practice of psychiatric nursing-e-book_ : Elsevier Health Sciences. 
-
-- Townsend, M. C., & Morgan, K. I. (2017). _Psychiatric mental_ 
-
-346 
-
-_health nursing: Concepts of care in evidence-based practice_ : FA Davis. 
-
-347 
-
-- Townsend, M. C., & Morgan, K. I. (2018). _Pocket guide to psychiatric nursing_ : FA Davis. 
-
-- Vieta, E., Berk, M., Schulze, T. G., Carvalho, A. F., Suppes, T., Calabrese, J. R., . . . Grande, I. (2018). Bipolar disorders. _Nature reviews Disease primers, 4_ (1), 1-16. 
-
-- World Health Organization. (2024). Bipolar. Retrieved from 
-
-https://www.who.int/news-room/fact-sheets/detail/bipola r-disorder 
-
-348 
-
-## **BAB** 
-
-**ASUHAN KEPERAWATAN PADA PASIEN DENGAN PENYALAHGUNAAN ZAT (NAPZA) 1** 
-
-**2** 
-
-###### **Ns. Adek Setiyani, M.Kep., SpKepJ.** 
-
-###### **A. Pendahuluan** 
-
-Data Badan Narkotika Nasional (BNN) menunjukkan prevalensi pernah menyalahgunakan Napza pada tahun 2023 meningkat, terutama pada kelompok usia remaja dan dewasa akhir. Zat yang paling sering disalahgunakan adalah ganja, sabu, obat golongan benzodiazepine dan obat antimuskarinik ( _trihexyphenidyl_ ) (BNN, 2024). 
-
-Pemerintah melakukan beberapa pendekatan untuk menangani masalah penyalahgunaan Napza di Indonesia, salah satunya dengan _soft power approach_ . _Soft power approach_ merupakan strategi yang digunakan dalam upaya pencegahan, rehabilitasi dan pemberdayaan masyarakat yang bertujuan untuk meningkatkan daya tahan individu dan masyarakat. Rehabilitasi penyalahgunaan Napza dilaksanakan oleh tiga instansi 
-
-349 
-
-Pemerintah, yaitu BNN, Kementerian Kesehatan dan Kementerian Sosial (Ahmad et al, 2024). 
-
-Napza mempengaruhi keseimbangan neurotransmitter pada otak, terutama dopamine, serotonin dan noradrenalin. Ketidakseimbangan neurotransmitter menyebabkan perubahan perilaku. mood, kecanduan, kerusakan otak bahkan sampai menyebabkan kematian. Selain itu, Napza juga menyebabkan masalah pada tulang, abdomen, kandung kemih, kulit dan masalah kesehatan lainnya. Napza juga menyebabkan masalah 
-
-350 
-
-kesehatan mental pada penggunanya, diantaranya masalah yang berkaitan dengan mood, perilaku dan fungsi kognitif. 
-
-###### **B. Penyalahgunaan Napza** 
-
-Penggunaan yang tidak sesuai dengan indikasi, dosis dan rute dapat dikategorikan dalam perilaku penyalahgunaan, termasuk penyalahgunaan Napza. 
-
-###### **1. Napza** 
-
-Narkotika, psikotropika dan zat adiktif lainnya (Napza). Pemerintah menjelaskan hal – hal terkait dengan Napza dalam undang – undang no 5 tahun 1997 dan undang – undang no 35 tahun 2009. Pada undang – undang tersebut, narkotika didefinisikan sebagai zat atau obat, baik itu yang berasal dari tanaman atau bukan tanaman, bersifat sintetis maupun semi sintetis, yang dapat menyebabkan perubahan kesadaran, kehilangan rasa, mempengaruhi rasa nyeri dan dapat menimbulkan ketergantungan. Psikotropika merupakan zat atau obat, yang bersifat alamiah ataupun sintetis, yang bersifat psikoaktif, mempengaruhi system syaraf pusat sehingga timbul perubahan mental dan perilaku. zat adiktif adalah bahan lain selain narkotika dan psikotropika, yang juga menimbulkan ketergantungan. a. Penggolongan Napza 
-
-Napza digolongkan berdasarkan pengaruhnya pada sistem syaraf pusat menjadi tiga golongan, yaitu stimulan, depresan dan halusinogen (Stuart, Keliat & Pasaribu, 2023). 
-
-1) Golongan Stimulan 
-
-Napza golongan stimulan cenderung merangsang aktifitas sistem syaraf pusat, sehingga pengguna zat golongan stimulan menjadi euforia, energinya meningkat, tidak 
-
-351 
-
-merasakan capek dan kewaspadaan meningkat. Yang termasuk ke dalam golongan stimulan diantaranya adalah amfetamin/ metamfetamin, kokain, opiate dam nikotin. Efek samping dari golongan stimulan adalah banyak bicara, 
-
-352 
-
-gelisah, sulit tidur, agresi, panik, cemas, sakit kepala dan paranoid. 
-
-###### 2) Golongan Depresan 
-
-Napza golongan depresan (hipnotik sedatif) merujuk pada zat yang menyebabkan menurunnya aktifitas fungsional tubuh, sehingga orang yang menggunakan Napza golongan depresan cenderung tenang dan rileks. Indikasi utama dari golongan depresan adalah mengurangi cemas. menginduksi tidur atau keduanya. Yang termasuk ke dalam golongan depresan adalah alkohol, barbiturat dan benzodiazepine. Efek samping dari golongan depresan adalah gangguan keseimbangan, mual, muntah dan bicara cadel. 
-
-- 3) Golongan Halusinogen 
-
-###### Golongan halusinogen 
-
-memberikan pengalaman yang mirip halusinasi pada gangguan psikotik. Yang termasuk ke dalam halusinogen adalah Lysergic Diethylamide (LSD), ekstasi, Phencyclidine (PCP), jamur dan inhalan. Efek samping dari halusinogen adalah kehilangan nafsu makan, kram perut, banyak bicara dan tertawa, panic, dilatasi pupil dan peningkatan tanda-tanda vital tubuh. 
-
-- b. Proses Terjadinya Penyalahgunaan Napza 
-
-Penggunaan Napza yang terus berulang dapat menyebabkan toleransi dan perubahan pada fungsi otak. Toleransi terjadi menyebabkan individu membutuhkan Napza dalam jumlah yang lebih besar dari sebelumnya untuk dapat merasakan efek menyenangkan dari zat tersebut. 
-
-- c. Tanda dan Gejala Intoksikasi Napza 
-
-353 
-
-Intoksikasi merupakan kumpulan gejala yang intens dirasakan setelah seseorang setelah menggunakan Napza dalam jumlah yang besar (Hartanti et al, 2022). Berdasarkan golongannya, tanda dan gejala intoksikasi dapat dilihat pada tabel 12.1. 
-
-354 
-
-**Tabel 12.1** Tanda dan Gejala Intoksikasi berdasarkan Golongan Napza 
-
-
-
-<!-- Start of picture text -->
-Bip DEPRESANApeesil tite: PedSSCIMULANAgitawi. TU] aif HALUSINOGENAgitesi oe.) T city<br>gitapiqesig’f ) [21 Agim 22) |B) Arsbotag? 22° Fir<br>i feweame (of fad tamimbi: f° Y's! eleqrcddey! fo<br>43: Apape!Bicdraicdeinif: :.) }'}4.Pidentuno(Gera badin:: +: du.15):' peperberistisedalKerebhedei 1]!: |,<br>Po pbiofhiss: PES itbeas 2 7B; Pigreshedeh ,: "11:<br>5. Bicqra ocho: * fs.” donkoiihgat | 15+! Pibtobia is 2 1H<br>7  ORAMESSE "TF: reicene 725: PHRMERE. oe<br>aee. Emasiidet: cifle|Litem?Tagksent » {DEOT areSepresosey sie i<br>PO Gayaeur') i fe. -Aerbalqese: Jap! Hotudinast 2 11)<br>31,Hlemdat's.Garfgation’ | | 10. -Dhitdtsiunit 143, 16 patina: fi<br>92; Ganiggunn;:¢2] || t2-Distorté tip Olshinosia2:+ Ta)dhe’ jakddedinasel;yaion 564). |)LL!<br>JO.<br>21 SOMONEale 52 NOR:TT Tne|-da. aalubinieelEOE+ :|86;EE menyetioniatt,Kelemishancosbt© 2°#7<br><!-- End of picture text -->
-
-###### d. Tanda dan Gejala Withdrawal Napza 
-
-###### **Tabel 12.2** Tanda dan Gejala Withdrawal berdasarkan Golongan Napza 
-
-
-
-<!-- Start of picture text -->
-WITHDRAWAL (PUTUS ZAT)<br>DEPRESAN ‘STIMULAN HALUSINOGEN<br>1. Agitast 1, Agitast<br>psikomotor | Gustoria<br>a See 3. Hambatan<br>3. Berkeringat psikomotor<br>4.5. BingungDemam 4.5. HipersomniaIdo bunvh<br>6. Diare oat<br>7. Dilatast pupit 6... neomele.<br>ae8. sae 7. Keinginanmengkon-<br>10. DisorientastHalusinasi Suratfansia stienueyang<br>kuat<br>11. PactHiperaktivitas @ Lesu<br>12. Hipertermia 9. Leth<br>13. Hiperventias! |1. Mimpl buruk<br>44. tsi yang jelns<br>45. insomnia 11. Mimpibere<br>16. tritabet 12. Nafsu makan<br>17.18. grandmalKojangKram peutjenis — | 44.43. RasameningkatRetardasi lelan<br>19. Lakrimast Psikomotor<br><!-- End of picture text -->
-
-355 
-
-###### **2. Penanganan Penyalahgunaan Napza** 
-
-Penanganan penyalahgunaan Napza dapat dilaksanakan dengan rehabilitasi, baik itu rehabilitasi medis maupun rehabilitasi sosial. Rehabilitasi dilakukan dengan beberapa pendekatan, salah satunya adalah cognitive-behavioural model of relapse. 
-
-Cognitive-behavioural model of relapse merupakan intervensi psikososial dengan pendekatan kognitif dan perilaku, yang bertujuan untuk meningkatkan keterampilan, restrukturisasi kognitif dan perilaku. Pendekatan ini dilaksanakan dengan: a. Mengidentifikasi situasi berisiko dan mengatasinya 
-
-- b. Menghilangkan mitos dan efek plasebo 
-
-- c. Lapse management 
-
-- d. Meningkatkan Self-efficacy 
-
-- e. Restrukturisasi kognitif 
-
-###### **C. Asuhan Keperawatan pada Penyalahgunaan Napza** 
-
-Asuhan keperawatan pada penyalahgunaan Napza tidak berbeda dengan asuhan keperawatan pada umumnya, diawali dengan proses pengkajian, penegakan diagnosa keperawatan, perencanaan tindakan keperawatan, implementasi dan evaluasi. 
-
-###### **1. Pengkajian Keperawatan** 
-
-- a. Faktor Predisposisi dan Presipitasi Penyalahgunaan Napza 
-
-   - 1) Biologis 
-
-Faktor biologis yang menjadi penyebab utama penyalahgunaan Napza adalah perilaku penyalahgunaan Napza dalam keluarga. Banyak hasil penelitian terkait dengan faktor biologis penyalahgunaan Napza menunjukkan bahwa alel A1 dari gen reseptor dopamine D2 (R2D2) mempunyai peranan penting pada perilaku 
-
-356 
-
-alkoholisme dan penyalahgunaan Zat lainnya. 
-
-357 
-
-Kelainan genetik juga menyebabkan berkembangnya perasaan cemas, marah, tidak percaya diri dan perasaan negatif lainnya (Stuart, Keliat & Pasaribu, 2023). Riwayat gangguan jiwa dalam keluarga juga dapat menjadi faktor predisposisi penyalahgunaan Napza. Keluarga dengan riwayat depresi meningkatkan risiko depresi pada remaja dan menjadikan perilaku penyalahgunaan Napza sebagai mekanisme koping. 
-
-- 2) Psikologis 
-
-Penyebab penyalahgunaan Napza sering berkaitan dengan kondisi psikologis, seperti depresi, ansietas dan kepribadian anti sosial. Faktor psikologis yang dapat 
-
-menyebabkan 
-
-seseorang menyalahgunakan Napza antara lain adalah pengalaman tidak menyenangkan. Sebagian besar penyalahguna Napza disebabkan karena kehilangan orang terdekat, baik orang tua, keluar maupun pasangan (pacar). 
-
-Riwayat perilaku kekerasan, baik sebagai pelaku maupun sebagai korban, dapat menjadi trauma dan menyebabkan perasaan tidak nyaman. Anak yang menjadi korban perilaku kekerasan dalam keluarga merasa lebih nyaman ketika bersama teman dan merasa teman lebih mengerti dirinya. Kondisi tersebut menyebabkan anak menjadi lebih berisiko menyalahgunakan Napza ketika bertemu dengan teman yang juga menyalahgunakan Napza. 
-
-Pada remaja, keinginan untuk mandiri secara fisik dan emosional dapat menjadi 
-
-358 
-
-penyebab perilaku penyalahgunaan Napza (Setiyani, Keliat & Mustikasari, 2019). Selain itu, keinginan untuk terbebas dari rasa tertekan. bisa diterima oleh kelompok dan lingkungan sosial juga dapat menyebabkan seseorang menyalahgunakan Napza. 
-
-359 
-
-Faktor psikologis lainnya adalah kegagalan menyelesaikan tugas perkembangan. Tugas perkembangan yang belum tercapai menyebabkan seseorang mengalami gangguan konsep diri dan tidak percaya diri, sehingga menyalahgunakan Napza dapat membantu meningkat rasa percaya diri. 
-
-3) Sosiokultural 
-
-Perilaku penyalahgunaan Napza dapat disebabkan oleh faktor sosiokultural, diantaranya faktor keluarga, lingkungan dan teman sebaya. Tidak adanya dukungan dari keluarga, konflik dalam keluarga, pola komunikasi dan adanya riwayat penyalahgunaan Napza dalam keluarga dapat meningkat resiko perilaku penyalahgunaan Napza. Status pernikahan, pekerjaan dan penghasilan dapat menyebabkan stres, dan perilaku penyalahgunaan Napza sebagai mekanisme koping. 
-
-Stuart, Keliat & Pasaribu (2023) menyatakan bahwa faktor sosiokultural mempengaruhi pilihan seseorang untuk menyalahgunakan Napza, zat apa yang disalahgunakan dan berapa banyak zat tersebut digunakan. Selain itu, keyakinan agama, etnis dan gender juga mempengaruhi perilaku penyalahgunaan Napza. Misalnya, penggunaan ganja sebagai salah satu bumbu masakan, alkohol sebagai bagian dari ritual keagamaan dan laki-laki dianggap “boleh dan wajar” mengkonsumsi alkohol. 
-
-Pada remaja, rasa keingintahuan, kedekatan dengan teman sebaya dan ingin diterima dalam kelompok menjadi penyebab terbesar menyalahgunakan Napza. 
-
-360 
-
-Kecenderungan remaja lebih senang berkumpul dengan teman sebaya menyebabkan remaja mudah dipengaruhi oleh teman untuk menyalahgunakan Napza. 
-
-361 
-
-Lingkungan yang rawan bagi penyalahgunaan Napza diantaranya adalah lingkungan yang padat penduduk, kumuh, tingginya angka pengangguran, adanya pengguna atau bandar Napza. 
-
-###### b. Respons terhadap Penyalahgunaan Napza 
-
-Tanda dan gejala yang muncul merupakan respons terhadap penyalahgunaan Napza (tabel 12.3). 
-
-**Tabel 12.3** Tanda dan Gejala Penyalahgunaan Napza 
+**Tabel 12.3** Tanda dan Gejala Penyalahgunaan Napza
 
 |**Aspek**|**Respons**|
 |---|---|
 |Fisiologi|Mudah lelah; mudah sakit; gangguan|
 ||kesehatan yang berulang; tremor;|
-||gangguan pola tidur; gangguan pola<br>makan; perubahan<br>tanda-tanda vital|
-|Afektif|Perubahan mood; tidak percaya diri;<br>ansietas; depresi;  perubahan<br>kepribadian;  mudah<br>tersinggung;merasagagal;tertekan.|
-|Kognitif|Gangguan<br>konsentrasi;<br>perhatian<br>menurun; pikiran tidak realistis; tidak<br>mampu<br>menyelesaikan<br>masalah;<br>perubahan pola fikir; berfikiran negatif;<br>berfikir tidak mampu<br>berhenti menggunakan Napza.|
-|Perilaku|Gelisah; Penurunan kemampuan<br>merawat diri; perilaku negatif<br>(mencuri, tawuran);<br>seringmembolos;seringberbohong;|
-|Sosial|Lebih<br>banyak nongkrong dengan<br>peer negatif; menarik diri dari<br>kegiatan keluarga;|
+||gangguan pola tidur; gangguan pola makan; perubahan tanda-tanda vital|
+|Afektif|Perubahan mood; tidak percaya diri; ansietas; depresi;  perubahan kepribadian;  mudah tersinggung;merasagagal;tertekan.|
+|Kognitif|Gangguan konsentrasi; perhatian menurun; pikiran tidak realistis; tidak mampu menyelesaikan masalah; perubahan pola fikir; berfikiran negatif; berfikir tidak mampu berhenti menggunakan Napza.|
+|Perilaku|Gelisah; Penurunan kemampuan merawat diri; perilaku negatif (mencuri, tawuran); seringmembolos;seringberbohong;|
+|Sosial|Lebih banyak nongkrong dengan peer negatif; menarik diri dari kegiatan keluarga;|
 
+konflik dengan keluarga.
 
+- c. Sumber Koping Penyalahgunaan Napza
 
-362 
+   - 1) _Personal Ability_
 
-konflik dengan keluarga. 
+_Personal ability_ merupakan kemampuan yang dimiliki, untuk dapat mengatasi masalah penyalahgunaan Napza. Personal ability diantaranya kemampuan berkomunikasi, kemampuan sosialisasi dan kemampuan menyelesaikan masalah.
 
-- c. Sumber Koping Penyalahgunaan Napza 
+Kemampuan berkomunikasi yang dapat menjadi sumber koping terhadap penyalahgunaan Napza adalah kemampuan berkomunikasi secara asertif. Kemampuan berkomunikasi asertif meliputi mampu bersikap asertif, mampu menyampaikan perasaan, menyampaikan perasaan dan perbedaan pendapat secara asertif. Selain itu, kemampuan menolak secara asertif juga menjadi kemampuan yang penting dimiliki untuk dapat mencegah penyalahgunaan Napza.
 
-   - 1) _Personal Ability_ 
+Kemampuan menyelesaikan masalah menjadi penting karena penyalahgunaan Napza sering menjadi mekanisme koping ketika sedang stres atau menghadapi masalah. Stuart, Keliat & Pasaribu (2023) menjelaskan kemampuan penyelesaian masalah meliputi kemampuan mendapatkan informasi, mengidentifikasi masalah, mempertimbangkan cara penyelesaian masalah. Lebih lanjut, D’Zurilla & MaydeuOlivares (1995 dalam Setiyani, Keliat & Mustikasari, 2019) menjelaskan kemampuan penyelesaian masalah terdiri dari orientasi dan gaya penyelesaian masalah.
 
-_Personal ability_ merupakan kemampuan yang dimiliki, untuk dapat mengatasi masalah penyalahgunaan Napza. Personal ability diantaranya kemampuan berkomunikasi, kemampuan sosialisasi dan kemampuan menyelesaikan masalah. 
+2) _Positive Belief_
 
-363 
+Positive belief merupakan keyakinan positif terhadap upaya penyelesaian masalah. Keyakinan positif dapat memberikan harapan dan meningkatkan upaya untuk menyelesaikan masalah. Pada penyalahgunaan Napza, keyakinan terhadap tempat pemberi layanan rehabilitasi dapat menjadi sumber koping untuk penyalahguna Napza. Layanan rehabilitasi dapat diberikan di rumah sakit dan lembaga rehabilitasi
 
-Kemampuan berkomunikasi yang dapat menjadi sumber koping terhadap penyalahgunaan Napza adalah kemampuan berkomunikasi secara asertif. Kemampuan berkomunikasi asertif meliputi mampu bersikap asertif, mampu menyampaikan perasaan, menyampaikan perasaan dan perbedaan pendapat secara asertif. Selain itu, kemampuan menolak secara asertif juga menjadi kemampuan yang penting dimiliki untuk dapat mencegah penyalahgunaan Napza. 
+milik pemerintah maupun swasta.
 
-Kemampuan menyelesaikan masalah menjadi penting karena penyalahgunaan Napza sering menjadi mekanisme koping ketika sedang stres atau menghadapi masalah. Stuart, Keliat & Pasaribu (2023) menjelaskan kemampuan penyelesaian masalah meliputi kemampuan mendapatkan informasi, mengidentifikasi masalah, mempertimbangkan cara penyelesaian masalah. Lebih lanjut, D’Zurilla & MaydeuOlivares (1995 dalam Setiyani, Keliat & Mustikasari, 2019) menjelaskan kemampuan penyelesaian masalah terdiri dari orientasi dan gaya penyelesaian masalah. 
+- 3) _Support System_
 
-2) _Positive Belief_ 
+Keluarga merupakan support system utama bagi penyalahguna Napza. Alaska Division of Behavioral Health (2011, dalam Setiyani, keliat &
 
-Positive belief merupakan keyakinan positif terhadap upaya penyelesaian masalah. Keyakinan positif dapat memberikan harapan dan meningkatkan upaya untuk menyelesaikan masalah. Pada penyalahgunaan Napza, keyakinan terhadap tempat pemberi layanan rehabilitasi dapat menjadi sumber koping untuk penyalahguna Napza. Layanan rehabilitasi dapat diberikan di rumah sakit dan lembaga rehabilitasi 
+Mustikasari, 2019) menjelaskan bahwa keluarga yang penuh kehangatan, cinta dan perhatian mampu menumbuhkan perasaan disayangi, dipahami dan dihargai pada penyalahguna Napza. Pengetahuan dan kemampuan keluarga dalam merawat anggotanya serta kemampuan mengelola beban perawatan juga dapat menjadi support system bagi penyalahguna Napza.
 
-364 
+Selain keluarga, teman sebaya juga dapat menjadi support system, terutama bagi remaja. Peer positive dapat membantu remaja mencegah penyalahgunaan Napza dan memberikan motivasi remaja penyalahguna Napza untuk mempertahankan kondisi tanpa Napza, sehingga mampu mencegah kekambuhan.
 
-milik pemerintah maupun swasta. 
+- 4) _Material Asset_
 
-- 3) _Support System_ 
+Material asset mengacu pada kemampuan finansial dan kepemilikan asuransi kesehatan, yang dapat dimanfaatkan untuk mendapatkan layanan penanganan penyalahgunaan Napza. Selain itu, kemudahan akses layanan rehabilitasi juga dapat menjadi material asset.
 
-Keluarga merupakan support system utama bagi penyalahguna Napza. Alaska Division of Behavioral Health (2011, dalam Setiyani, keliat & 
+###### 2. Diagnosa Keperawatan
 
-365 
+Diagnosa keperawatan pada klien dengan penyalahgunaan Napza berhubungan dengan tanda dan gejala yang muncul pada klien. Diagnosa keperawatan dapat berupa diagnosa keperawatan fisik, psikososial maupun gangguan jiwa. Diagnosa keperawatan dapat ditegakkan berdasarkan Standar Diagnosa Keperawatan Indonesia (SDKI), diantaranya koping tidak efektif, konfusi akut, penurunan koping keluarga, nyeri, gangguan pola tidur.
 
-Mustikasari, 2019) menjelaskan bahwa keluarga yang penuh kehangatan, cinta dan perhatian mampu menumbuhkan perasaan disayangi, dipahami dan dihargai pada penyalahguna Napza. Pengetahuan dan kemampuan keluarga dalam merawat anggotanya serta kemampuan mengelola beban perawatan juga dapat menjadi support system bagi penyalahguna Napza. 
+###### 3. Rencana Tindakan Keperawatan
 
-Selain keluarga, teman sebaya juga dapat menjadi support system, terutama bagi remaja. Peer positive dapat membantu remaja mencegah penyalahgunaan Napza dan memberikan motivasi remaja penyalahguna Napza untuk mempertahankan kondisi tanpa Napza, sehingga mampu mencegah kekambuhan. 
+Perencanaan dan kriteria hasil dapat dilihat dari Standar Luaran Keperawatan Indonesia (SLKI) dan Standar Intervensi Keperawatan Indonesia (SIKI).
 
-- 4) _Material Asset_ 
+###### 4. Intervensi Keperawatan
 
-Material asset mengacu pada kemampuan finansial dan kepemilikan asuransi kesehatan, yang dapat dimanfaatkan untuk mendapatkan layanan penanganan penyalahgunaan Napza. Selain itu, kemudahan akses layanan rehabilitasi juga dapat menjadi material asset. 
+Intervensi keperawatan pada klien penyalahguna Napza diberikan dengan pendekatan psikoterapi, diantaranya _cognitive-behavioural therapy, assertiveness training, problem-solving therapy, family psychoeducation_ .
 
-###### **2. Diagnosa Keperawatan** 
+a. _Cognitive-Behavioural Therapy_
 
-Diagnosa keperawatan pada klien dengan penyalahgunaan Napza berhubungan dengan tanda dan gejala yang muncul pada klien. Diagnosa keperawatan dapat berupa diagnosa keperawatan fisik, psikososial maupun gangguan jiwa. Diagnosa keperawatan dapat ditegakkan berdasarkan Standar Diagnosa Keperawatan Indonesia (SDKI), diantaranya koping tidak efektif, konfusi akut, penurunan koping keluarga, nyeri, gangguan pola tidur. 
+_Cognitive-Behavioural Therapy_ merupakan terapi yang diberikan pada klien penyalahguna Napza dengan membantu klien mengubah pikiran negatif yang muncul akibat zat sehingga klien tidak lagi menyalahgunakan Napza.
 
-###### **3. Rencana Tindakan Keperawatan** 
+- b. _Assertiveness Training_
 
-366 
+_Assertiveness Training_ diberikan untuk membantu meningkatkan kemampuan komunikasi efektif, sehingga klien mampu meningkatkan kemampuan mengatakan “tidak” ketika diajak menggunakan Napza, mengatasi tekanan dari teman sebaya dan menurunkan konflik (Setiyani, Keliat, Mustikasari & Hardayati, 2024).
 
-Perencanaan dan kriteria hasil dapat dilihat dari Standar Luaran Keperawatan Indonesia (SLKI) dan Standar Intervensi Keperawatan Indonesia (SIKI). 
+- c. _Problem-Solving Therapy_
 
-367 
+_Problem-Solving Therapy_ diberikan untuk membantu meningkatkan kemampuan klien penyalahguna Napza dalam menyelesaikan masalah secara efektif (Setiyani, Keliat & Mustikasari, 2021).
 
-###### **4. Intervensi Keperawatan** 
+- d. _Family Psychoeducation_ .
 
-Intervensi keperawatan pada klien penyalahguna Napza diberikan dengan pendekatan psikoterapi, diantaranya _cognitive-behavioural therapy, assertiveness training, problem-solving therapy, family psychoeducation_ . 
+_Family Psychoeducation_ merupakan terapi yang diberikan kepada keluarga sebagai support system bagi klien penyalahguna Napza. Tujuan pemberian _Family Psychoeducation_ adalah meningkatkan pengetahuan dan kemampuan keluarga dalam merawat klien. Peningkatan kemampuan keluarga dalam merawat klien dapat menjadi support bagi klien untuk tidak kambuh atau
 
-a. _Cognitive-Behavioural Therapy_ 
+kembali menyalahgunakan Napza.
 
-_Cognitive-Behavioural Therapy_ merupakan terapi yang diberikan pada klien penyalahguna Napza dengan membantu klien mengubah pikiran negatif yang muncul akibat zat sehingga klien tidak lagi menyalahgunakan Napza. 
+###### DAFTAR PUSTAKA
 
-- b. _Assertiveness Training_ 
+- Ahmad, Fitriani F., et al. (2024). _Pencegahan dan Penanggulangan Penyalahgunaan Napza_ . Edited by Suzanna, Suzanna, and Indria Hafizah. Purbalingga: Eureka Media Aksara
 
-_Assertiveness Training_ diberikan untuk membantu meningkatkan kemampuan komunikasi efektif, sehingga klien mampu meningkatkan kemampuan mengatakan “tidak” ketika diajak menggunakan Napza, mengatasi tekanan dari teman sebaya dan menurunkan konflik (Setiyani, Keliat, Mustikasari & Hardayati, 2024). 
+- Hartanti, L., Arbie, H., Kinasih, H. D., Oktavia, I. & Al-Haf **i** dz, M. A (Ed). (2022). Buku saku penatalaksanaan kedaruratan adiksi NAPZA di fasilitas kesehatan tingkat pertama (FKTP). Jakarta: Kementerian Kesehatan
 
-- c. _Problem-Solving Therapy_ 
+- Setiyani, A., Keliat, B. A. & Mustikasari. (2019). Pengaruh problem-solving therapy dan assertiveness training terhadap pencegahan kekambuhan pada remaja penyalahguna Napza. Tesis. Depok: Universitas Indonesia
 
-_Problem-Solving Therapy_ diberikan untuk membantu meningkatkan kemampuan klien penyalahguna Napza dalam menyelesaikan masalah secara efektif (Setiyani, Keliat & Mustikasari, 2021). 
+- Setiyani, A., Keliat, B. A., & Mustikasari (2021). An improvement in ability of adolescent drug users to solve problems through problem-solving therapy. _Enfermeria Clinica_ , _31_ , S400-S404. https://doi.org/10.1016/j.enfcli.2020.09.033
 
-- d. _Family Psychoeducation_ . 
+- Setiyani, A., Keliat, B., Mustikasari, M., & Hardayati, Y. (2024). Peningkatan Kemampuan Menolak Ajakan Irasional dengan Problem-Solving Therapy dan Assertiveness Training pada Remaja Penyalahguna NAPZA. _JPP (Jurnal Kesehatan Poltekkes Palembang)_ , _19_ (1), 86-92. https://doi.org/10.36086/ jpp.v19i1.2172
 
-_Family Psychoeducation_ merupakan terapi yang diberikan kepada keluarga sebagai support system bagi klien penyalahguna Napza. Tujuan pemberian _Family Psychoeducation_ adalah meningkatkan pengetahuan dan kemampuan keluarga dalam merawat klien. Peningkatan kemampuan keluarga dalam merawat klien dapat menjadi support bagi klien untuk tidak kambuh atau 
+- Stuart, G. W., Keliat, B. A. & Pasaribu, J. (Ed). (2023). Prinsip dan praktik keperawatan kesehatan jiwa Stuart. Edisi Indonesia ke 2. Singapura: Elsevier
 
-368 
+## BAB
 
-kembali menyalahgunakan Napza. 
+# TERAPI MODALITAS DALAM KEPERAWATAN 1 JIWA
 
-369 
+# 3
 
-###### **DAFTAR PUSTAKA** 
+###### Nathaya Enggar N, STr.Kep., Ns., M.Kep
 
-- Ahmad, Fitriani F., et al. (2024). _Pencegahan dan Penanggulangan Penyalahgunaan Napza_ . Edited by Suzanna, Suzanna, and Indria Hafizah. Purbalingga: Eureka Media Aksara 
+###### A. Pendahuluan
 
-- Hartanti, L., Arbie, H., Kinasih, H. D., Oktavia, I. & Al-Haf **i** dz, M. A (Ed). (2022). Buku saku penatalaksanaan kedaruratan adiksi NAPZA di fasilitas kesehatan tingkat pertama (FKTP). Jakarta: Kementerian Kesehatan 
+Terapi modalitas adalah berbagai metode intervensi terapeutik yang digunakan untuk mendukung proses penyembuhan, baik secara fisik maupun psikologis, melalui pendekatan non-invasif atau minimal invasif. Modalitas ini dapat melibatkan teknik fisik, kognitif, emosional, dan sosial, yang dirancang untuk mengatasi berbagai gangguan kesehatan atau meningkatkan kualitas hidup pasien. Menurut laporan oleh (Chiu, S. H., 2022). Terapi modalitas digunakan secara luas dalam bidang kesehatan untuk memenuhi kebutuhan spesifik pasien berdasarkan kondisi mereka. Banyak ahli dalam kesehatan jiwa yang mempunyai berbagai sudut pandang berbeda terhadap apa yang dimaksud gangguan jiwa dan bagaimana penanganan dalam gangguan jiwa. Perbedaan
 
-- Setiyani, A., Keliat, B. A. & Mustikasari. (2019). Pengaruh problem-solving therapy dan assertiveness training terhadap pencegahan kekambuhan pada remaja penyalahguna Napza. Tesis. Depok: Universitas Indonesia 
+pada pandangan tersebut tertuang dalam bentuk model konseptual kesehatan jiwa. Pandangan dari model psikoanalisa berbeda dengan pandangan model social, perilaku, eksistensial, medical berbeda pula dengan model stress-adaptasi. Masing-masing dari model memiliki pendekatan berbeda dalam terapi gangguan jiwa dan memiliki keunikan masing-masing. Berbagai pendekatan dalam penanganan pada klien gangguan jiwa tersebutlah yang dimaksud dengan terapi modalitas, walaupun dengan berbagai macam pendekatan yang dilakukan namun kunci utama pada terapi modalitas ini memiliki tujuan yang
 
-- Setiyani, A., Keliat, B. A., & Mustikasari (2021). An improvement in ability of adolescent drug users to solve problems through problem-solving therapy. _Enfermeria Clinica_ , _31_ , S400-S404. https://doi.org/10.1016/j.enfcli.2020.09.033 
+sama, yaitu mengubah perilaku klien gangguan jiwa dari maladaptif menjadi perilaku yang adaptif. Terapi modalitas merupakan terapi utama dalam keperawatan jiwa. Sebagai seorang terapis, perawat harus mampu mengubah perilaku maladaptif pasien menjadi perilaku yang adaptif serta meningkatkan potensi yang dimiliki pasien. Ada bermacam-macam terapi modalitas dalam keperawatan jiwa seperti terapi individu, terapi keluarga, terapi bermain, terapi lingkungan dan terapi aktivitas kelompok. Terapi modalitas dapat dilakukan secara individu maupun kelompok atau dengan memodifikasi lingkungan dengan cara mengubah seluruh lingkungan menjadi lingkungan yang terapeutik untuk klien, sehingga memberikan kesempatan klien untuk belajar dan mengubah perilaku dengan memfokuskan pada nilai terapeutik dalam aktivitas dan interaksi.
 
-- Setiyani, A., Keliat, B., Mustikasari, M., & Hardayati, Y. (2024). Peningkatan Kemampuan Menolak Ajakan Irasional dengan Problem-Solving Therapy dan Assertiveness Training pada Remaja Penyalahguna NAPZA. _JPP (Jurnal Kesehatan Poltekkes Palembang)_ , _19_ (1), 86-92. https://doi.org/10.36086/ jpp.v19i1.2172 
+###### B. Terapi Modalitas
 
-- Stuart, G. W., Keliat, B. A. & Pasaribu, J. (Ed). (2023). Prinsip dan praktik keperawatan kesehatan jiwa Stuart. Edisi Indonesia ke 2. Singapura: Elsevier 
+Terdapat beberapa terapi modalitas dalam keperawatan jiwa, yang akan kita bahas satu per satu dalam bab ini, berbagai terapi modalitas ini diberikan sesuai dengan kondisi dan kebutuhan dr klien, macammacam terapi modalitas dalam keperawatan jiwa antara lain:
 
-370 
+###### 1. Terapi Individu
 
-## **BAB** 
+Terapi individual adalah pendekatan pengobatan yang memenuhi kebutuhan spesifik pasien melalui interaksi langsung antara terapis dan klien. Pendekatan ini, dibandingkan dengan terapi kelompok, memungkinkan intervensi disesuaikan secara individual dengan kondisi individu masing-masing pasien, baik dari segi fisiknya maupun kedalaman kebutuhan emosional dan fisiknya. Terapi individu membangun hubungan terstruktur antara terapis dan
 
-# **TERAPI MODALITAS DALAM KEPERAWATAN 1 JIWA** 
+klien, dengan penekanan pada mendorong perubahan perilaku pada klien. Hubungannya berorientasi pada tujuan, mengejar tujuan pengobatan yang jelas, dan berkembang dalam langkah-langkah sistematis. Melalui
 
-# **3** 
+proses ini diharapkan akan tercapai perubahan perilaku yang sesuai dengan tujuan yang telah ditetapkan sebelumnya.
 
-###### **Nathaya Enggar N, STr.Kep., Ns., M.Kep** 
+Tujuan utama hubungan terstruktur dalam terapi individu adalah untuk membantu klien menyelesaikan konflik yang mereka hadapi. Selain itu, klien diharapkan mampu mengembangkan cara yang tepat untuk mengurangi tekanan psikologis yang mereka alami dan memenuhi kebutuhan dasar mereka. Tujuan terapi individu adalah:
 
-###### **A. Pendahuluan** 
+- **a. Meningkatkan Pemahaman Diri**
 
-Terapi modalitas adalah berbagai metode intervensi terapeutik yang digunakan untuk mendukung proses penyembuhan, baik secara fisik maupun psikologis, melalui pendekatan non-invasif atau minimal invasif. Modalitas ini dapat melibatkan teknik fisik, kognitif, emosional, dan sosial, yang dirancang untuk mengatasi berbagai gangguan kesehatan atau meningkatkan kualitas hidup pasien. Menurut laporan oleh (Chiu, S. H., 2022). Terapi modalitas digunakan secara luas dalam bidang kesehatan untuk memenuhi kebutuhan spesifik pasien berdasarkan kondisi mereka. Banyak ahli dalam kesehatan jiwa yang mempunyai berbagai sudut pandang berbeda terhadap apa yang dimaksud gangguan jiwa dan bagaimana penanganan dalam gangguan jiwa. Perbedaan 
+   - Pasien diajak untuk memahami akar masalah mereka, baik dari segi emosional maupun perilaku.
 
-371 
+- **b. Meningkatkan Koping Pasien** Terapi individu membantu pasien mengembangkan strategi yang lebih adaptif untuk menghadapi stres atau gangguan mental.
 
-pada pandangan tersebut tertuang dalam bentuk model konseptual kesehatan jiwa. Pandangan dari model psikoanalisa berbeda dengan pandangan model social, perilaku, eksistensial, medical berbeda pula dengan model stress-adaptasi. Masing-masing dari model memiliki pendekatan berbeda dalam terapi gangguan jiwa dan memiliki keunikan masing-masing. Berbagai pendekatan dalam penanganan pada klien gangguan jiwa tersebutlah yang dimaksud dengan terapi modalitas, walaupun dengan berbagai macam pendekatan yang dilakukan namun kunci utama pada terapi modalitas ini memiliki tujuan yang 
+- **c. Mengurangi Gejala Gangguan Jiwa** Terapi ini dapat membantu pasien mengelola gejala seperti depresi, kecemasan, atau perilaku impulsif.
 
-372 
+- **d. Meningkatkan Fungsi Sosial** Pasien dilatih untuk membangun hubungan interpersonal yang lebih sehat dan efektif.
 
-sama, yaitu mengubah perilaku klien gangguan jiwa dari maladaptif menjadi perilaku yang adaptif. Terapi modalitas merupakan terapi utama dalam keperawatan jiwa. Sebagai seorang terapis, perawat harus mampu mengubah perilaku maladaptif pasien menjadi perilaku yang adaptif serta meningkatkan potensi yang dimiliki pasien. Ada bermacam-macam terapi modalitas dalam keperawatan jiwa seperti terapi individu, terapi keluarga, terapi bermain, terapi lingkungan dan terapi aktivitas kelompok. Terapi modalitas dapat dilakukan secara individu maupun kelompok atau dengan memodifikasi lingkungan dengan cara mengubah seluruh lingkungan menjadi lingkungan yang terapeutik untuk klien, sehingga memberikan kesempatan klien untuk belajar dan mengubah perilaku dengan memfokuskan pada nilai terapeutik dalam aktivitas dan interaksi. 
+Beberapa terapi individu yaitu yang dapat diterapkan antara lain:
 
-###### **B. Terapi Modalitas** 
+- a. Cognitive Behavioral Therapy (CBT)
 
-Terdapat beberapa terapi modalitas dalam keperawatan jiwa, yang akan kita bahas satu per satu dalam bab ini, berbagai terapi modalitas ini diberikan sesuai dengan kondisi dan kebutuhan dr klien, macammacam terapi modalitas dalam keperawatan jiwa antara lain: 
+CBT adalah salah satu terapi individu yang paling banyak digunakan dalam terapi modalitas untuk gangguan jiwa. Pendekatan ini membantu pasien mengenali dan mengubah pola pikir serta perilaku yang tidak adaptif. Sebuah meta-analisis oleh (Wright, 2023) menyimpulkan bahwa CBT efektif dalam mengurangi gejala depresi dan kecemasan pada pasien individu, dengan tingkat
 
-###### **1. Terapi Individu** 
+keberhasilan yang lebih tinggi dibandingkan pendekatan umum lainnya.
 
-Terapi individual adalah pendekatan pengobatan yang memenuhi kebutuhan spesifik pasien melalui interaksi langsung antara terapis dan klien. Pendekatan ini, dibandingkan dengan terapi kelompok, memungkinkan intervensi disesuaikan secara individual dengan kondisi individu masing-masing pasien, baik dari segi fisiknya maupun kedalaman kebutuhan emosional dan fisiknya. Terapi individu membangun hubungan terstruktur antara terapis dan 
+- b. Terapi Mindfulness Berbasis Individu
 
-373 
+Mindfulness-based therapy adalah pendekatan individu yang mengajarkan pasien untuk fokus pada momen saat ini dengan cara yang tidak menghakimi. Terapi ini efektif untuk mengurangi stres, kecemasan, dan meningkatkan kualitas hidup. Menurut penelitian oleh (Sharma, S., 2023), mindfulness-based therapy yang diberikan secara individual lebih efektif dalam mengurangi gejala burnout pada tenaga kerja kesehatan dibandingkan terapi kelompok.
 
-klien, dengan penekanan pada mendorong perubahan perilaku pada klien. Hubungannya berorientasi pada tujuan, mengejar tujuan pengobatan yang jelas, dan berkembang dalam langkah-langkah sistematis. Melalui 
+- c. Terapi Seni (Art Therapy)
 
-374 
+Terapi seni adalah bentuk terapi ekspresif yang menggunakan seni visual sebagai media utama untuk membantu orang mengekspresikan emosi mereka, meningkatkan kepercayaan diri, dan mengatasi gangguan kesehatan mental. Dalam keperawatan psikiatri, terapi seni digunakan sebagai metode pelengkap intervensi lain untuk membantu pasien mengekspresikan pikiran dan perasaan yang sulit diungkapkan dengan kata-kata. Terapi seni adalah “pendekatan psikoterapi yang menggabungkan proses kreatif seni untuk meningkatkan kesejahteraan fisik, emosional, dan spiritual.” Terapi ini memungkinkan pasien untuk mengkomunikasikan pengalaman batin mereka melalui gambar, lukisan, dan karya seni lainnya. (Art American Therapy, 2023).
 
-proses ini diharapkan akan tercapai perubahan perilaku yang sesuai dengan tujuan yang telah ditetapkan sebelumnya. 
+- d. Terapi Musik
 
-Tujuan utama hubungan terstruktur dalam terapi individu adalah untuk membantu klien menyelesaikan konflik yang mereka hadapi. Selain itu, klien diharapkan mampu mengembangkan cara yang tepat untuk mengurangi tekanan psikologis yang mereka alami dan memenuhi kebutuhan dasar mereka. Tujuan terapi individu adalah: 
+Terapi musik adalah bentuk perawatan yang menggunakan unsur-unsur musik – mendengarkan, memainkan, menyanyikan, dan menggubah musik – untuk mendukung kesejahteraan mental dan emosional pasien. Dalam keperawatan psikiatri,
 
-- **a. Meningkatkan Pemahaman Diri** 
+terapi musik digunakan sebagai bagian dari pendekatan perawatan untuk membantu pasien mengekspresikan emosi, mengurangi stres, memperbaiki suasana hati, dan mengembangkan keterampilan mengatasi masalah. Bagi penderita depresi, musik dengan tempo lambat dan
 
-   - Pasien diajak untuk memahami akar masalah mereka, baik dari segi emosional maupun perilaku. 
+melodi yang menenangkan dapat membantu meringankan gejala depresi dan memperbaiki suasana hati. Terapi musik dapat membantu meningkatkan interaksi sosial, mengurangi gejala negatif seperti isolasi, dan memberikan struktur pada aktivitas harian pasien. Mendengarkan musik relaksasi dapat membantu pasien merasa lebih tenang, mengurangi kecemasan dan meningkatkan fokus. Musik membantu pasien mengakses emosi yang tertekan, mengatasi trauma, dan mengurangi kilas balik yang menyakitkan (Bensimon, M., 2023).
 
-- **b. Meningkatkan Koping Pasien** Terapi individu membantu pasien mengembangkan strategi yang lebih adaptif untuk menghadapi stres atau gangguan mental. 
+###### 2. Terapi Lingkungan
 
-- **c. Mengurangi Gejala Gangguan Jiwa** Terapi ini dapat membantu pasien mengelola gejala seperti depresi, kecemasan, atau perilaku impulsif. 
+Terapi mitral atau terapi berbasis lingkungan adalah pendekatan pengobatan yang menggunakan lingkungan fisik dan sosial untuk mendukung pemulihan individu dengan gangguan mental. Konsep ini didasarkan pada prinsip bahwa lingkungan yang mendukung, terstruktur, dan aman membantu individu mengembangkan keterampilan, meningkatkan kesehatan mental mereka, dan mempercepat proses pemulihan. Terapi lingkungan sering diberikan di rumah sakit jiwa, fasilitas rehabilitasi, atau sebagai bagian dari program rawat inap. (Gee, 2023). Terapi lingkungan adalah terapi yang dilakukan dengan cara mengubah, mengatur, atau memodifikasi lingkungan untuk mengubah perilaku pasien dari perilaku maladaptif menjadi perilaku adaptif. Proses terapi dilakukan dengan mengubah seluruh lingkungan menjadi lingkungan terapeutik bagi klien. Dalam lingkungan terapeutik, klien memiliki kesempatan untuk belajar dan mengubah perilaku mereka dengan berfokus pada nilai terapeutik dari aktivitas dan interaksi.
 
-- **d. Meningkatkan Fungsi Sosial** Pasien dilatih untuk membangun hubungan interpersonal yang lebih sehat dan efektif. 
+Terapi ambeien memberikan kesempatan dan dukungan bagi klien untuk berkembang menjadi individu yang mandiri. Dengan terapi lingkungan, klien mempelajari keterampilan baru seperti: B. Mematuhi peraturan yang berlaku. Selain itu, klien belajar mengenali harapan yang disepakati bersama untuk lingkungan, menghadapi dan
 
-Beberapa terapi individu yaitu yang dapat diterapkan antara lain: 
+mengatasi tekanan teman sebaya, dan berinteraksi dengan orang lain. Tujuan utama terapi lingkungan adalah untuk meningkatkan keterampilan komunikasi dan pengambilan keputusan klien dan akhirnya meningkatkan harga diri klien. Selain itu, terapi lingkungan mengajarkan pasien untuk beradaptasi dengan lingkungan baru di luar rumah sakit, seperti di rumah, di tempat kerja, atau di masyarakat. Mitoterapi merupakan pendekatan terapi penting untuk mendukung pemulihan pasien dengan gangguan mental. Dengan menciptakan lingkungan yang aman, mendukung, dan terstruktur, terapi ini membantu pasien mengembangkan keterampilan, meningkatkan kesehatan mental, dan mendorong pemulihan. Temuan penelitian saat ini terus menunjukkan efektivitas terapi lingkungan di banyak lingkungan klinis.
 
-- a. Cognitive Behavioral Therapy (CBT) 
+###### 3. Terapi Biologis
 
-CBT adalah salah satu terapi individu yang paling banyak digunakan dalam terapi modalitas untuk gangguan jiwa. Pendekatan ini membantu pasien mengenali dan mengubah pola pikir serta perilaku yang tidak adaptif. Sebuah meta-analisis oleh (Wright, 2023) menyimpulkan bahwa CBT efektif dalam mengurangi gejala depresi dan kecemasan pada pasien individu, dengan tingkat 
+Terapi biologis adalah pendekatan medis untuk mengobati gangguan mental yang menggunakan obatobatan psikotropika, terapi elektrokonvulsif (ECT), stimulasi otak, dan intervensi biologis lainnya untuk mengubah fungsi biologis tubuh. Terapi ini melibatkan pengendalian dan perubahan. Pendekatan ini didasarkan pada teori bahwa gangguan kejiwaan sering kali memiliki komponen neurobiologis, seperti ketidakseimbangan neurotransmitter, gangguan sirkuit otak, dan faktor genetik. (Stahl, 2023). Penerapan terapi biologis atau somatik didasarkan pada model medis yang memandang gangguan mental sebagai penyakit. Perspektif model ini berbeda dari model konseptual terapeutik lainnya karena memandang gangguan kejiwaan sebagai gangguan psikologis semata dan tidak memperhitungkan adanya kelainan patofisiologis.
 
-375 
+Proses pengobatan dilakukan dengan melakukan penilaian khusus dan mengelompokkan gejala menjadi sindrom tertentu. Perilaku abnormal diduga disebabkan oleh perubahan biokimia tertentu. Jenis terapi biologis untuk gangguan kejiwaan:
 
-keberhasilan yang lebih tinggi dibandingkan pendekatan umum lainnya. 
+###### a. Farmakologi
 
-376 
+Obat-obatan psikotropika adalah bentuk terapi biologis yang paling umum digunakan. Mereka dirancang untuk memodulasi neurotransmitter otak, seperti serotonin, dopamin, dan norepinefrin, yang berperan dalam regulasi suasana hati, perilaku, dan fungsi kognitif. Farmakologi memainkan peran penting dalam keperawatan jiwa sebagai terapi utama atau pendukung dalam mengelola gangguan mental. Pemahaman mendalam tentang jenis obat, mekanisme kerja, efek samping, dan pemantauan terapi sangat penting bagi perawat jiwa untuk memberikan perawatan yang aman dan efektif. Kategori utama dalam penggolongan obat (Cipriani, A., 2023) :
 
-- b. Terapi Mindfulness Berbasis Individu 
+- 1) Antidepresan
 
-Mindfulness-based therapy adalah pendekatan individu yang mengajarkan pasien untuk fokus pada momen saat ini dengan cara yang tidak menghakimi. Terapi ini efektif untuk mengurangi stres, kecemasan, dan meningkatkan kualitas hidup. Menurut penelitian oleh (Sharma, S., 2023), mindfulness-based therapy yang diberikan secara individual lebih efektif dalam mengurangi gejala burnout pada tenaga kerja kesehatan dibandingkan terapi kelompok. 
+   - a) Indikasi: Depresi, gangguan kecemasan, gangguan obsesif-kompulsif (OCD), dan PTSD.
 
-- c. Terapi Seni (Art Therapy) 
+   - b) Mekanisme Kerja: Obat ini meningkatkan kadar neurotransmitter seperti serotonin, norepinefrin, atau dopamin di otak.
 
-Terapi seni adalah bentuk terapi ekspresif yang menggunakan seni visual sebagai media utama untuk membantu orang mengekspresikan emosi mereka, meningkatkan kepercayaan diri, dan mengatasi gangguan kesehatan mental. Dalam keperawatan psikiatri, terapi seni digunakan sebagai metode pelengkap intervensi lain untuk membantu pasien mengekspresikan pikiran dan perasaan yang sulit diungkapkan dengan kata-kata. Terapi seni adalah “pendekatan psikoterapi yang menggabungkan proses kreatif seni untuk meningkatkan kesejahteraan fisik, emosional, dan spiritual.” Terapi ini memungkinkan pasien untuk mengkomunikasikan pengalaman batin mereka melalui gambar, lukisan, dan karya seni lainnya. (Art American Therapy, 2023). 
+   - c) Jenis-Jenis:
 
-- d. Terapi Musik 
+      - (1) Selective Serotonin Reuptake Inhibitors (SSRIs) seperti fluoxetine, sertraline.
 
-Terapi musik adalah bentuk perawatan yang menggunakan unsur-unsur musik – mendengarkan, memainkan, menyanyikan, dan menggubah musik – untuk mendukung kesejahteraan mental dan emosional pasien. Dalam keperawatan psikiatri, 
+      - (2) Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs) seperti venlafaxine, duloxetine.
 
-377 
+      - (3) Tricyclic Antidepressants (TCAs) seperti amitriptyline.
 
-terapi musik digunakan sebagai bagian dari pendekatan perawatan untuk membantu pasien mengekspresikan emosi, mengurangi stres, memperbaiki suasana hati, dan mengembangkan keterampilan mengatasi masalah. Bagi penderita depresi, musik dengan tempo lambat dan 
+      - (4) Monoamine Oxidase Inhibitors (MAOIs) seperti phenelzine.
 
-378 
+- 2) Antipsikotik
 
-melodi yang menenangkan dapat membantu meringankan gejala depresi dan memperbaiki suasana hati. Terapi musik dapat membantu meningkatkan interaksi sosial, mengurangi gejala negatif seperti isolasi, dan memberikan struktur pada aktivitas harian pasien. Mendengarkan musik relaksasi dapat membantu pasien merasa lebih tenang, mengurangi kecemasan dan meningkatkan fokus. Musik membantu pasien mengakses emosi yang tertekan, mengatasi trauma, dan mengurangi kilas balik yang menyakitkan (Bensimon, M., 2023). 
+   - a) Indikasi: Skizofrenia, gangguan bipolar, psikosis akut, dan gangguan delusi.
 
-###### **2. Terapi Lingkungan** 
+- b) Mekanisme Kerja: Menghambat reseptor dopamin (D2) di otak, sehingga mengurangi gejala psikosis.
 
-Terapi mitral atau terapi berbasis lingkungan adalah pendekatan pengobatan yang menggunakan lingkungan fisik dan sosial untuk mendukung pemulihan individu dengan gangguan mental. Konsep ini didasarkan pada prinsip bahwa lingkungan yang mendukung, terstruktur, dan aman membantu individu mengembangkan keterampilan, meningkatkan kesehatan mental mereka, dan mempercepat proses pemulihan. Terapi lingkungan sering diberikan di rumah sakit jiwa, fasilitas rehabilitasi, atau sebagai bagian dari program rawat inap. (Gee, 2023). Terapi lingkungan adalah terapi yang dilakukan dengan cara mengubah, mengatur, atau memodifikasi lingkungan untuk mengubah perilaku pasien dari perilaku maladaptif menjadi perilaku adaptif. Proses terapi dilakukan dengan mengubah seluruh lingkungan menjadi lingkungan terapeutik bagi klien. Dalam lingkungan terapeutik, klien memiliki kesempatan untuk belajar dan mengubah perilaku mereka dengan berfokus pada nilai terapeutik dari aktivitas dan interaksi. 
+c) Jenis-Jenis:
 
-379 
+- (1) Antipsikotik tipikal (generasi pertama) seperti haloperidol, chlorpromazine.
 
-Terapi ambeien memberikan kesempatan dan dukungan bagi klien untuk berkembang menjadi individu yang mandiri. Dengan terapi lingkungan, klien mempelajari keterampilan baru seperti: B. Mematuhi peraturan yang berlaku. Selain itu, klien belajar mengenali harapan yang disepakati bersama untuk lingkungan, menghadapi dan 
+- (2) Antipsikotik atipikal (generasi kedua) seperti risperidone, olanzapine, aripiprazole.
 
-380 
+- d) Efek Samping: Sedasi, peningkatan berat badan, sindrom metabolik, atau gejala ekstrapiramidal.
 
-mengatasi tekanan teman sebaya, dan berinteraksi dengan orang lain. Tujuan utama terapi lingkungan adalah untuk meningkatkan keterampilan komunikasi dan pengambilan keputusan klien dan akhirnya meningkatkan harga diri klien. Selain itu, terapi lingkungan mengajarkan pasien untuk beradaptasi dengan lingkungan baru di luar rumah sakit, seperti di rumah, di tempat kerja, atau di masyarakat. Mitoterapi merupakan pendekatan terapi penting untuk mendukung pemulihan pasien dengan gangguan mental. Dengan menciptakan lingkungan yang aman, mendukung, dan terstruktur, terapi ini membantu pasien mengembangkan keterampilan, meningkatkan kesehatan mental, dan mendorong pemulihan. Temuan penelitian saat ini terus menunjukkan efektivitas terapi lingkungan di banyak lingkungan klinis. 
+- 3) Mood Stabilizers a) Indikasi: Gangguan bipolar, episode mania, atau depresi bipolar.
 
-###### **3. Terapi Biologis** 
+   - b) Mekanisme Kerja: Menstabilkan aktivitas neurotransmitter di otak untuk mengontrol mood ekstrem.
 
-Terapi biologis adalah pendekatan medis untuk mengobati gangguan mental yang menggunakan obatobatan psikotropika, terapi elektrokonvulsif (ECT), stimulasi otak, dan intervensi biologis lainnya untuk mengubah fungsi biologis tubuh. Terapi ini melibatkan pengendalian dan perubahan. Pendekatan ini didasarkan pada teori bahwa gangguan kejiwaan sering kali memiliki komponen neurobiologis, seperti ketidakseimbangan neurotransmitter, gangguan sirkuit otak, dan faktor genetik. (Stahl, 2023). Penerapan terapi biologis atau somatik didasarkan pada model medis yang memandang gangguan mental sebagai penyakit. Perspektif model ini berbeda dari model konseptual terapeutik lainnya karena memandang gangguan kejiwaan sebagai gangguan psikologis semata dan tidak memperhitungkan adanya kelainan patofisiologis. 
+   - c) Jenis-Jenis:
 
-381 
+- (1) Lithium (gold standard untuk gangguan bipolar).
 
-Proses pengobatan dilakukan dengan melakukan penilaian khusus dan mengelompokkan gejala menjadi sindrom tertentu. Perilaku abnormal diduga disebabkan oleh perubahan biokimia tertentu. Jenis terapi biologis untuk gangguan kejiwaan: 
+- (2) Antikonvulsan seperti valproate, lamotrigine, carbamazepine.
 
-382 
+- 4) Anxiolytics dan Hipnotik
 
-###### **a. Farmakologi** 
+   - a) Indikasi: Gangguan kecemasan, insomnia, serangan panik.
 
-Obat-obatan psikotropika adalah bentuk terapi biologis yang paling umum digunakan. Mereka dirancang untuk memodulasi neurotransmitter otak, seperti serotonin, dopamin, dan norepinefrin, yang berperan dalam regulasi suasana hati, perilaku, dan fungsi kognitif. Farmakologi memainkan peran penting dalam keperawatan jiwa sebagai terapi utama atau pendukung dalam mengelola gangguan mental. Pemahaman mendalam tentang jenis obat, mekanisme kerja, efek samping, dan pemantauan terapi sangat penting bagi perawat jiwa untuk memberikan perawatan yang aman dan efektif. Kategori utama dalam penggolongan obat (Cipriani, A., 2023) : 
+   - b) Mekanisme Kerja: Meningkatkan aktivitas GABA (asam gamma-aminobutirat), neurotransmitter yang memiliki efek menenangkan pada otak.
 
-- 1) Antidepresan 
+   - c) Jenis-Jenis: (1) Benzodiazepines seperti diazepam, lorazepam, alprazolam.
 
-   - a) Indikasi: Depresi, gangguan kecemasan, gangguan obsesif-kompulsif (OCD), dan PTSD. 
+      - (2) Non-benzodiazepines seperti buspirone (untuk kecemasan) dan zolpidem (untuk insomnia).
 
-   - b) Mekanisme Kerja: Obat ini meningkatkan kadar neurotransmitter seperti serotonin, norepinefrin, atau dopamin di otak. 
+   - d) Efek Samping: Ketergantungan, sedasi,
 
-   - c) Jenis-Jenis: 
+###### penurunan fungsi kognitif.
 
-      - (1) Selective Serotonin Reuptake Inhibitors (SSRIs) seperti fluoxetine, sertraline. 
+- 5) Psikostimulan dan Obat untuk ADHD
 
-      - (2) Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs) seperti venlafaxine, duloxetine. 
+   - a) Indikasi: Gangguan pemusatan perhatian dan hiperaktivitas (ADHD).
 
-      - (3) Tricyclic Antidepressants (TCAs) seperti amitriptyline. 
+   - b) Mekanisme Kerja: Meningkatkan pelepasan dopamin dan norepinefrin di otak.
 
-      - (4) Monoamine Oxidase Inhibitors (MAOIs) seperti phenelzine. 
+###### c) Jenis-Jenis:
 
-- 2) Antipsikotik 
+- (1) Metilfenidat (Ritalin).
 
-   - a) Indikasi: Skizofrenia, gangguan bipolar, psikosis akut, dan gangguan delusi. 
+- (2) Amfetamin (Adderall)
 
-383 
+- (3) Non-stimulant seperti atomoxetine.
 
-- b) Mekanisme Kerja: Menghambat reseptor dopamin (D2) di otak, sehingga mengurangi gejala psikosis. 
+###### b. Terapi Elektrokonvulsif (ECT)
 
-384 
+ECT dianggap sebagai salah satu perawatan paling efektif untuk penyakit mental tertentu, terutama depresi berat. Saat merawat pasien dengan gangguan mental, terapi ECT memiliki tingkat keberhasilan 70-90%. Sebelum stimulasi listrik diberikan, pasien menerima anestesi umum untuk memastikan mereka tidak merasakan sakit atau ketidaknyamanan selama prosedur. Obat anestesi seperti propofol atau thiopental sering digunakan. Relaksan otot, seperti suksinilkolin, akan diberikan untuk mencegah kejang tubuh yang tidak terkendali dan meminimalkan risiko cedera. Denyut listrik berintensitas rendah dikirimkan untuk menginduksi kejang otak yang berlangsung sekitar 30 hingga 60 detik. ECT biasanya diberikan selama enam hingga 12 sesi, dua hingga tiga kali seminggu, tergantung pada kondisi pasien. (Wilkinson, 2023).
 
-c) Jenis-Jenis: 
+###### c. Stimulasi Otak Dalam (Deep Brain Stimulation-DBS)
 
-- (1) Antipsikotik tipikal (generasi pertama) seperti haloperidol, chlorpromazine. 
+DBS melibatkan penempatan elektroda di area otak tertentu untuk memodulasi aktivitas otak. Pendekatan ini digunakan untuk pasien dengan gangguan obsesif-kompulsif (OCD) yang parah, depresi terus-menerus, dan gangguan lain yang tidak merespons pengobatan tradisional. Stimulasi otak dalam (DBS) dapat memberikan perbaikan signifikan bagi pasien dengan gangguan obsesif-kompulsif parah yang tidak merespons pengobatan standar. (Lipsman and et al, 2022).
 
-- (2) Antipsikotik atipikal (generasi kedua) seperti risperidone, olanzapine, aripiprazole. 
+###### 4. Terapi Kognitif
 
-- d) Efek Samping: Sedasi, peningkatan berat badan, sindrom metabolik, atau gejala ekstrapiramidal. 
+Terapi kognitif berasumsi bahwa gangguan perilaku disebabkan oleh keyakinan dan pola pikir klien yang tidak akurat. Oleh karena itu, salah satu prinsip terapi ini adalah
 
-- 3) Mood Stabilizers a) Indikasi: Gangguan bipolar, episode mania, atau depresi bipolar. 
+mengubah perilaku dengan mengubah pola pikir dan keyakinan. Fokus perawatannya adalah untuk membantu klien mengevaluasi kembali keyakinan, nilai, dan harapan mereka dan bergerak menuju pembentukan perubahan kognitif. Terapi kognitif (CT) adalah pendekatan psikoterapi yang berfokus pada mengidentifikasi, menilai, dan mengubah pola pikir negatif dan disfungsi kognitif yang berkontribusi terhadap gangguan mental. Dikembangkan oleh Aaron T. Menurut Beck, terapi ini didasarkan pada asumsi bahwa pola pikir seseorang mempengaruhi emosi dan perilaku mereka. Dengan mengubah pola pikir maladaptif, pasien dapat meningkatkan kesehatan emosional mereka dan mengurangi gejala gangguan mental. Tujuan dari terapi kognitif adalah:
 
-   - b) Mekanisme Kerja: Menstabilkan aktivitas neurotransmitter di otak untuk mengontrol mood ekstrem. 
+- a. Mengembangkan pola berpikir yang rasional. Mengubah pola berpikir tak rasional yang sering mengakibatkan gangguan perilaku menjadi pola berpikir rasional berdasarkan fakta dan informasi yang aktual.
 
-   - c) Jenis-Jenis: 
+- b. Membiasakan diri selalu menggunakan cara berfikir realita dalam menanggapi setiap stimulus sehingga terhindar dari distorsi pikiran.
 
-- (1) Lithium (gold standard untuk gangguan bipolar). 
+- c. Membentuk perilaku baru dengan pesan internal. Perilaku dimodifikasi dengan terlebih dahulu mengubah pola berpikir.
 
-- (2) Antikonvulsan seperti valproate, lamotrigine, carbamazepine. 
+###### 5. Terapi Keluarga
 
-- 4) Anxiolytics dan Hipnotik 
+Terapi keluarga adalah pendekatan psikoterapi yang melibatkan anggota keluarga dalam proses perawatan untuk membantu pasien dengan gangguan mental. Pendekatan ini berfokus pada dinamika interpersonal dalam keluarga dan bagaimana interaksi ini mempengaruhi atau mendukung proses pemulihan
 
-   - a) Indikasi: Gangguan kecemasan, insomnia, serangan panik. 
+pasien. Terapi keluarga sering digunakan untuk meningkatkan komunikasi, meningkatkan dukungan emosional, dan meminimalkan konflik yang dapat memperburuk kondisi pasien. Terapi keluarga melibatkan identifikasi semua masalah keluarga yang diketahui, membantu setiap anggota keluarga mengidentifikasi
 
-   - b) Mekanisme Kerja: Meningkatkan aktivitas GABA (asam gamma-aminobutirat), neurotransmitter yang memiliki efek menenangkan pada otak. 
+penyebab masalah dan bagaimana setiap anggota keluarga berkontribusi terhadap terjadinya masalah, dan menjaga integritas keluarga. Mencari solusi untuk memperbaiki atau memulihkan hubungan keluarga. Ia berfungsi sebagaimana mestinya. (Carr, 2023).
 
-   - c) Jenis-Jenis: (1) Benzodiazepines seperti diazepam, lorazepam, alprazolam. 
+Proses terapi keluarga terdiri dari tiga fase: Fase 1 (kesepakatan), Fase 2 (pekerjaan), dan Fase 3 (kesimpulan). Pada tahap pertama, hubungan kepercayaan dibangun antara perawat dan pasien, masalah keluarga diidentifikasi, dan tujuan perawatan ditetapkan bersama. Pada tahap kedua, tahap aktivitas okupasi, perawat berfungsi sebagai terapis dan mendukung keluarga dalam mengubah pola interaksi antar anggota keluarga, meningkatkan keterampilan setiap anggota keluarga, dan mengeksplorasi batasan dan kesepakatan dalam keluarga. Hal ini pernah terjadi sebelumnya. Tahap terakhir menandai berakhirnya terapi keluarga. Pada tahap akhir, keluarga dapat menjawab pertanyaan apa pun yang muncul dan menyelesaikan masalah apa pun yang muncul. Anggota keluarga diharapkan terus memberikan perawatan.
 
-      - (2) Non-benzodiazepines seperti buspirone (untuk kecemasan) dan zolpidem (untuk insomnia). 
+###### 6. Terapi Aktivitas Kelompok
 
-   - d) Efek Samping: Ketergantungan, sedasi, 
+Terapi aktivitas kelompok adalah perawatan yang melibatkan sekelompok pasien dalam aktivitas terstruktur untuk meningkatkan keterampilan sosial, keterampilan komunikasi, dan kesehatan mental mereka. Tujuan terapi ini adalah untuk menciptakan pengalaman bersama yang mendukung proses pemulihan pasien dengan gangguan mental. Kegiatan yang dilaksanakan dapat meliputi diskusi kelompok, bermain peran, seni, olahraga, atau kegiatan lain yang bertujuan untuk meningkatkan fungsi emosional dan sosial. (Yalom and Leszcz, 2023). Tujuan dari Terapi
 
-385 
+Aktivitas Kelompok antara lain:
 
-###### penurunan fungsi kognitif. 
+###### a. Meningkatkan Interaksi Sosial
 
-- 5) Psikostimulan dan Obat untuk ADHD 
+Pasien dilatih untuk berinteraksi dengan anggota kelompok lain, yang membantu mereka mengatasi isolasi sosial.
 
-   - a) Indikasi: Gangguan pemusatan perhatian dan hiperaktivitas (ADHD). 
+###### b. Meningkatkan Dukungan Emosional
 
-   - b) Mekanisme Kerja: Meningkatkan pelepasan dopamin dan norepinefrin di otak. 
+Terapi ini memberikan ruang bagi pasien untuk berbagi pengalaman dan mendapat dukungan dari orang lain dengan kondisi serupa.
 
-386 
+###### c. Mengembangkan Keterampilan Koping
 
-###### c) Jenis-Jenis: 
+   - Pasien belajar teknik koping baru dari pengalaman anggota kelompok lain atau dari kegiatan yang dilakukan.
 
-- (1) Metilfenidat (Ritalin). 
+- **d. Meningkatkan Fungsi Kognitif dan Emosional** Aktivitas kelompok dapat meningkatkan kemampuan berpikir logis, mengelola emosi, dan membangun kepercayaan diri.
 
-- (2) Amfetamin (Adderall) 
+Beberapa terapi aktivitas kelompok yang ada:
 
-- (3) Non-stimulant seperti atomoxetine. 
+a. Terapi Aktivitas Kelompok Stimulasi Persepsi
 
-###### **b. Terapi Elektrokonvulsif (ECT)** 
+Stimulasi sensorik dalam terapi aktivitas kelompok (GAT) adalah jenis terapi yang menggunakan aktivitas sebagai stimulus pengalaman dan mengambil bentuk pencocokan sensorik atau pemecahan masalah alternatif. Fokus terapi aktivitas kelompok dengan stimulasi sensorik adalah untuk mendukung pasien yang menderita disorientasi. Terapi ini sangat efektif untuk pasien dengan gangguan sensorik. Halusinasi, penarikan diri sosial, persepsi realitas yang menyimpang, kurangnya spontanitas dan ide. Hanya pasien yang kooperatif, sehat secara fisik, dan mampu berkomunikasi secara verbal yang akan berpartisipasi dalam kegiatan terapi ini. Terapi Aktivitas Kelompok Sosialisasi.
 
-ECT dianggap sebagai salah satu perawatan paling efektif untuk penyakit mental tertentu, terutama depresi berat. Saat merawat pasien dengan gangguan mental, terapi ECT memiliki tingkat keberhasilan 70-90%. Sebelum stimulasi listrik diberikan, pasien menerima anestesi umum untuk memastikan mereka tidak merasakan sakit atau ketidaknyamanan selama prosedur. Obat anestesi seperti propofol atau thiopental sering digunakan. Relaksan otot, seperti suksinilkolin, akan diberikan untuk mencegah kejang tubuh yang tidak terkendali dan meminimalkan risiko cedera. Denyut listrik berintensitas rendah dikirimkan untuk menginduksi kejang otak yang berlangsung sekitar 30 hingga 60 detik. ECT biasanya diberikan selama enam hingga 12 sesi, dua hingga tiga kali seminggu, tergantung pada kondisi pasien. (Wilkinson, 2023). 
+Terapi aktivitas kelompok sosial adalah jenis psikoterapi yang bertujuan untuk meningkatkan keterampilan interaksi sosial pasien melalui partisipasi dalam aktivitas kelompok. Fokus utama
 
-###### **c. Stimulasi Otak Dalam (Deep Brain Stimulation-DBS)** 
+terapi ini adalah membantu pasien mengembangkan keterampilan sosial, mengatasi isolasi sosial, dan meningkatkan hubungan interpersonal. Terapi ini sering digunakan untuk pasien yang menderita penyakit mental seperti skizofrenia, depresi, gangguan kecemasan, dan gangguan bipolar.
 
-DBS melibatkan penempatan elektroda di area otak tertentu untuk memodulasi aktivitas otak. Pendekatan ini digunakan untuk pasien dengan gangguan obsesif-kompulsif (OCD) yang parah, depresi terus-menerus, dan gangguan lain yang tidak merespons pengobatan tradisional. Stimulasi otak dalam (DBS) dapat memberikan perbaikan signifikan bagi pasien dengan gangguan obsesif-kompulsif parah yang tidak merespons pengobatan standar. (Lipsman and et al, 2022). 
+Terapi Aktivitas Kelompok (TAK) terdiri dari 4 fase tahapan:
 
-387 
+- a. Fase Pra Kelompok:
 
-###### **4. Terapi Kognitif** 
+Fase ini dimulai dengan membuat tujuan terapi, menentukan leader, jumlah anggota, kriteria anggota, tempat dan waktu kegiatan serta media yang digunakan. Jumlah anggota pada terapi kelompok biasanya 7-8 orang. Sedangkan jumlah minimum 4 dan maksimum 10. Kriteria anggota yang da mengikuti terapi aktivitas kelompok adalah: sudah terdiagnosa baik medis maupun keperawatan, tidak terlalu gelisah, tidak agresif, serta tidak terdiagnosa dengan waham.
 
-Terapi kognitif berasumsi bahwa gangguan perilaku disebabkan oleh keyakinan dan pola pikir klien yang tidak akurat. Oleh karena itu, salah satu prinsip terapi ini adalah 
+- b. Fase Awal Kelompok
 
-388 
+Fase ini ditandai dengan timbulnya ansietas karena masuknya anggota kelompok, dan peran baru. fase ini terbagi atas tiga fase, yaitu orientasi, konflik, dan kohesif.
 
-mengubah perilaku dengan mengubah pola pikir dan keyakinan. Fokus perawatannya adalah untuk membantu klien mengevaluasi kembali keyakinan, nilai, dan harapan mereka dan bergerak menuju pembentukan perubahan kognitif. Terapi kognitif (CT) adalah pendekatan psikoterapi yang berfokus pada mengidentifikasi, menilai, dan mengubah pola pikir negatif dan disfungsi kognitif yang berkontribusi terhadap gangguan mental. Dikembangkan oleh Aaron T. Menurut Beck, terapi ini didasarkan pada asumsi bahwa pola pikir seseorang mempengaruhi emosi dan perilaku mereka. Dengan mengubah pola pikir maladaptif, pasien dapat meningkatkan kesehatan emosional mereka dan mengurangi gejala gangguan mental. Tujuan dari terapi kognitif adalah: 
+   - 1) Tahap orientasi Pada fase ini anggota mulai mencoba mengembangkan sistem sosial masing- masing, leader menunjukkan rencana terapi dan menyepakati kontrak dengan anggota.
 
-- a. Mengembangkan pola berpikir yang rasional. Mengubah pola berpikir tak rasional yang sering mengakibatkan gangguan perilaku menjadi pola berpikir rasional berdasarkan fakta dan informasi yang aktual. 
+   - 2) Tahap konflik Merupakan masa sulit dalam proses kelompok. Pemimpin perlu memfasilitasi ungkapan perasaan, baik positif maupun negatif dan membantu kelompok mengenali penyebab konflik. Serta mencegah perilaku perilaku yang tidak produktif
 
-- b. Membiasakan diri selalu menggunakan cara berfikir realita dalam menanggapi setiap stimulus sehingga terhindar dari distorsi pikiran. 
+   - 3) Tahap kohesif Anggota kelompok merasa bebas membuka diri tentang informasi dan lebih intim satu sama lain.
 
-- c. Membentuk perilaku baru dengan pesan internal. Perilaku dimodifikasi dengan terlebih dahulu mengubah pola berpikir. 
+- c. Fase Kerja Kelompok
 
-###### **5. Terapi Keluarga** 
+Pada fase ini, kelompok sudah menjadi tim. Kelompok menjadi stabil dan realistis. Pada akhir fase ini, anggota kelompok menyadari produktivitas dan kemampuan yang bertambah disertai percaya diri dan kemandirian
 
-Terapi keluarga adalah pendekatan psikoterapi yang melibatkan anggota keluarga dalam proses perawatan untuk membantu pasien dengan gangguan mental. Pendekatan ini berfokus pada dinamika interpersonal dalam keluarga dan bagaimana interaksi ini mempengaruhi atau mendukung proses pemulihan 
+###### d. Fase Terminasi
 
-389 
+Fase ini ditAndai oleh perasaan puas dan pengalaman kelompok akan digunakan secara individual pada kehidupan sehari-hari. Terminasi dapat bersifat sementara (temporal) atau akhir.
 
-pasien. Terapi keluarga sering digunakan untuk meningkatkan komunikasi, meningkatkan dukungan emosional, dan meminimalkan konflik yang dapat memperburuk kondisi pasien. Terapi keluarga melibatkan identifikasi semua masalah keluarga yang diketahui, membantu setiap anggota keluarga mengidentifikasi 
+###### 7. Terapi Perilaku
 
-390 
+Terapi perilaku adalah pendekatan terapeutik yang bertujuan untuk membantu individu mengubah perilaku yang maladaptif atau tidak sehat melalui intervensi berbasis bukti. Dalam keperawatan jiwa, terapi perilaku sering digunakan untuk membantu pasien dengan gangguan jiwa seperti depresi, kecemasan, gangguan obsesif-kompulsif (OCD), skizofrenia, dan gangguan lainnya. Terapi ini berfokus pada hubungan antara pikiran, emosi, dan perilaku, serta memberikan strategi praktis untuk mengubah pola perilaku yang merugikan (Kazdin, 2023).
 
-penyebab masalah dan bagaimana setiap anggota keluarga berkontribusi terhadap terjadinya masalah, dan menjaga integritas keluarga. Mencari solusi untuk memperbaiki atau memulihkan hubungan keluarga. Ia berfungsi sebagaimana mestinya. (Carr, 2023). 
+Terapi perilaku (behavior therapy) adalah pendekatan psikoterapi yang berfokus pada modifikasi perilaku maladaptif melalui prinsip-prinsip pembelajaran, seperti penguatan positif, desensitisasi, dan paparan bertahap. Pendekatan ini sangat efektif dalam menangani gangguan jiwa seperti gangguan kecemasan, depresi, PTSD, OCD, dan skizofrenia. Menurut(M G Craske, 2023), terapi perilaku berbasis bukti telah menunjukkan efektivitas tinggi dalam membantu pasien mengelola gejala gangguan jiwa dengan pendekatan praktis dan terstruktur.
 
-Proses terapi keluarga terdiri dari tiga fase: Fase 1 (kesepakatan), Fase 2 (pekerjaan), dan Fase 3 (kesimpulan). Pada tahap pertama, hubungan kepercayaan dibangun antara perawat dan pasien, masalah keluarga diidentifikasi, dan tujuan perawatan ditetapkan bersama. Pada tahap kedua, tahap aktivitas okupasi, perawat berfungsi sebagai terapis dan mendukung keluarga dalam mengubah pola interaksi antar anggota keluarga, meningkatkan keterampilan setiap anggota keluarga, dan mengeksplorasi batasan dan kesepakatan dalam keluarga. Hal ini pernah terjadi sebelumnya. Tahap terakhir menandai berakhirnya terapi keluarga. Pada tahap akhir, keluarga dapat menjawab pertanyaan apa pun yang muncul dan menyelesaikan masalah apa pun yang muncul. Anggota keluarga diharapkan terus memberikan perawatan. 
+###### 8. Terapi Bermain
 
-###### **6. Terapi Aktivitas Kelompok** 
+Terapi bermain digunakan karena diyakini bahwa anak-anak berkomunikasi lebih baik melalui permainan daripada melalui ekspresi verbal. Melalui bermain, pengasuh dapat menilai tingkat
 
-Terapi aktivitas kelompok adalah perawatan yang melibatkan sekelompok pasien dalam aktivitas terstruktur untuk meningkatkan keterampilan sosial, keterampilan komunikasi, dan kesehatan mental mereka. Tujuan terapi ini adalah untuk menciptakan pengalaman bersama yang mendukung proses pemulihan pasien dengan gangguan mental. Kegiatan yang dilaksanakan dapat meliputi diskusi kelompok, bermain peran, seni, olahraga, atau kegiatan lain yang bertujuan untuk meningkatkan fungsi emosional dan sosial. (Yalom and Leszcz, 2023). Tujuan dari Terapi 
+perkembangan dan keadaan emosional anak, mengembangkan hipotesis diagnostik, dan menerapkan intervensi untuk mengatasi masalah anak.
 
-391 
+Prinsip terapi bermain meliputi membangun hubungan yang hangat dengan anak, mencerminkan emosi anak dalam bermain, mempercayai bahwa anak dapat
 
-Aktivitas Kelompok antara lain: 
+memecahkan masalah, dan menafsirkan perilaku anak. Terapi bermain diindikasikan untuk anak-anak yang menderita depresi, kecemasan, atau menjadi korban penganiayaan (pembunuhan). Terapi bermain juga direkomendasikan bagi pasien dewasa yang menderita stres pascatrauma atau gangguan identitas disosiatif, serta mereka yang pernah mengalami pelecehan.
 
-###### **a. Meningkatkan Interaksi Sosial** 
+###### DAFTAR PUSTAKA
 
-Pasien dilatih untuk berinteraksi dengan anggota kelompok lain, yang membantu mereka mengatasi isolasi sosial. 
+- Art American Therapy (2023) ‘Association Definition of Art Therapy in Mental Health Practice’, _Journal of Art Therapy_ , 40(1), pp. 1–10.
 
-392 
+- Bensimon, M. (2023) ‘Music Therapy in PTSD Treatment: Evidence and Applications.’, _Trauma-Informed Care Journal_ , 28(3), pp. 56–73.
 
-###### **b. Meningkatkan Dukungan Emosional** 
+- Carr, A. (2023) ‘Family Therapy: Concepts, Process, and Practice.’, _Journal of Family Therapy_ , 45(1), pp. 10–25.
 
-Terapi ini memberikan ruang bagi pasien untuk berbagi pengalaman dan mendapat dukungan dari orang lain dengan kondisi serupa. 
+- Chiu, S. H. (2022) ‘Modalities in Modern Healthcare: Applications and Benefits’, _Journal of Holistic Health_ , 45(3), pp. 201–213.
 
-###### **c. Mengembangkan Keterampilan Koping** 
+- Cipriani, A. (2023) ‘Comparative Efficacy of Antidepressants: A Network Meta-Analysis.’, _The Lancet Psychiatry_ , 10(1), pp. 1–14.
 
-   - Pasien belajar teknik koping baru dari pengalaman anggota kelompok lain atau dari kegiatan yang dilakukan. 
+- Davis (2022) ‘The Role of Individualized Therapy in Modern Rehabilitation: A Patient-Centered Approach’, _Journal of Therapy and Practice_ , 36(210–225).
 
-- **d. Meningkatkan Fungsi Kognitif dan Emosional** Aktivitas kelompok dapat meningkatkan kemampuan berpikir logis, mengelola emosi, dan membangun kepercayaan diri. 
+- Gee, B. (2023) ‘Environmental Therapy: Creating Healing Spaces for Mental Health Recovery’, _Journal of Psychiatric Rehabilitation_ , 45(2), pp. 102-118.
 
-Beberapa terapi aktivitas kelompok yang ada: 
+- Kazdin, A.E. (2023) ‘Behavior Therapy: Evidence-Based Approaches to Changing Behavior’, _Clinical Psychology Review_ , 45(1), pp. 14–29.
 
-a. Terapi Aktivitas Kelompok Stimulasi Persepsi 
+- Kellner (2023) ‘Electroconvulsive Therapy for TreatmentResistant Depression: Efficacy and Safety’, _Journal of Clinical Psychiatry_ , 84(4), pp. 2023–2441.
 
-Stimulasi sensorik dalam terapi aktivitas kelompok (GAT) adalah jenis terapi yang menggunakan aktivitas sebagai stimulus pengalaman dan mengambil bentuk pencocokan sensorik atau pemecahan masalah alternatif. Fokus terapi aktivitas kelompok dengan stimulasi sensorik adalah untuk mendukung pasien yang menderita disorientasi. Terapi ini sangat efektif untuk pasien dengan gangguan sensorik. Halusinasi, penarikan diri sosial, persepsi realitas yang menyimpang, kurangnya spontanitas dan ide. Hanya pasien yang kooperatif, sehat secara fisik, dan mampu berkomunikasi secara verbal yang akan berpartisipasi dalam kegiatan terapi ini. Terapi Aktivitas Kelompok Sosialisasi. 
+- Lipsman, N. and et al (2022) ‘Deep Brain Stimulation for Treatment-Resistant OCD: Outcomes and Innovations’,
 
-Terapi aktivitas kelompok sosial adalah jenis psikoterapi yang bertujuan untuk meningkatkan keterampilan interaksi sosial pasien melalui partisipasi dalam aktivitas kelompok. Fokus utama 
+_Brain Stimulation Journal_ , 15(3), pp. 456–467.
 
-393 
+- M G Craske (2023) ‘Advances in Behavior Therapy for Mental Health Disorders: Evidence-Based Approaches.’, _Journal of Clinical Psychology_ , 89(1), pp. 45-62.
 
-terapi ini adalah membantu pasien mengembangkan keterampilan sosial, mengatasi isolasi sosial, dan meningkatkan hubungan interpersonal. Terapi ini sering digunakan untuk pasien yang menderita penyakit mental seperti skizofrenia, depresi, gangguan kecemasan, dan gangguan bipolar. 
+- Sharma, S. (2023) ‘Effectiveness of Individualized Mindfulness Therapy in Reducing Burnout: A Randomized Controlled Trial’, _Journal of Occupational Health Psychology_ , 28(2), pp. 123–134.
 
-394 
+- Stahl, S.M. (2023) _Psychopharmacology: Neurobiological Foundations and Applications in Psychiatry_ . Cambridge University Press.
 
-Terapi Aktivitas Kelompok (TAK) terdiri dari 4 fase tahapan: 
+- Wilkinson, S.T. (2023) ‘Electroconvulsive Therapy Versus Pharmacotherapy: A Comparative Study on TreatmentResistant Depression.’, _The American Journal of Psychiatry_ , 180(3), pp. 245–258.
 
-- a. Fase Pra Kelompok: 
+- Wright (2023) ‘Cognitive Behavioral Therapy for Anxiety and Depression: A Systematic Review and Meta-Analysis’, _Journal of Mental Health_ , 45 (1)(1), pp. 34–52.
 
-Fase ini dimulai dengan membuat tujuan terapi, menentukan leader, jumlah anggota, kriteria anggota, tempat dan waktu kegiatan serta media yang digunakan. Jumlah anggota pada terapi kelompok biasanya 7-8 orang. Sedangkan jumlah minimum 4 dan maksimum 10. Kriteria anggota yang da mengikuti terapi aktivitas kelompok adalah: sudah terdiagnosa baik medis maupun keperawatan, tidak terlalu gelisah, tidak agresif, serta tidak terdiagnosa dengan waham. 
+- Yalom, I.D. and Leszcz, M. (2023) ‘The Theory and Practice of Group Psychotherapy’, _Journal of Group Dynamics_ , 29(1), pp. 12–27.
 
-- b. Fase Awal Kelompok 
+## BAB
 
-Fase ini ditandai dengan timbulnya ansietas karena masuknya anggota kelompok, dan peran baru. fase ini terbagi atas tiga fase, yaitu orientasi, konflik, dan kohesif. 
+# MANAJEMEN KRISIS DALAM KEPERAWATAN 1 JIWA 4
 
-   - 1) Tahap orientasi Pada fase ini anggota mulai mencoba mengembangkan sistem sosial masing- masing, leader menunjukkan rencana terapi dan menyepakati kontrak dengan anggota. 
+###### Ns. Dhia Diana Fitriani, S.Kep., M.Kep
 
-   - 2) Tahap konflik Merupakan masa sulit dalam proses kelompok. Pemimpin perlu memfasilitasi ungkapan perasaan, baik positif maupun negatif dan membantu kelompok mengenali penyebab konflik. Serta mencegah perilaku perilaku yang tidak produktif 
+###### A. Pendahuluan
 
-   - 3) Tahap kohesif Anggota kelompok merasa bebas membuka diri tentang informasi dan lebih intim satu sama lain. 
+Krisis kesehatan jiwa merupakan situasi dimana terjadi kegawatdaruratan psikiatri saat perilaku pasien dapat menimbulkan risiko menyakiti diri sendiri, penyedia layanan kesehatan, atau orang lain dengan kriteria yang dapat mengancam nyawa, menyebabkan kematian, atau memiliki potensi bahaya yang tinggi, sehingga memerlukan penanganan yang cepat (NAMI, 2018; Wath, 2024; Yusuf et al., 2015).
 
-- c. Fase Kerja Kelompok 
+Untuk mencegah kondisi pasien yang mengalami kegawatdaruratan tersebut membahayakan keselamatan dirinya maupun orang lain, perawat, sebagai profesi yang berada di garis depan pelayanan kesehatan, diharapkan dapat memberikan penanganan yang cepat dan tepat dengan menerapkan prinsip-prinsip asuhan keperawatan
 
-395 
+dalam situasi kegawatdaruratan psikiatri. (Kurniawati, 2022; Yuliani et al., 2023). Penanganan yang dapat dilakukan perawat yaitu manajemen krisis.
 
-Pada fase ini, kelompok sudah menjadi tim. Kelompok menjadi stabil dan realistis. Pada akhir fase ini, anggota kelompok menyadari produktivitas dan kemampuan yang bertambah disertai percaya diri dan kemandirian 
+Manajemen krisis merupakan bagian penting dari keperawatan jiwa (Parkes, 2024). Tujuan utama dari penilaian dan perawatan manajemen individu yang mengalami krisis kesehatan jiwa adalah untuk memastikan bahwa pasien dalam kondisi stabil secara medis, melakukan penilaian keselamatan, mengurangi tekanan pada pasien, dan memberikan hasil yang memuaskan bagi pasien (Zeller & Christensen, 2021).
 
-396 
+Pemahaman tentang konsep krisis, jenis-jenis krisis, serta teknik-teknik intervensi dalam manajemen krisis sangat penting bagi tenaga keperawatan jiwa dalam memberikan perawatan yang berkualitas. Oleh karena itu, materi ini sangat diperlukan untuk memastikan bahwa perawat dapat menjalankan perannya secara efektif dalam menangani situasi krisis yang melibatkan individu dengan gangguan kesehatan jiwa.
 
-###### d. Fase Terminasi 
+###### B. Tujuan
 
-Fase ini ditAndai oleh perasaan puas dan pengalaman kelompok akan digunakan secara individual pada kehidupan sehari-hari. Terminasi dapat bersifat sementara (temporal) atau akhir. 
+Manajemen krisis keperawatan jiwa adalah metode jangka pendek yang digunakan oleh perawat untuk membantu pasien yang sedang mengalami krisis (Vasiljević et al., 2022). Manajemen krisis adalah intervensi yang dilakukan secara aktif oleh perawat dan tim kesehatan lainnya untuk mengatasi perilaku pasien yang tidak terkendali dan membahayakan keselamatan diri sendiri, orang lain, serta lingkungan sekitar.
 
-###### **7. Terapi Perilaku** 
+Kondisi kegawatdaruratan jiwa yang membutuhkan manajemen krisis meliputi: percobaan bunuh diri, perilaku kekerasan, delirium tremens, stupor, dan situasi darurat yang berkaitan dengan obat-obatan (Gnanapragasam et al., 2021). Manajemen krisis memerlukan penilaian yang tepat, jaminan keamanan, serta perhatian segera kepada klien. Selain itu, perlu dilakukan evaluasi risiko terkait tindakan kekerasan, kehilangan kendali, agresi, melukai diri, bunuh diri, atau pembunuhan (Subekti & O’Brien, 2013).
 
-Terapi perilaku adalah pendekatan terapeutik yang bertujuan untuk membantu individu mengubah perilaku yang maladaptif atau tidak sehat melalui intervensi berbasis bukti. Dalam keperawatan jiwa, terapi perilaku sering digunakan untuk membantu pasien dengan gangguan jiwa seperti depresi, kecemasan, gangguan obsesif-kompulsif (OCD), skizofrenia, dan gangguan lainnya. Terapi ini berfokus pada hubungan antara pikiran, emosi, dan perilaku, serta memberikan strategi praktis untuk mengubah pola perilaku yang merugikan (Kazdin, 2023). 
+###### C. Penilaian
 
-Terapi perilaku (behavior therapy) adalah pendekatan psikoterapi yang berfokus pada modifikasi perilaku maladaptif melalui prinsip-prinsip pembelajaran, seperti penguatan positif, desensitisasi, dan paparan bertahap. Pendekatan ini sangat efektif dalam menangani gangguan jiwa seperti gangguan kecemasan, depresi, PTSD, OCD, dan skizofrenia. Menurut(M G Craske, 2023), terapi perilaku berbasis bukti telah menunjukkan efektivitas tinggi dalam membantu pasien mengelola gejala gangguan jiwa dengan pendekatan praktis dan terstruktur. 
+Penanganan kegawatdaruratan jiwa memerlukan penilaian yang tepat, memastikan keselamatan, memberikan perhatian segera kepada pasien, serta melakukan penilaian terhadap potensi kekerasan,
 
-###### **8. Terapi Bermain** 
+hilangnya kontrol diri, agresi, bahaya menyakiti diri sendiri, serta kemungkinan bunuh diri atau kekerasan terhadap orang lain. Dalam situasi kegawatdaruratan psikiatri, penanganan medis umumnya difokuskan pada pengelolaan perilaku dan gejala. Proses pengobatan dilakukan secara bersamaan dengan penilaian (jika
 
-Terapi bermain digunakan karena diyakini bahwa anak-anak berkomunikasi lebih baik melalui permainan daripada melalui ekspresi verbal. Melalui bermain, pengasuh dapat menilai tingkat 
+pengobatan dapat dilakukan). Konsultasi pertama tidak hanya untuk mengumpulkan informasi diagnostik yang diperlukan, tetapi juga untuk memberikan terapi (Rokayah & Indarna, 2023). Penilaian tingkat kedaruratan pasien yang membutuhkan manajemen krisis dapat menggunakan Skala _General Adaptive Function_ (GAF) dengan rentang skor 1–30 skala GAF. Kondisi pasien dikaji setiap sif dengan menggunakan skor GAF (Yusuf et al., 2015).
 
-397 
-
-perkembangan dan keadaan emosional anak, mengembangkan hipotesis diagnostik, dan menerapkan intervensi untuk mengatasi masalah anak. 
-
-Prinsip terapi bermain meliputi membangun hubungan yang hangat dengan anak, mencerminkan emosi anak dalam bermain, mempercayai bahwa anak dapat 
-
-398 
-
-memecahkan masalah, dan menafsirkan perilaku anak. Terapi bermain diindikasikan untuk anak-anak yang menderita depresi, kecemasan, atau menjadi korban penganiayaan (pembunuhan). Terapi bermain juga direkomendasikan bagi pasien dewasa yang menderita stres pascatrauma atau gangguan identitas disosiatif, serta mereka yang pernah mengalami pelecehan. 
-
-399 
-
-###### **DAFTAR PUSTAKA** 
-
-- Art American Therapy (2023) ‘Association Definition of Art Therapy in Mental Health Practice’, _Journal of Art Therapy_ , 40(1), pp. 1–10. 
-
-- Bensimon, M. (2023) ‘Music Therapy in PTSD Treatment: Evidence and Applications.’, _Trauma-Informed Care Journal_ , 28(3), pp. 56–73. 
-
-- Carr, A. (2023) ‘Family Therapy: Concepts, Process, and Practice.’, _Journal of Family Therapy_ , 45(1), pp. 10–25. 
-
-- Chiu, S. H. (2022) ‘Modalities in Modern Healthcare: Applications and Benefits’, _Journal of Holistic Health_ , 45(3), pp. 201–213. 
-
-- Cipriani, A. (2023) ‘Comparative Efficacy of Antidepressants: A Network Meta-Analysis.’, _The Lancet Psychiatry_ , 10(1), pp. 1–14. 
-
-- Davis (2022) ‘The Role of Individualized Therapy in Modern Rehabilitation: A Patient-Centered Approach’, _Journal of Therapy and Practice_ , 36(210–225). 
-
-- Gee, B. (2023) ‘Environmental Therapy: Creating Healing Spaces for Mental Health Recovery’, _Journal of Psychiatric Rehabilitation_ , 45(2), pp. 102-118. 
-
-- Kazdin, A.E. (2023) ‘Behavior Therapy: Evidence-Based Approaches to Changing Behavior’, _Clinical Psychology Review_ , 45(1), pp. 14–29. 
-
-- Kellner (2023) ‘Electroconvulsive Therapy for TreatmentResistant Depression: Efficacy and Safety’, _Journal of Clinical Psychiatry_ , 84(4), pp. 2023–2441. 
-
-- Lipsman, N. and et al (2022) ‘Deep Brain Stimulation for Treatment-Resistant OCD: Outcomes and Innovations’, 
-
-400 
-
-_Brain Stimulation Journal_ , 15(3), pp. 456–467. 
-
-401 
-
-- M G Craske (2023) ‘Advances in Behavior Therapy for Mental Health Disorders: Evidence-Based Approaches.’, _Journal of Clinical Psychology_ , 89(1), pp. 45-62. 
-
-- Sharma, S. (2023) ‘Effectiveness of Individualized Mindfulness Therapy in Reducing Burnout: A Randomized Controlled Trial’, _Journal of Occupational Health Psychology_ , 28(2), pp. 123–134. 
-
-- Stahl, S.M. (2023) _Psychopharmacology: Neurobiological Foundations and Applications in Psychiatry_ . Cambridge University Press. 
-
-- Wilkinson, S.T. (2023) ‘Electroconvulsive Therapy Versus Pharmacotherapy: A Comparative Study on TreatmentResistant Depression.’, _The American Journal of Psychiatry_ , 180(3), pp. 245–258. 
-
-- Wright (2023) ‘Cognitive Behavioral Therapy for Anxiety and Depression: A Systematic Review and Meta-Analysis’, _Journal of Mental Health_ , 45 (1)(1), pp. 34–52. 
-
-- Yalom, I.D. and Leszcz, M. (2023) ‘The Theory and Practice of Group Psychotherapy’, _Journal of Group Dynamics_ , 29(1), pp. 12–27. 
-
-402 
-
-## **BAB** 
-
-# **MANAJEMEN KRISIS DALAM KEPERAWATAN 1 JIWA 4** 
-
-###### **Ns. Dhia Diana Fitriani, S.Kep., M.Kep** 
-
-###### **A. Pendahuluan** 
-
-Krisis kesehatan jiwa merupakan situasi dimana terjadi kegawatdaruratan psikiatri saat perilaku pasien dapat menimbulkan risiko menyakiti diri sendiri, penyedia layanan kesehatan, atau orang lain dengan kriteria yang dapat mengancam nyawa, menyebabkan kematian, atau memiliki potensi bahaya yang tinggi, sehingga memerlukan penanganan yang cepat (NAMI, 2018; Wath, 2024; Yusuf et al., 2015). 
-
-Untuk mencegah kondisi pasien yang mengalami kegawatdaruratan tersebut membahayakan keselamatan dirinya maupun orang lain, perawat, sebagai profesi yang berada di garis depan pelayanan kesehatan, diharapkan dapat memberikan penanganan yang cepat dan tepat dengan menerapkan prinsip-prinsip asuhan keperawatan 
-
-403 
-
-dalam situasi kegawatdaruratan psikiatri. (Kurniawati, 2022; Yuliani et al., 2023). Penanganan yang dapat dilakukan perawat yaitu manajemen krisis. 
-
-Manajemen krisis merupakan bagian penting dari keperawatan jiwa (Parkes, 2024). Tujuan utama dari penilaian dan perawatan manajemen individu yang mengalami krisis kesehatan jiwa adalah untuk memastikan bahwa pasien dalam kondisi stabil secara medis, melakukan penilaian keselamatan, mengurangi tekanan pada pasien, dan memberikan hasil yang memuaskan bagi pasien (Zeller & Christensen, 2021). 
-
-404 
-
-Pemahaman tentang konsep krisis, jenis-jenis krisis, serta teknik-teknik intervensi dalam manajemen krisis sangat penting bagi tenaga keperawatan jiwa dalam memberikan perawatan yang berkualitas. Oleh karena itu, materi ini sangat diperlukan untuk memastikan bahwa perawat dapat menjalankan perannya secara efektif dalam menangani situasi krisis yang melibatkan individu dengan gangguan kesehatan jiwa. 
-
-###### **B. Tujuan** 
-
-Manajemen krisis keperawatan jiwa adalah metode jangka pendek yang digunakan oleh perawat untuk membantu pasien yang sedang mengalami krisis (Vasiljević et al., 2022). Manajemen krisis adalah intervensi yang dilakukan secara aktif oleh perawat dan tim kesehatan lainnya untuk mengatasi perilaku pasien yang tidak terkendali dan membahayakan keselamatan diri sendiri, orang lain, serta lingkungan sekitar. 
-
-Kondisi kegawatdaruratan jiwa yang membutuhkan manajemen krisis meliputi: percobaan bunuh diri, perilaku kekerasan, delirium tremens, stupor, dan situasi darurat yang berkaitan dengan obat-obatan (Gnanapragasam et al., 2021). Manajemen krisis memerlukan penilaian yang tepat, jaminan keamanan, serta perhatian segera kepada klien. Selain itu, perlu dilakukan evaluasi risiko terkait tindakan kekerasan, kehilangan kendali, agresi, melukai diri, bunuh diri, atau pembunuhan (Subekti & O’Brien, 2013). 
-
-###### **C. Penilaian** 
-
-Penanganan kegawatdaruratan jiwa memerlukan penilaian yang tepat, memastikan keselamatan, memberikan perhatian segera kepada pasien, serta melakukan penilaian terhadap potensi kekerasan, 
-
-405 
-
-hilangnya kontrol diri, agresi, bahaya menyakiti diri sendiri, serta kemungkinan bunuh diri atau kekerasan terhadap orang lain. Dalam situasi kegawatdaruratan psikiatri, penanganan medis umumnya difokuskan pada pengelolaan perilaku dan gejala. Proses pengobatan dilakukan secara bersamaan dengan penilaian (jika 
-
-406 
-
-pengobatan dapat dilakukan). Konsultasi pertama tidak hanya untuk mengumpulkan informasi diagnostik yang diperlukan, tetapi juga untuk memberikan terapi (Rokayah & Indarna, 2023). Penilaian tingkat kedaruratan pasien yang membutuhkan manajemen krisis dapat menggunakan Skala _General Adaptive Function_ (GAF) dengan rentang skor 1–30 skala GAF. Kondisi pasien dikaji setiap sif dengan menggunakan skor GAF (Yusuf et al., 2015). 
-
-**Tabel 14.1** Kategori Skala _General Adaptive Function_ (GAF) 
+**Tabel 14.1** Kategori Skala _General Adaptive Function_ (GAF)
 
 |**Nilai**|**Keterangan**|
 |---|---|
-|Skor 11-20|Terdapat risiko untuk melukai diri sendiri<br>atau orang lain (seperti percobaan bunuh|
-||diri tanpa kejelasan tujuan kematian,<br>tindakan kekerasan yang sering dilakukan,<br>atau kegembiraan manik) ATAU terkadang<br>kesulitan dalam menjaga perawatan diri<br>yang minimal (seperti mengusap feses)|
-||ATAU gangguan yang jelas dalam<br>komunikasi (seperti kebanyakan ucapan<br>yangtidak koheren atau membisu).|
-|Skor 1-10|Risiko melukai diri sendiri atau orang lain<br>yang terus-menerus dan parah (seperti|
-||kekerasan<br>yang<br>berulang)<br>ATAU|
-||ketidakmampuan yang berkelanjutan<br>untuk menjaga kebersihan pribadi yang<br>minimal ATAU percobaan bunuh diri yang<br>serius tanpa harapan kematian yang<br>jelas.|
+|Skor 11-20|Terdapat risiko untuk melukai diri sendiri atau orang lain (seperti percobaan bunuh|
+||diri tanpa kejelasan tujuan kematian, tindakan kekerasan yang sering dilakukan, atau kegembiraan manik) ATAU terkadang kesulitan dalam menjaga perawatan diri yang minimal (seperti mengusap feses)|
+||ATAU gangguan yang jelas dalam komunikasi (seperti kebanyakan ucapan yangtidak koheren atau membisu).|
+|Skor 1-10|Risiko melukai diri sendiri atau orang lain yang terus-menerus dan parah (seperti|
+||kekerasan yang berulang) ATAU|
+||ketidakmampuan yang berkelanjutan untuk menjaga kebersihan pribadi yang minimal ATAU percobaan bunuh diri yang serius tanpa harapan kematian yang jelas.|
 
+Keperawatan memberikan intervensi kepada pasien dengan fokus pada respons, sehingga pasien dikategorikan berdasarkan skor Respons Umum Fungsi Adaptif (RUFA) atau General Adaptive Function Response (GAFR), yang
 
+merupakan modifikasi dari skor GAF. Hal ini karena keperawatan menggunakan pendekatan respons manusia dalam memberikan asuhan sesuai dengan fungsi respons yang adaptif (Stuart & Laraia, 2005).
 
-Keperawatan memberikan intervensi kepada pasien dengan fokus pada respons, sehingga pasien dikategorikan berdasarkan skor Respons Umum Fungsi Adaptif (RUFA) atau General Adaptive Function Response (GAFR), yang 
+###### D. Intervensi Manajemen Krisis
 
-407 
+Pada situasi krisis, ketika pasien mengalami ledakan emosi yang intens, sangat mungkin pasien akan melakukan tindakan kekerasan yang dapat membahayakan dirinya sendiri, orang lain, maupun lingkungan sekitar. Intervensi manajemen krisis yang dilakukan untuk setting kedaruratan psikiatri antara lain (Garriga et al., 2016; Knox & Holloman, 2012; Maramis, 2009; Maramis & Maramis, 2012; Riba & Ravindranath, 2012; Sadock & V.A, 2012; Stuart, 2013):
 
-merupakan modifikasi dari skor GAF. Hal ini karena keperawatan menggunakan pendekatan respons manusia dalam memberikan asuhan sesuai dengan fungsi respons yang adaptif (Stuart & Laraia, 2005). 
+1. Manipulasi Lingkungan
 
-408 
+Manipulasi lingkungan dalam penanganan kegawatdaruratan psikiatri bertujuan untuk menjaga keselamatan pasien dan orang-orang di sekitarnya. Hal ini merujuk pada upaya atau tindakan yang dilakukan untuk mengubah atau mengatur kondisi lingkungan sekitar seseorang yang sedang mengalami gangguan jiwa atau situasi kegawatdaruratan psikologis, agar individu tersebut merasa lebih aman, nyaman, dan dapat mengurangi atau mengendalikan kecemasan, ketegangan, atau potensi bahaya. Tujuan manipulasi lingkungan adalah untuk menciptakan kondisi yang dapat mengurangi stres dan memfasilitasi proses pemulihan mental. Dalam konteks kegawatdaruratan jiwa, manipulasi lingkungan ini dapat meliputi:
 
-###### **D. Intervensi Manajemen Krisis** 
+- a. Penciptaan suasana yang tenang dan terkendali Misalnya dengan mengurangi suara bising, pencahayaan yang terlalu terang, atau gangguan lain yang bisa memperburuk keadaan mental pasien.
 
-Pada situasi krisis, ketika pasien mengalami ledakan emosi yang intens, sangat mungkin pasien akan melakukan tindakan kekerasan yang dapat membahayakan dirinya sendiri, orang lain, maupun lingkungan sekitar. Intervensi manajemen krisis yang dilakukan untuk setting kedaruratan psikiatri antara lain (Garriga et al., 2016; Knox & Holloman, 2012; Maramis, 2009; Maramis & Maramis, 2012; Riba & Ravindranath, 2012; Sadock & V.A, 2012; Stuart, 2013): 
+- b. Pengaturan ruang fisik Mengatur ruang agar lebih aman dan meminimalkan risiko cedera atau kekerasan, serta memberikan privasi jika diperlukan.
 
-1. Manipulasi Lingkungan 
+- c. Pemberian dukungan sosial atau emosional
 
-Manipulasi lingkungan dalam penanganan kegawatdaruratan psikiatri bertujuan untuk menjaga keselamatan pasien dan orang-orang di sekitarnya. Hal ini merujuk pada upaya atau tindakan yang dilakukan untuk mengubah atau mengatur kondisi lingkungan sekitar seseorang yang sedang mengalami gangguan jiwa atau situasi kegawatdaruratan psikologis, agar individu tersebut merasa lebih aman, nyaman, dan dapat mengurangi atau mengendalikan kecemasan, ketegangan, atau potensi bahaya. Tujuan manipulasi lingkungan adalah untuk menciptakan kondisi yang dapat mengurangi stres dan memfasilitasi proses pemulihan mental. Dalam konteks kegawatdaruratan jiwa, manipulasi lingkungan ini dapat meliputi: 
+Memastikan ada kehadiran tenaga medis atau orang yang dapat memberikan rasa aman atau mendengarkan perasaan pasien.
 
-- a. Penciptaan suasana yang tenang dan terkendali Misalnya dengan mengurangi suara bising, pencahayaan yang terlalu terang, atau gangguan lain yang bisa memperburuk keadaan mental pasien. 
+2. _Verbal De-escalation_
 
-- b. Pengaturan ruang fisik Mengatur ruang agar lebih aman dan meminimalkan risiko cedera atau kekerasan, serta memberikan privasi jika diperlukan. 
+Penggunaan teknik komunikasi yang efektif untuk meredakan atau menurunkan ketegangan emosional dan perilaku agresif atau mengancam pada seseorang yang mengalami krisis mental atau emosional. Tujuannya adalah untuk mencegah situasi menjadi lebih buruk, menghindari konflik fisik, dan membantu individu yang terlibat merasa lebih tenang dan aman. Dalam konteks kegawatdaruratan jiwa, _verbal deescalation_ meliputi:
 
-- c. Pemberian dukungan sosial atau emosional 
+   - a. Penggunaan bahasa yang tenang dan sopan Berbicara dengan suara yang lembut dan tenang untuk membantu mengurangi kecemasan atau ketegangan.
 
-409 
+   - b. Menjaga jarak fisik yang aman Menghindari terlalu dekat dengan individu yang sedang cemas atau marah, untuk mengurangi potensi ancaman.
 
-Memastikan ada kehadiran tenaga medis atau orang yang dapat memberikan rasa aman atau mendengarkan perasaan pasien. 
+   - c. Menghindari konfrontasi atau perdebatan Tidak melawan atau mempertanyakan secara langsung perilaku atau perasaan mereka yang sedang terlibat dalam krisis.
 
-410 
+   - d. Menggunakan kalimat yang menenangkan Seperti "Saya di sini untuk membantu," atau "Mari kita coba tenang dan bicarakan ini bersama."
 
-2. _Verbal De-escalation_ 
+3. Farmakoterapi
 
-Penggunaan teknik komunikasi yang efektif untuk meredakan atau menurunkan ketegangan emosional dan perilaku agresif atau mengancam pada seseorang yang mengalami krisis mental atau emosional. Tujuannya adalah untuk mencegah situasi menjadi lebih buruk, menghindari konflik fisik, dan membantu individu yang terlibat merasa lebih tenang dan aman. Dalam konteks kegawatdaruratan jiwa, _verbal deescalation_ meliputi: 
+Dalam kegawatdaruratan jiwa, penggunaan obat injeksi sering kali diperlukan untuk memberikan efek cepat pada pasien yang mengalami gejala akut atau situasi krisis. Obat injeksi ini dapat diberikan untuk mengendalikan gejala psikotik, kecemasan ekstrem, atau perilaku agresif yang membahayakan. Pemberian obat injeksi perlu dilakukan dengan pengawasan yang hati-hati untuk menghindari efek samping atau reaksi
 
-   - a. Penggunaan bahasa yang tenang dan sopan Berbicara dengan suara yang lembut dan tenang untuk membantu mengurangi kecemasan atau ketegangan. 
+buruk lainnya. Dalam beberapa kasus, obat injeksi dapat diberikan bersama-sama, misalnya, antipsikotik (seperti haloperidol) dengan benzodiazepin (seperti lorazepam), untuk menenangkan pasien yang mengalami agitasi atau kekerasan.
 
-   - b. Menjaga jarak fisik yang aman Menghindari terlalu dekat dengan individu yang sedang cemas atau marah, untuk mengurangi potensi ancaman. 
+###### 4. Isolasi ( _seclusion_ );
 
-   - c. Menghindari konfrontasi atau perdebatan Tidak melawan atau mempertanyakan secara langsung perilaku atau perasaan mereka yang sedang terlibat dalam krisis. 
+Isolasi adalah tindakan pengasingan di mana pasien ditempatkan di ruangan terpisah untuk mencegah pasien melarikan diri dan melukai diri sendiri atau orang lain. Ruangan yang digunakan merupakan tempat yang aman dan mudah untuk dilakukan tindakan keperawatan. Prosedur dalam melakukan isolasi ( _seclusion_ ):
 
-   - d. Menggunakan kalimat yang menenangkan Seperti "Saya di sini untuk membantu," atau "Mari kita coba tenang dan bicarakan ini bersama." 
+   - a. Pengawasan Ketat Selama periode isolasi, pasien harus terus diawasi dengan ketat oleh staf medis atau keperawatan untuk memastikan keselamatan mereka, serta untuk memantau kondisi fisik dan mental pasien.
 
-3. Farmakoterapi 
+   - b. Kenyamanan dan Keamanan Ruang isolasi harus dirancang untuk menjadi aman, dengan perlengkapan yang tidak berbahaya dan ruang yang cukup untuk bergerak. Ruang ini juga sebaiknya tenang dan nyaman, meskipun terisolasi dari orang lain.
 
-Dalam kegawatdaruratan jiwa, penggunaan obat injeksi sering kali diperlukan untuk memberikan efek cepat pada pasien yang mengalami gejala akut atau situasi krisis. Obat injeksi ini dapat diberikan untuk mengendalikan gejala psikotik, kecemasan ekstrem, atau perilaku agresif yang membahayakan. Pemberian obat injeksi perlu dilakukan dengan pengawasan yang hati-hati untuk menghindari efek samping atau reaksi 
+   - c. Durasi Terbatas Isolasi sebaiknya digunakan untuk waktu yang sesingkat mungkin, hanya selama pasien benarbenar membutuhkan ruang untuk meredakan ketegangan atau ketika ada risiko bahaya nyata.
 
-411 
+   - d. Evaluasi Berkala Pasien harus dievaluasi secara berkala untuk menentukan apakah isolasi masih diperlukan atau tidak.
 
-buruk lainnya. Dalam beberapa kasus, obat injeksi dapat diberikan bersama-sama, misalnya, antipsikotik (seperti haloperidol) dengan benzodiazepin (seperti lorazepam), untuk menenangkan pasien yang mengalami agitasi atau kekerasan. 
+5. Fiksasi ( _restrain_ );
 
-412 
+Fiksasi atau _restrain_ pada kegawatdaruratan jiwa adalah tindakan membatasi pergerakan fisik pasien dengan tujuan untuk mencegah pasien menyakiti diri sendiri atau orang lain, atau untuk menghindari kerusakan lebih lanjut akibat perilaku yang tidak
 
-###### 4. Isolasi ( _seclusion_ ); 
+terkendali. Dalam kegawatdaruratan jiwa, fiksasi atau restrain biasanya digunakan pada pasien yang mengalami agitasi ekstrem, agresi, atau gangguan perilaku yang berbahaya, di mana intervensi verbal atau farmakoterapi tidak cukup efektif atau tidak dapat segera dilakukan.
 
-Isolasi adalah tindakan pengasingan di mana pasien ditempatkan di ruangan terpisah untuk mencegah pasien melarikan diri dan melukai diri sendiri atau orang lain. Ruangan yang digunakan merupakan tempat yang aman dan mudah untuk dilakukan tindakan keperawatan. Prosedur dalam melakukan isolasi ( _seclusion_ ): 
+Fiksasi dapat dilakukan sementara untuk memberikan medikasi atau untuk waktu yang lebih lama jika medikasi tidak diberikan. Biasanya, pasien yang diikat akan menjadi lebih tenang setelah beberapa waktu. Secara psikodinamika, pengikatan ini mungkin membantu pasien dalam mengendalikan impuls yang sebelumnya sulit dikendalikan. Proses fiksasi harus dilakukan dengan hati-hati agar tidak menimbulkan cedera pada pasien. Beberapa komplikasi yang dapat muncul akibat fiksasi mekanik antara lain trauma psikologis, dehidrasi, patah tulang pada ekstremitas, gangguan pernapasan, bahkan kematian mendadak. Oleh karena itu, pasien perlu dipantau secara ketat selama proses fiksasi.
 
-   - a. Pengawasan Ketat Selama periode isolasi, pasien harus terus diawasi dengan ketat oleh staf medis atau keperawatan untuk memastikan keselamatan mereka, serta untuk memantau kondisi fisik dan mental pasien. 
+Ada beberapa jenis _restrain_ yang diterapkan pada orang dewasa, di antaranya: a. Restrain jaket pengekang
 
-   - b. Kenyamanan dan Keamanan Ruang isolasi harus dirancang untuk menjadi aman, dengan perlengkapan yang tidak berbahaya dan ruang yang cukup untuk bergerak. Ruang ini juga sebaiknya tenang dan nyaman, meskipun terisolasi dari orang lain. 
+**Gambar 14.1** _Camisole_ (jaket pengekang) b. Restrain ekstremitas‘ole
 
-   - c. Durasi Terbatas Isolasi sebaiknya digunakan untuk waktu yang sesingkat mungkin, hanya selama pasien benarbenar membutuhkan ruang untuk meredakan ketegangan atau ketika ada risiko bahaya nyata. 
+**Gambar 14.1** _Camisole_ (jaket pengekang)
 
-   - d. Evaluasi Berkala Pasien harus dievaluasi secara berkala untuk menentukan apakah isolasi masih diperlukan atau tidak. 
+**Gambar 14.2** _Restrain_ ekstremitas
 
-5. Fiksasi ( _restrain_ ); 
+###### c. Restrain sabuk
 
-Fiksasi atau _restrain_ pada kegawatdaruratan jiwa adalah tindakan membatasi pergerakan fisik pasien dengan tujuan untuk mencegah pasien menyakiti diri sendiri atau orang lain, atau untuk menghindari kerusakan lebih lanjut akibat perilaku yang tidak 
+**Gambar 14.3** _Restrain_ sabuk
 
-413 
+Hasil penelitian tentang efektivitas intervensi restrain menunjukkan bahwa durasi waktu yang bervariasi dalam penerapan restrain dapat mengurangi perilaku agresif, dengan durasi restrain yang diperlukan adalah 4 jam, 6 jam, dan 8 jam (Kandar & Pambudi, 2014; Malfasari et al., 2024; Saputra, 2017). Pada anak dan remaja, penggunaan restrain fisik maksimal 2 jam dan pada anak di bawah usia 9 tahun, durasi restrain maksimal 1 jam (Primapro, 2023). Langkah Pemasangan Restrain (SOP RS. Jiwa Ernaldi Bahar)
 
-terkendali. Dalam kegawatdaruratan jiwa, fiksasi atau restrain biasanya digunakan pada pasien yang mengalami agitasi ekstrem, agresi, atau gangguan perilaku yang berbahaya, di mana intervensi verbal atau farmakoterapi tidak cukup efektif atau tidak dapat segera dilakukan. 
+- a. Meminta persetujuan/inform consent pada keluarga pasien
 
-414 
+- b. Posisikan pasien pada posisi anatomis (lurus)
 
-Fiksasi dapat dilakukan sementara untuk memberikan medikasi atau untuk waktu yang lebih lama jika medikasi tidak diberikan. Biasanya, pasien yang diikat akan menjadi lebih tenang setelah beberapa waktu. Secara psikodinamika, pengikatan ini mungkin membantu pasien dalam mengendalikan impuls yang sebelumnya sulit dikendalikan. Proses fiksasi harus dilakukan dengan hati-hati agar tidak menimbulkan cedera pada pasien. Beberapa komplikasi yang dapat muncul akibat fiksasi mekanik antara lain trauma psikologis, dehidrasi, patah tulang pada ekstremitas, gangguan pernapasan, bahkan kematian mendadak. Oleh karena itu, pasien perlu dipantau secara ketat selama proses fiksasi. 
+- c. Lindungi bagian tulang yang menonjol dengan bantalan lembut
 
-Ada beberapa jenis _restrain_ yang diterapkan pada orang dewasa, di antaranya: a. Restrain jaket pengekang 
+- d. Ikat kedua kaki dan tangan dengan restraint, lalu pastikan ikatan tidak terlalu erat dengan cara memasukkan dua jari kedalam ikatan tersebut
 
-**Gambar 14.1** _Camisole_ (jaket pengekang) b. Restrain ekstremitas<sup>‘ole</sup> 
+- e. Ujung restrain diikat pada samping tempat tidur
 
-**Gambar 14.1** _Camisole_ (jaket pengekang) 
+- f. Lakukan observasi setiap 30 menit
 
+Langkah pemasangan restrain (Keputusan Menteri Kesehatan Republik Indonesia, 2010)
 
+- a. Persiapkan alat-alat yang diperlukan, seperti selimut, _restrain_ , dan tenaga (minimal 4 orang diperlukan untuk pasien dengan tubuh berukuran sedang).
 
-<!-- Start of picture text -->
-mG Mi<br><!-- End of picture text -->
+- b. Perawat memegang selimut yang terbuka di tangan.
 
-415 
+- c. Ketika sudah dekat dengan pasien, selimut ditutupkan pada wajah dan kepala pasien.
 
-**Gambar 14.2** _Restrain_ ekstremitas 
+- d. Selimut diputar beberapa kali di belakang kepala pasien, sementara dua perawat mendekat dari sisi kiri dan kanan untuk memegang tangan pasien.
 
-416 
+- e. Dalam beberapa kasus, pasien dapat langsung dipindahkan ke ruang isolasi.
 
-###### c. Restrain sabuk 
+- f. Kadang pasien menjadi sangat gelisah, sehingga perlu ditenangkan dengan cara dua perawat lain memegangi kaki pasien dari sisi kiri dan kanan.
 
+- g. Pasien kemudian dikekang tangan dan kakinya. Saat melakukan kekangan, pastikan kekurangannya tidak terlalu ketat karena bisa mengganggu aliran darah dan menyebabkan edema atau luka.
 
+- h. Pasien yang dikekang harus selalu dipantau dan tidak boleh dibiarkan sendirian di kamar. Sebaiknya, pastikan ada petugas yang berada di dekat pasien.
 
-**Gambar 14.3** _Restrain_ sabuk 
+- i. Berikan dukungan kepada pasien untuk mendorongnya mengungkapkan perasaan dan pikirannya terkait kejadian yang dialaminya.
 
-Hasil penelitian tentang efektivitas intervensi restrain menunjukkan bahwa durasi waktu yang bervariasi dalam penerapan restrain dapat mengurangi perilaku agresif, dengan durasi restrain yang diperlukan adalah 4 jam, 6 jam, dan 8 jam (Kandar & Pambudi, 2014; Malfasari et al., 2024; Saputra, 2017). Pada anak dan remaja, penggunaan restrain fisik maksimal 2 jam dan pada anak di bawah usia 9 tahun, durasi restrain maksimal 1 jam (Primapro, 2023). Langkah Pemasangan Restrain (SOP RS. Jiwa Ernaldi Bahar) 
+- j. Selidiki situasi yang menyebabkan pasien menjadi sangat gelisah dan kehilangan kendali.
 
-- a. Meminta persetujuan/inform consent pada keluarga pasien 
+Hal yang menjadi perhatian
 
-- b. Posisikan pasien pada posisi anatomis (lurus) 
+- a. Periksa pakaian yang dipakai oleh pasien dan singkirkan benda berbahaya jika ditemukan, seperti pisau, silet, benda tajam lainnya, atau korek api.
 
-- c. Lindungi bagian tulang yang menonjol dengan bantalan lembut 
+- b. Perhatikan kebutuhan dasar pasien seperti makan, minum, tidur, dan lainnya.
 
-- d. Ikat kedua kaki dan tangan dengan restraint, lalu pastikan ikatan tidak terlalu erat dengan cara memasukkan dua jari kedalam ikatan tersebut 
+- c. Jika pakaian pasien basah, segera ganti dengan yang kering
 
-- e. Ujung restrain diikat pada samping tempat tidur 
+- d. Monitor denyut nadi, suhu tubuh, tekanan darah, dan pernapasan pasien
 
-- f. Lakukan observasi setiap 30 menit 
+- e. Periksa kondisi kaki dan tangan pasien untuk
 
-Langkah pemasangan restrain (Keputusan Menteri Kesehatan Republik Indonesia, 2010) 
+memastikan tidak ada tanda-tanda gangguan peredaran darah atau pembengkakan akibat pengekangan.
 
-417 
+- f. Pengekangan dapat dilepas setelah tandatanda kekerasan atau serangan menghilang
 
-- a. Persiapkan alat-alat yang diperlukan, seperti selimut, _restrain_ , dan tenaga (minimal 4 orang diperlukan untuk pasien dengan tubuh berukuran sedang). 
+###### E. Rehabilitasi dan Tindak Lanjut Pasien
 
-- b. Perawat memegang selimut yang terbuka di tangan. 
+Rehabilitasi dan Tindak Lanjut Pasien dalam konteks kegawatdaruratan jiwa sangat penting untuk mendukung pemulihan pasien setelah mengalami kondisi psikiatri akut dan keluar dari unit perawatan darurat. Proses ini bertujuan untuk mencegah kekambuhan kondisi kejiwaan yang lebih parah di masa depan dan memastikan pasien dapat berfungsi kembali dalam kehidupan sehari-hari (National Institute for Health and Care Excellence (NICE), 2014).
 
-418 
+1. Pemantauan jangka panjang
 
-- c. Ketika sudah dekat dengan pasien, selimut ditutupkan pada wajah dan kepala pasien. 
+Pemantauan jangka panjang dilakukan untuk mencegah kekambuhan kondisi psikiatri akut. Pemantauan mencakup pengawasan yang dilakukan setelah pasien keluar dari unit perawatan darurat, untuk memastikan mereka tidak mengalami kekambuhan atau perburukan kondisi. Pemantauan ini bisa dilakukan dalam bentuk kunjungan rutin ke psikiater atau profesional kesehatan mental, serta pemeriksaan fisik dan mental yang diperlukan untuk mendeteksi tanda-tanda awal kekambuhan.
 
-- d. Selimut diputar beberapa kali di belakang kepala pasien, sementara dua perawat mendekat dari sisi kiri dan kanan untuk memegang tangan pasien. 
+2. Perencanaan rehabilitasi dan dukungan psikososial Rehabilitasi jiwa mencakup berbagai pendekatan
 
-- e. Dalam beberapa kasus, pasien dapat langsung dipindahkan ke ruang isolasi. 
+untuk membantu pasien kembali berfungsi secara optimal dalam masyarakat setelah perawatan darurat. Ini melibatkan perawatan lanjutan yang berfokus pada rehabilitasi mental dan fisik, seperti pelatihan keterampilan sosial, pelatihan keterampilan hidup, dan penguatan hubungan sosial.
 
-- f. Kadang pasien menjadi sangat gelisah, sehingga perlu ditenangkan dengan cara dua perawat lain memegangi kaki pasien dari sisi kiri dan kanan. 
+###### DAFTAR PUSTAKA
 
-- g. Pasien kemudian dikekang tangan dan kakinya. Saat melakukan kekangan, pastikan kekurangannya tidak terlalu ketat karena bisa mengganggu aliran darah dan menyebabkan edema atau luka. 
+- Garriga, M., Pacchiarotti, I., Kasper, S., Zeller, S., MH, A., Vázquez, G., & Baldaçara L, San L, McAllister-Williams RH, Fountoulakis KN, Courtet P, Naber D, Chan EW, Fagiolini A, Möller HJ, Grunze H, Llorca PM, Jaffe RL, Yatham LN, Hidalgo-Mazzei D, Passamar M, V. E. (2016). Assessment and management of agitation in psychiatry: Expert consensus. _World J Biol Psychiatry_ , _17_ (2), 86–128. https://doi.org/10.3109/15622975.2015.1132007
 
-- h. Pasien yang dikekang harus selalu dipantau dan tidak boleh dibiarkan sendirian di kamar. Sebaiknya, pastikan ada petugas yang berada di dekat pasien. 
+- Gnanapragasam, A., Paul, D., Sebastian, J., & Sathiyaseelan, M. (2021). Nursing management of patients with psychiatric emergencies. _Indian Journal of Continuing Nursing Education_ , _22_ (1).
 
-- i. Berikan dukungan kepada pasien untuk mendorongnya mengungkapkan perasaan dan pikirannya terkait kejadian yang dialaminya. 
+https://doi.org/https://doi.org/10.4103/ijcn.ijcn_40_21
 
-- j. Selidiki situasi yang menyebabkan pasien menjadi sangat gelisah dan kehilangan kendali. 
+- Kandar, & Pambudi, P. S. (2014). Efektivitas Tindakan Restrain Pada Pasien Perilaku Kekerasan Yang Menjalani Perawatan Di Unit Pelayanan Intensif Psikiatri (UPIP) RSJ Daerah Dr. Amino Gondohutomo Semarang Tahun 2013. _Prosiding Konferensi Nasional II PPNI Jawa Tengah 2014_ , 27–35.
 
-Hal yang menjadi perhatian 
+   - https://jurnal.unimus.ac.id/index.php/psn12012010/articl e/view/1121/1175
 
-- a. Periksa pakaian yang dipakai oleh pasien dan singkirkan benda berbahaya jika ditemukan, seperti pisau, silet, benda tajam lainnya, atau korek api. 
+- Keputusan Menteri Kesehatan Republik Indonesia, 9 (2010). https://galihendradita.wordpress.com/wpcontent/uploads/2015/03/kmk-no-1627-2010-ttgkegawatdaruratan-psikiatrik.pdf
 
-- b. Perhatikan kebutuhan dasar pasien seperti makan, minum, tidur, dan lainnya. 
+- Knox, D., & Holloman, G. J. (2012). Use and Avoidance of Seclusion and Restraint: Consensus Statement of the American Association for Emergency Psychiatry Project BETA Seclusion and Restraint Workgroup. _West J Emerg Med_ , _13_ (1), 35–40.
 
-- c. Jika pakaian pasien basah, segera ganti dengan yang kering 
+https://doi.org/10.5811/westjem.2011.9.6867
 
-- d. Monitor denyut nadi, suhu tubuh, tekanan darah, dan pernapasan pasien 
+Kurniawati, A. (2022). Perlukah Gangguan Jiwa di Restrain? _Jurnal Buletin Kesehatan_ , _2_ (10), 1–5.
 
-- e. Periksa kondisi kaki dan tangan pasien untuk 
+Malfasari, E., Keliat, B. A., Daulima, N. H. C., Wardani, I. Y., & Subu,
 
-419 
+   - M. A. (2024). Legal Aspects Of Patients In Restraint, Seclusion and Confinement: A Thematic Analysis. _Jurnal Persatuan Perawatn Indonesia_ , _9_ (3), 134–145. https://doi.org/ http://dx.doi.org/10.32419/jppni.v9i3.574
 
-memastikan tidak ada tanda-tanda gangguan peredaran darah atau pembengkakan akibat pengekangan. 
+- Maramis. (2009). _Catatan Ilmu Kedokteran Jiwa_ (2nd ed.). Airlangga University Press.
 
-420 
+- Maramis, W. F., & Maramis, A. A. (2012). _Catatan Ilmu Kedokteran Jiwa_ (4th ed.). Airlangga University Press.
 
-- f. Pengekangan dapat dilepas setelah tandatanda kekerasan atau serangan menghilang 
+- NAMI. (2018). _Understanding Mental Health Crises_ . Navigating a Mental Health Crisis.
 
-###### **E. Rehabilitasi dan Tindak Lanjut Pasien** 
+https://www.nami.org/SupportEducation/Publications-Reports/Guides/Navigating-aMental-Health-Crisis/Navigating-A-Mental-Health-Crisis? utm_source=website&utm_medium=cta&utm_campa ign=crisisguide
 
-Rehabilitasi dan Tindak Lanjut Pasien dalam konteks kegawatdaruratan jiwa sangat penting untuk mendukung pemulihan pasien setelah mengalami kondisi psikiatri akut dan keluar dari unit perawatan darurat. Proses ini bertujuan untuk mencegah kekambuhan kondisi kejiwaan yang lebih parah di masa depan dan memastikan pasien dapat berfungsi kembali dalam kehidupan sehari-hari (National Institute for Health and Care Excellence (NICE), 2014). 
+- National Institute for Health and Care Excellence (NICE). (2014). _Psychosis and Schizophrenia in Adults: Treatment and Management [NICE CG178]_ . NICE.
 
-1. Pemantauan jangka panjang 
+- Parkes, C. (2024). _Psychiatric Mental Health, part 7: Principles - Crises, Loss, and Grief_ . Level Up RN. https://leveluprn.com/ blogs/psychiatric-mental-health/7principles-crises-loss-grief? srsltid=AfmBOopwaREquGifZlD5RaNETcTY1dECBP yHEVrV2PpR0nQ8jolmjWX
 
-Pemantauan jangka panjang dilakukan untuk mencegah kekambuhan kondisi psikiatri akut. Pemantauan mencakup pengawasan yang dilakukan setelah pasien keluar dari unit perawatan darurat, untuk memastikan mereka tidak mengalami kekambuhan atau perburukan kondisi. Pemantauan ini bisa dilakukan dalam bentuk kunjungan rutin ke psikiater atau profesional kesehatan mental, serta pemeriksaan fisik dan mental yang diperlukan untuk mendeteksi tanda-tanda awal kekambuhan. 
+- Primapro. (2023). _Gaduh Gelisah: Kapan Restrain Fisik Diperlukan?_ Primaku. https://primaku.com/articles/gaduh-gelisah--kapanrestrain-fisik-diperlukan--1718819574392
 
-2. Perencanaan rehabilitasi dan dukungan psikososial Rehabilitasi jiwa mencakup berbagai pendekatan 
+- Riba, M. ., & Ravindranath, D. (2012). _Clinical Manualof_
 
-untuk membantu pasien kembali berfungsi secara optimal dalam masyarakat setelah perawatan darurat. Ini melibatkan perawatan lanjutan yang berfokus pada rehabilitasi mental dan fisik, seperti pelatihan keterampilan sosial, pelatihan keterampilan hidup, dan penguatan hubungan sosial. 
+_Emergency Psychiatry : Behavioral Science/Clinical Psychiatry_ (10th ed.). Lippincott Williams & Wilkins.
 
-421 
+Rokayah, C., & Indarna, A. A. (2023). Gambaran Penatalaksanaan Kegawatdaruratan Psikiatridi Instasi Gawat Darurat. _Jurnal Keperawatan_ , _15_ (1).
 
-###### **DAFTAR PUSTAKA** 
+https://journal2.stikeskendal.ac.id/index.php/keperawata n/article/view/708/513
 
-- Garriga, M., Pacchiarotti, I., Kasper, S., Zeller, S., MH, A., Vázquez, G., & Baldaçara L, San L, McAllister-Williams RH, Fountoulakis KN, Courtet P, Naber D, Chan EW, Fagiolini A, Möller HJ, Grunze H, Llorca PM, Jaffe RL, Yatham LN, Hidalgo-Mazzei D, Passamar M, V. E. (2016). Assessment and management of agitation in psychiatry: Expert consensus. _World J Biol Psychiatry_ , _17_ (2), 86–128. https://doi.org/10.3109/15622975.2015.1132007 
+- Sadock, B. ., & V.A, S. (2012). _Kaplan & Sadock’s Synopsis of Psychiatry: Behavioral Science/Clinical Psychiatry_ (10th ed.).
 
-- Gnanapragasam, A., Paul, D., Sebastian, J., & Sathiyaseelan, M. (2021). Nursing management of patients with psychiatric emergencies. _Indian Journal of Continuing Nursing Education_ , _22_ (1). 
+- Saputra, D. (2017). _Pengalaman Pasien Gangguan Jiwa Selama Mengalami Restrain Extremitas di Rumah Sakit Jiwa Arif Zainudin Surakarta_ [Universitas Muhammadiyah Surakarta]. https://eprints.ums.ac.id/54023/15/NASKAH PUBLIKASI.pdf
 
-https://doi.org/https://doi.org/10.4103/ijcn.ijcn_40_21 
+- Stuart. (2013). _Principles and Practice of Psychiatric Nursing (10th ed.)_ .
 
-- Kandar, & Pambudi, P. S. (2014). Efektivitas Tindakan Restrain Pada Pasien Perilaku Kekerasan Yang Menjalani Perawatan Di Unit Pelayanan Intensif Psikiatri (UPIP) RSJ Daerah Dr. Amino Gondohutomo Semarang Tahun 2013. _Prosiding Konferensi Nasional II PPNI Jawa Tengah 2014_ , 27–35. 
+   - Mosby.
 
-   - https://jurnal.unimus.ac.id/index.php/psn12012010/articl e/view/1121/1175 
+- Stuart, G. ., & Laraia, M. . (2005). _Principels And Practice Of Psychiatric Nursing_ (8th editio). Elseiver Mosby.
 
-- Keputusan Menteri Kesehatan Republik Indonesia, 9 (2010). https://galihendradita.wordpress.com/wpcontent/uploads/2015/03/kmk-no-1627-2010-ttgkegawatdaruratan-psikiatrik.pdf 
+- Subekti, & O’Brien. (2013). _Keperawatan kesehatan Jiwa Psikiatrik : Teori & Praktik_ . EGC.
 
-- Knox, D., & Holloman, G. J. (2012). Use and Avoidance of Seclusion and Restraint: Consensus Statement of the American Association for Emergency Psychiatry Project BETA Seclusion and Restraint Workgroup. _West J Emerg Med_ , _13_ (1), 35–40. 
+- Vasiljević, F., Ryan, J., Pietri, M., & Lin, A. (2022). _Crisis intervention: Nursing_ . Osmosis from Elsevier. https://www.osmosis.org/ learn/Crisis_intervention:_Nursing
 
-422 
+- Wath, ae vd. (2024). _Psychiatric emergencies_ . National Department of Health. https://knowledgehub.health.gov.za/system/files/ 202408/Psychiatric emergencies.pdf
 
-https://doi.org/10.5811/westjem.2011.9.6867 
+- Yuliani, S., Puspitasari, D. ., Jalil, A., Setiyawan, H., Purwati, T. ., Kuntarto, W., Purwono, P., Triyana, T., Sari, A. ., Abadi, R., & Sabaan, W. (2023). _Kurikulum Pelatihan Keperawatan Kegawatdaruratan Psikiatri Pada Fasilitas Pelayanan Kesehatan Jiwa_ .
 
-Kurniawati, A. (2022). Perlukah Gangguan Jiwa di Restrain? _Jurnal Buletin Kesehatan_ , _2_ (10), 1–5. 
+- Yusuf, A. ., Fitryasari, R., & Nihayati, H. . (2015). _Buku Ajar_ 426
 
-423 
+_Keperawatan Kesehatan Jiwa_ . Salemba Medika.
 
-Malfasari, E., Keliat, B. A., Daulima, N. H. C., Wardani, I. Y., & Subu, 
+- Zeller, S. L., & Christensen, J. C. (2021). _Delivery Models of Emergency Psychiatric Care. In: Zun, L.S., Nordstrom, K., Wilson, M.P. (eds) Behavioral Emergencies for Healthcare Providers._ Springer,
 
-   - M. A. (2024). Legal Aspects Of Patients In Restraint, Seclusion and Confinement: A Thematic Analysis. _Jurnal Persatuan Perawatn Indonesia_ , _9_ (3), 134–145. https://doi.org/ http://dx.doi.org/10.32419/jppni.v9i3.574 
+Cham. https://doi.org/https://doi.org/10.1007/978-3-03052520-0_45
 
-- Maramis. (2009). _Catatan Ilmu Kedokteran Jiwa_ (2nd ed.). Airlangga University Press. 
+###### TENTANG PENULIS
 
-- Maramis, W. F., & Maramis, A. A. (2012). _Catatan Ilmu Kedokteran Jiwa_ (4th ed.). Airlangga University Press. 
+**Ns. Ade Sucipto, M.Tr.Kep** lahir di Bima, pada 28 Februari 1995. Ia tercatat sebagai lulusan Poltekkes Kemenkes Semarang. Pria yang kerap disapa Cipto ini adalah anak dari pasangan Suparman,S.Pd (ayah) dan Ramlah (ibu). Ade Sucipto merupakan dosen dibidang keperawatan dan aktif melakukan Tri Dharma Perguruan Tinggi.
 
-- NAMI. (2018). _Understanding Mental Health Crises_ . Navigating a Mental Health Crisis. 
+Kepemitan mayor di bidang keperawatan medikal bedah, Kepemitan Minor keperawatan holistik dan Keperawatan Jiwa. Tahun 2023 dan 2024 mendapatkan hibah Penelitian Dosen, Penelitian Kompetitif Nasional dari Dikti. Ade28021995@gmail.com
 
-https://www.nami.org/SupportEducation/Publications-Reports/Guides/Navigating-aMental-Health-Crisis/Navigating-A-Mental-Health-Crisis? utm_source=website&utm_medium=cta&utm_campa ign=crisisguide 
+**Hanim Nur Faizah, S.Kep.,Ns.,M.Kep.,** lahir di Tuban pada tanggal 01 April 1990. Menyelesaikan Pendidikan Strata 1 dan Ners di IIKNU Tuban pada Tahun 2013, Magister Keperawatan Unair Surabaya pada Tahun 2018.
 
-- National Institute for Health and Care Excellence (NICE). (2014). _Psychosis and Schizophrenia in Adults: Treatment and Management [NICE CG178]_ . NICE. 
+Saat ini penulis aktif sebagai tenaga pengajar di IIKNU Tuban pada Prodi Sarjana Ilmu Keperawatan khususnya
 
-- Parkes, C. (2024). _Psychiatric Mental Health, part 7: Principles - Crises, Loss, and Grief_ . Level Up RN. https://leveluprn.com/ blogs/psychiatric-mental-health/7principles-crises-loss-grief? srsltid=AfmBOopwaREquGifZlD5RaNETcTY1dECBP yHEVrV2PpR0nQ8jolmjWX 
+Departemen Keperawatan Psikososial dan Kesehatan Jiwa.
 
-- Primapro. (2023). _Gaduh Gelisah: Kapan Restrain Fisik Diperlukan?_ Primaku. https://primaku.com/articles/gaduh-gelisah--kapanrestrain-fisik-diperlukan--1718819574392 
+**Mimi Yati,S.Kep.,Ns.,M.Kes** lahir pada tanggal 9 Februari 1987 di Lasehao, Kecamatan Kabawo, Kabupaten Muna, Sulawesi Tenggara. Menamatkan
 
-- Riba, M. ., & Ravindranath, D. (2012). _Clinical Manualof_ 
+pendidikan SI Keperawatan dan profesi ners di STIKES Nani Hasanudin dan jenjang S2 di STIK Tamalate. Sejak tahun 2011 aktif sebagai dosen tetap di Universitas Mandala Waluya dibawah
 
-424 
+Yayasan Mandala Waluya Kendari pada Program Studi S1 Keperawatan dan Profesi Ners.
 
-_Emergency Psychiatry : Behavioral Science/Clinical Psychiatry_ (10th ed.). Lippincott Williams & Wilkins. 
+**Sulaiman, S.Ag., S.ST., M.A** lahir di Aceh Selatan, pada 10 Agustus 1970 Anak ketiga dari lima bersaudara dari ayah bernama Harun Sabi dan Ibu Aisyah Y. Pendidikan terakhir tercatat sebagai lulusan Magister Sains psikologi Fakultas Psikologi Universitas Gadjah Mada tahun 2009. Sekarang bertugas di Poltekkes Kemenkes
 
-Rokayah, C., & Indarna, A. A. (2023). Gambaran Penatalaksanaan Kegawatdaruratan Psikiatridi Instasi Gawat Darurat. _Jurnal Keperawatan_ , _15_ (1). 
+Aceh Prodi Keperawatan Aceh Utara. Email : sulaimanharun70@gmail.com
 
-425 
+**Ns. Ira Ocktavia Siagian, S.Kep., M.Kep., Sp.Kep.J,** lahir di Duri, 24 Oktober 1981. Pendidikan tinggi yang telah ditempuh oleh penulis yaitu jenjang S1 lulus pada tahun 2005 dan Ners tahun 2006 di Universitas Sari Mutiara Medan. Penulis kemudian melanjutkan pendidikan S2 dan Spesialis Keperawatan Jiwa di Universitas
 
-https://journal2.stikeskendal.ac.id/index.php/keperawata n/article/view/708/513 
+Indonesia dan lulus pada tahun 2016. Riwayat pekerjaan diawali pada tahun 2006 sebagai Dosen di Institut Kesehatan Immanuel Bandung. Saat ini penulis masih berkarir sebagai dosen di Departemen Keperawatan Jiwa Fakultas Keperawatan Program Studi Sarjana dan Ners Institut Kesehatan Immanuel. Penulis aktif dalam berbagai kegiatan Tridharma Perguruan Tinggi yaitu sebagai penulis buku, publikasi, seminar dan workshop. Penulis juga aktif dalam organisasi profesi sebagai pengurus PPNI DPK Institut
 
-- Sadock, B. ., & V.A, S. (2012). _Kaplan & Sadock’s Synopsis of Psychiatry: Behavioral Science/Clinical Psychiatry_ (10th ed.). 
+Kesehatan Immanuel Bandung dan anggota dalam Ikatan Perawat Kesehatan Jiwa Indonesia (IPKJI) Provinsi Jawa Barat. Penulis dapat dihubungi melalui e-mail : ira.ockta@gmail.com Motto: “ **Keberhasilan adalah perjalanan, bukan tujuan akhir** ."
 
-- Saputra, D. (2017). _Pengalaman Pasien Gangguan Jiwa Selama Mengalami Restrain Extremitas di Rumah Sakit Jiwa Arif Zainudin Surakarta_ [Universitas Muhammadiyah Surakarta]. https://eprints.ums.ac.id/54023/15/NASKAH PUBLIKASI.pdf 
+**Rista Islamarida, S.Kep., Ns., M.Kep** Penulis lahir di Kab.Semarang, 17 Januari 1991. Lulus dari program magister keperawatan pada tahun 2018 dari Universitas
 
-- Stuart. (2013). _Principles and Practice of Psychiatric Nursing (10th ed.)_ . 
+Muhammadiyah Yogyakarta. Saat ini, penulis bekerja sebagai salah satu dosen di STIKES Guna Bangsa
 
-   - Mosby. 
+Yogyakarta.
 
-- Stuart, G. ., & Laraia, M. . (2005). _Principels And Practice Of Psychiatric Nursing_ (8th editio). Elseiver Mosby. 
+Ketertarikan dalam bidang keperawatan jiwa maupun masalah psikososial sejak di bangku kuliah. Fokus bidang yang diajar serta ditekuni adalah keperawatan jiwa, promosi dan Pendidikan kesehatan, keperawatan komunitas dan keluarga, serta keperawatan dasar. Email Penulis:
 
-- Subekti, & O’Brien. (2013). _Keperawatan kesehatan Jiwa Psikiatrik : Teori & Praktik_ . EGC. 
+rista.islamarida91@gmail.com/
 
-- Vasiljević, F., Ryan, J., Pietri, M., & Lin, A. (2022). _Crisis intervention: Nursing_ . Osmosis from Elsevier. https://www.osmosis.org/ learn/Crisis_intervention:_Nursing 
+rista.islamarida@gunabangsa.ac.id
 
-- Wath, ae vd. (2024). _Psychiatric emergencies_ . National Department of Health. https://knowledgehub.health.gov.za/system/files/ 202408/Psychiatric emergencies.pdf 
+###### Ns. Nadia Sintia Wardany, M.Kep
 
-- Yuliani, S., Puspitasari, D. ., Jalil, A., Setiyawan, H., Purwati, T. ., Kuntarto, W., Purwono, P., Triyana, T., Sari, A. ., Abadi, R., & Sabaan, W. (2023). _Kurikulum Pelatihan Keperawatan Kegawatdaruratan Psikiatri Pada Fasilitas Pelayanan Kesehatan Jiwa_ . 
+**Hikmawati, S.Kep, Ns, M.Kes** lahir di Kendari, pada 27 Januari 1981. Seorang istri dari Muhammad Hidjrah, SP dan dikaruniai satu orang anak yaitu Muhammad Najwan Athallah. Ia tercatat sebagai lulusan Universitas Hasanuddin (S1) dan Universitas Indonesia Timur (S2)..Wanita yang kerap disapa Hikma ini,
 
-- Yusuf, A. ., Fitryasari, R., & Nihayati, H. . (2015). _Buku Ajar_ 426 
+saat ini aktif sebagai Dosen di Prodi D III Keperawatan Buton Poltekkes Kemenkes Kendari.
 
-_Keperawatan Kesehatan Jiwa_ . Salemba Medika. 
+**Merry Pongdatu, S.Kep., Ns., M.Kep**
 
-- Zeller, S. L., & Christensen, J. C. (2021). _Delivery Models of Emergency Psychiatric Care. In: Zun, L.S., Nordstrom, K., Wilson, M.P. (eds) Behavioral Emergencies for Healthcare Providers._ Springer, 
+Lahir di Pelambua, 16 Mei 1985, anak Kelima dari pasangan dari pasangan Alm. Pither Pongdatu (ayah) & Maria Datu (Ibu). Penulis merupakan Dosen tetap pada Program Studi S1 Keperawatan & Profesi Ners Universitas mandala Waluya. Riwayat pendidikan Strata-I Ilmu Keperawatan
 
-427 
+Sekolah Tinggi Ilmu Kesehatan Mandala Waluya Kendari Tahun 2014, Pendidikan Profesi Ners Sekolah Tinggi Ilmu Kesehatan Mandala Waluya Kendari Tahun 2016, Magister Keperawatan Universitas Brawijaya Malang Tahun 2020. Saat ini penulis fokus dalam melaksanakan pengajaran, penelitian dan pengabdian Kepada masyarakat (Tridarma Perguruan Tinggi).
 
-Cham. https://doi.org/https://doi.org/10.1007/978-3-03052520-0_45 
+**Ns. Andrias Horhoruw, S.kep.,M.Kes** lahir di Hutumuri, pada 16 Januari 1968. Menyelesaikan pendidikan S1 di Program Studi Keperawatan Fakultas Kedokteran Universitas Hasanudin Makasar dan S2 di Program Magister Promosi Kesehatan Universitas Diponegoro Semarang, Sampai saat ini penulis sebagai Dosen di Jurusan Keperawatan Poltekkes Kemenkes Maluku.
 
-428 
+**Ns. Endah Sarwendah, S.Kep., M.Kep** lahir di Cianjur, pada 13 Februari 1991. Ia tercatat sebagai lulusan UIN Syarif Hidayatullah Jakarta untuk pendidikan S1 Keperawatan dan Profesi Ners. Lalu melanjutkan ke program Magister di Universitas Padjadjaran dengan peminatan Keperawatan Jiwa. Saat ini aktif sebagai Dosen di STIKes RS Dustira Cimahi. Email:
 
-###### **TENTANG PENULIS** 
+esarwendah91@stikesrsdustira.ac.id
 
+**Ns. Adek Setiyani, MKep., SpKepJ** . Lahir di Klaten, 25 September 1984. Perawat spesialis jiwa yang sudah
 
+bekerja di RS Ketergantungan Obat Jakarta sejak tahun 2008. Adeks telah menyelesaikan pendidikan Ners dan Ners Spesialis Jiwa di Fakultas Ilmu Keperawatan Universitas Indonesia. Beberapa buku dan penelitian
 
-<!-- Start of picture text -->
-yy 1<br>"ogh<br><!-- End of picture text -->
+terkait dengan keperawatan jiwa dan penyalahgunaan Narkoba publikasi telah dipublikasikan, baik nasional maupun internasional
 
-**Ns. Ade Sucipto, M.Tr.Kep** lahir di Bima, pada 28 Februari 1995. Ia tercatat sebagai lulusan Poltekkes Kemenkes Semarang. Pria yang kerap disapa Cipto ini adalah anak dari pasangan Suparman,S.Pd (ayah) dan Ramlah (ibu). Ade Sucipto merupakan dosen dibidang keperawatan dan aktif melakukan Tri Dharma Perguruan Tinggi. 
+**Nathaya Enggar Ningrum, STr.Kep, Ners., M.Kep** , lahir di Magelang pada tanggal 28 September 1996. Ia tercatat sebagai lulusan Poltekkes Kemenkes Semarang pada program Studi Sarjana Terapan keperawatan dan profesi Ners tahun 2019 dan menyelesaikan studi pada Program Studi Magister Keperawatan di Universitas
 
-Kepemitan mayor di bidang keperawatan medikal bedah, Kepemitan Minor keperawatan holistik dan Keperawatan Jiwa. Tahun 2023 dan 2024 mendapatkan hibah Penelitian Dosen, Penelitian Kompetitif Nasional dari Dikti. Ade28021995@gmail.com 
+Muhammadiyah Semarang pada tahun 2024. Ia sangat concern pada dunia keperawatan Jiwa sehingga dalam pendidikan lanjut yang ditempuhnya ia mengambil peminatan keilmuan jiwa dan melakukan beberapa penelitian terkait dengan skizofrenia. Saat ini ia bekerja di Poltekkes Kemenkes Semarang khususnya di Jurusan Keperawatan sejak tahun 2020.
 
+**Ns. Dhia Diana Fitriani, M.Kep** , lahir di Palembang, pada 1 April 1993. Penulis meraih gelar Magister Keperawatan dari Universitas Airlangga pada tahun 2018, dan saat ini aktif berprofesi sebagai dosen di Universitas Sriwijaya. Penulis memiliki minat besar dalam bidang keperawatan jiwa terutama anak dan remaja. Untuk
 
-
-<!-- Start of picture text -->
-a.)<br>hf<br><!-- End of picture text -->
-
-**Hanim Nur Faizah, S.Kep.,Ns.,M.Kep.,** lahir di Tuban pada tanggal 01 April 1990. Menyelesaikan Pendidikan Strata 1 dan Ners di IIKNU Tuban pada Tahun 2013, Magister Keperawatan Unair Surabaya pada Tahun 2018. 
-
-Saat ini penulis aktif sebagai tenaga pengajar di IIKNU Tuban pada Prodi Sarjana Ilmu Keperawatan khususnya 
-
-Departemen Keperawatan Psikososial dan Kesehatan Jiwa. 
-
-
-
-<!-- Start of picture text -->
-\Ban<br><!-- End of picture text -->
-
-**Mimi Yati,S.Kep.,Ns.,M.Kes** lahir pada tanggal 9 Februari 1987 di Lasehao, Kecamatan Kabawo, Kabupaten Muna, Sulawesi Tenggara. Menamatkan 
-
-429 
-
-pendidikan SI Keperawatan dan profesi ners di STIKES Nani Hasanudin dan jenjang S2 di STIK Tamalate. Sejak tahun 2011 aktif sebagai dosen tetap di Universitas Mandala Waluya dibawah 
-
-430 
-
-Yayasan Mandala Waluya Kendari pada Program Studi S1 Keperawatan dan Profesi Ners. 
-
-
-
-<!-- Start of picture text -->
-SS<br>Vv<br><!-- End of picture text -->
-
-**Sulaiman, S.Ag., S.ST., M.A** lahir di Aceh Selatan, pada 10 Agustus 1970 Anak ketiga dari lima bersaudara dari ayah bernama Harun Sabi dan Ibu Aisyah Y. Pendidikan terakhir tercatat sebagai lulusan Magister Sains psikologi Fakultas Psikologi Universitas Gadjah Mada tahun 2009. Sekarang bertugas di Poltekkes Kemenkes 
-
-Aceh Prodi Keperawatan Aceh Utara. Email : sulaimanharun70@gmail.com 
-
-
-
-<!-- Start of picture text -->
-~<br>wk?<br>aa<br>lle<br><!-- End of picture text -->
-
-**Ns. Ira Ocktavia Siagian, S.Kep., M.Kep., Sp.Kep.J,** lahir di Duri, 24 Oktober 1981. Pendidikan tinggi yang telah ditempuh oleh penulis yaitu jenjang S1 lulus pada tahun 2005 dan Ners tahun 2006 di Universitas Sari Mutiara Medan. Penulis kemudian melanjutkan pendidikan S2 dan Spesialis Keperawatan Jiwa di Universitas 
-
-Indonesia dan lulus pada tahun 2016. Riwayat pekerjaan diawali pada tahun 2006 sebagai Dosen di Institut Kesehatan Immanuel Bandung. Saat ini penulis masih berkarir sebagai dosen di Departemen Keperawatan Jiwa Fakultas Keperawatan Program Studi Sarjana dan Ners Institut Kesehatan Immanuel. Penulis aktif dalam berbagai kegiatan Tridharma Perguruan Tinggi yaitu sebagai penulis buku, publikasi, seminar dan workshop. Penulis juga aktif dalam organisasi profesi sebagai pengurus PPNI DPK Institut 
-
-431 
-
-Kesehatan Immanuel Bandung dan anggota dalam Ikatan Perawat Kesehatan Jiwa Indonesia (IPKJI) Provinsi Jawa Barat. Penulis dapat dihubungi melalui e-mail : ira.ockta@gmail.com Motto: “ **Keberhasilan adalah perjalanan, bukan tujuan akhir** ." 
-
-432 
-
-
-
-<!-- Start of picture text -->
-{ ‘<br><!-- End of picture text -->
-
-**Rista Islamarida, S.Kep., Ns., M.Kep** Penulis lahir di Kab.Semarang, 17 Januari 1991. Lulus dari program magister keperawatan pada tahun 2018 dari Universitas 
-
-Muhammadiyah Yogyakarta. Saat ini, penulis bekerja sebagai salah satu dosen di STIKES Guna Bangsa 
-
-Yogyakarta. 
-
-Ketertarikan dalam bidang keperawatan jiwa maupun masalah psikososial sejak di bangku kuliah. Fokus bidang yang diajar serta ditekuni adalah keperawatan jiwa, promosi dan Pendidikan kesehatan, keperawatan komunitas dan keluarga, serta keperawatan dasar. Email Penulis: 
-
-rista.islamarida91@gmail.com/ 
-
-rista.islamarida@gunabangsa.ac.id 
-
-###### **<mark>Ns. Nadia Sintia Wardany, M.Kep</mark>** 
-
-
-
-**Hikmawati, S.Kep, Ns, M.Kes** lahir di Kendari, pada 27 Januari 1981. Seorang istri dari Muhammad Hidjrah, SP dan dikaruniai satu orang anak yaitu Muhammad Najwan Athallah. Ia tercatat sebagai lulusan Universitas Hasanuddin (S1) dan Universitas Indonesia Timur (S2)..Wanita yang kerap disapa Hikma ini, 
-
-saat ini aktif sebagai Dosen di Prodi D III Keperawatan Buton Poltekkes Kemenkes Kendari. 
-
-
-
-**Merry Pongdatu, S.Kep., Ns., M.Kep** 
-
-433 
-
-Lahir di Pelambua, 16 Mei 1985, anak Kelima dari pasangan dari pasangan Alm. Pither Pongdatu (ayah) & Maria Datu (Ibu). Penulis merupakan Dosen tetap pada Program Studi S1 Keperawatan & Profesi Ners Universitas mandala Waluya. Riwayat pendidikan Strata-I  Ilmu  Keperawatan 
-
-434 
-
-Sekolah Tinggi Ilmu Kesehatan Mandala Waluya Kendari Tahun 2014, Pendidikan Profesi Ners Sekolah Tinggi Ilmu Kesehatan Mandala Waluya Kendari Tahun 2016, Magister Keperawatan Universitas Brawijaya Malang Tahun 2020. Saat ini penulis fokus dalam melaksanakan pengajaran, penelitian dan pengabdian Kepada masyarakat (Tridarma Perguruan Tinggi). 
-
-
-
-**Ns. Andrias Horhoruw, S.kep.,M.Kes** lahir di Hutumuri, pada 16 Januari 1968. Menyelesaikan pendidikan S1 di Program Studi Keperawatan Fakultas Kedokteran Universitas Hasanudin Makasar dan S2 di Program Magister Promosi Kesehatan Universitas Diponegoro Semarang, Sampai saat ini penulis sebagai Dosen di Jurusan Keperawatan Poltekkes Kemenkes Maluku. 
-
-
-
-**Ns. Endah Sarwendah, S.Kep., M.Kep** lahir di Cianjur, pada 13 Februari 1991. Ia tercatat sebagai lulusan UIN Syarif Hidayatullah Jakarta untuk pendidikan S1 Keperawatan dan Profesi Ners. Lalu melanjutkan ke program Magister di Universitas Padjadjaran dengan peminatan Keperawatan Jiwa. Saat ini aktif sebagai Dosen di STIKes RS Dustira Cimahi. Email: 
-
-esarwendah91@stikesrsdustira.ac.id 
-
-
-
-**Ns. Adek Setiyani, MKep., SpKepJ** . Lahir di Klaten, 25 September 1984. Perawat spesialis jiwa yang sudah 
-
-435 
-
-bekerja di RS Ketergantungan Obat Jakarta sejak tahun 2008. Adeks telah menyelesaikan pendidikan Ners dan Ners Spesialis Jiwa di Fakultas Ilmu Keperawatan Universitas Indonesia. Beberapa buku dan penelitian 
-
-436 
-
-terkait dengan keperawatan jiwa dan penyalahgunaan Narkoba publikasi telah dipublikasikan, baik nasional maupun internasional 
-
-
-
-**Nathaya Enggar Ningrum, STr.Kep, Ners., M.Kep** , lahir di Magelang pada tanggal 28 September 1996. Ia tercatat sebagai lulusan Poltekkes Kemenkes Semarang pada program Studi Sarjana Terapan keperawatan dan profesi Ners tahun 2019 dan menyelesaikan studi pada Program Studi Magister Keperawatan di Universitas 
-
-Muhammadiyah Semarang pada tahun 2024. Ia sangat concern pada dunia keperawatan Jiwa sehingga dalam pendidikan lanjut yang ditempuhnya ia mengambil peminatan keilmuan jiwa dan melakukan beberapa penelitian terkait dengan skizofrenia. Saat ini ia bekerja di Poltekkes Kemenkes Semarang khususnya di Jurusan Keperawatan sejak tahun 2020. 
-
-
-
-**Ns. Dhia Diana Fitriani, M.Kep** , lahir di Palembang, pada 1 April 1993. Penulis meraih gelar Magister Keperawatan dari Universitas Airlangga pada tahun 2018, dan saat ini aktif berprofesi sebagai dosen di Universitas Sriwijaya. Penulis memiliki minat besar dalam bidang keperawatan jiwa terutama anak dan remaja. Untuk 
-
-menghubungi penulis, dapat mengirimkan email ke dhiadianafitriani@fk.unsri.ac.id 
-
-437 
-
+menghubungi penulis, dapat mengirimkan email ke dhiadianafitriani@fk.unsri.ac.id
