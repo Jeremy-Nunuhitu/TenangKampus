@@ -299,6 +299,26 @@ def test_nicegui_helpers():
     assert app_nicegui.OG_IMAGE_PATH.stat().st_size < 100_000
 
 
+def test_streamlit_og_preview():
+    import app as st_app
+
+    og_html = st_app.build_og_head_html("https://example.trycloudflare.com")
+    assert 'property="og:image" itemprop="image" content="https://example.trycloudflare.com/assets/og-preview-v2.jpg"' in og_html
+    assert 'property="og:image:secure_url" itemprop="image" content="https://example.trycloudflare.com/assets/og-preview-v2.jpg"' in og_html
+    assert 'name="twitter:card" content="summary_large_image"' in og_html
+    assert 'name="twitter:image" content="https://example.trycloudflare.com/assets/og-preview-v2.jpg"' in og_html
+
+    injected = st_app.inject_og_meta(
+        "<html><head><title>Streamlit</title></head><body></body></html>",
+        "https://example.trycloudflare.com",
+    )
+    assert "<title>Streamlit</title>" not in injected
+    assert "<title>TenangKampus - Asisten Manajemen Stres Mahasiswa</title>" in injected
+    assert "https://example.trycloudflare.com/assets/og-preview-v2.jpg" in injected
+    assert st_app.OG_IMAGE_PATH.exists()
+    assert st_app.OG_IMAGE_PATH.stat().st_size < 100_000
+
+
 def test_history_persistence_and_multi_user_isolation():
     from concurrent.futures import ThreadPoolExecutor
     import tempfile
@@ -390,5 +410,6 @@ if __name__ == "__main__":
     test_rag_and_counseling_lookup()
     test_langgraph_crisis_short_circuit_and_tool_loop()
     test_nicegui_helpers()
+    test_streamlit_og_preview()
     test_history_persistence_and_multi_user_isolation()
     print("ALL SMOKE TESTS PASSED!")
